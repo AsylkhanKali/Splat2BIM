@@ -1,0 +1,24 @@
+{
+  "means": {
+    "geometry": {
+      "total_s": 19.726076680666967,
+      "segmentation_s": 0.0,
+      "registration_s": 19.726076430666883,
+      "iterations": 1553,
+      "median_m": 0.22049509927619937,
+      "p90_m": 0.8845915999266879
+    },
+    "semantic": {
+      "total_s": 113.74769663899981,
+      "segmentation_s": 94.93579361133318,
+      "registration_s": 18.81190302766663,
+      "iterations": 1500.3333333333333,
+      "median_m": 0.22054851868428288,
+      "p90_m": 0.8848577041115085
+    }
+  },
+  "paired_accuracy_within_2mm": true,
+  "ratio_of_mean_seconds": 5.76636188130005,
+  "heldout": 48081,
+  "matrices_and_errors_reproduced": 6
+}

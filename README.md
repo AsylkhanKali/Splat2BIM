@@ -1,106 +1,53 @@
-<div align="center">
+# Splat2BIM
 
-# Splat2BIM · 0929
+**PCA + ICP aligns a 3D Gaussian Splatting reconstruction to a LiDAR scan for BIM inspection.** On construction-site capture **0929**, ICP reduced the median distance from Gaussian centers to the nearest LAS point from **2.278 m to 22.05 cm**. We tested SegFormer separately. Its labels selected the same final transforms and gave no reliable ICP speedup on this capture.
 
-**Measure what PCA, ICP and semantic labels actually contribute.**
+[Research paper (PDF)](docs/research_paper/Splat2BIM_research_paper.pdf) · [Editable paper (Word)](docs/research_paper/Splat2BIM_research_paper.docx) · [Registration results](results/ablation/REPORT.md) · [Reproduction guide](docs/REPRODUCING.md)
 
-A single-date research study of 3D Gaussian Splatting registration to LAS,
-BIM inspection, and calibrated photo-to-camera-pose estimation.
+![Primary PCA and ICP pipeline with the SegFormer ablation and camera localization branches](docs/research_paper/figures/01_workflow.png)
 
-[Controlled report](results/ablation/inspection.html) · [Results](results/ablation/REPORT.md) · [Pipeline](results/ablation/pipeline.svg) · [Camera experiment](results/camera_localization/REPORT.md) · [Setup](docs/REPRODUCING.md)
+## Primary method
 
-</div>
+1. **Initialize with PCA.** Principal component analysis generates four candidate orientations. Their geometric fit to the same-date LAS cloud determines the starting pose.
+2. **Refine with ICP.** Trimmed point-to-point ICP followed by robust point-to-plane ICP estimates rotation, translation and a uniform scale. The output is a 4 × 4 transformation from the native 3DGS scene into the LAS frame.
+3. **Evaluate on held-out geometry.** We measure the distance from each of 48,081 Gaussian centers in withheld spatial tiles to its nearest LAS return. The table averages per-run statistics over three sampling seeds.
 
-![Controlled comparison](results/ablation/comparison.png)
+| Registration stage or ablation | Median distance | 90th percentile | RMSE |
+|---|---:|---:|---:|
+| PCA initialization | 2.278 m | 14.703 m | 15.321 m |
+| **PCA + ICP (primary method)** | **0.2205 m** | **0.885 m** | **15.511 m** |
+| PCA + SegFormer ranking + ICP | 0.2205 m | 0.885 m | 15.511 m |
 
-## Controlled experiment
+The two full methods use the same cap of 500 updates per distance gate and select identical transforms in all three runs. For geometry alone, increasing the cap from 30 to 200 reduced the median from 1.350 m to 0.2205 m. Increasing it to 500 changed the median by less than 0.01 mm. Two of three runs reached the final stopping tolerance at each larger cap. [Iteration comparison](results/ablation/iteration_comparison.csv) · [Example 4 × 4 matrix](results/ablation/pca_icp/17/T_final_local.txt)
 
-The published study contains **only capture 0929**. It compares:
+The high RMSE reflects areas with poor LAS coverage. About 2% of held-out centers had no LAS return within 2 m horizontally and contributed about 99.5% of the sum of squared distances. The median measures agreement with the reference on this single, previously explored capture. Independent survey control was unavailable. [Controlled report](results/ablation/inspection.html)
 
-1. **PCA only** — four proper sign hypotheses, selected by training geometry.
-2. **PCA + ICP** — the same PCA pool, geometric selection and robust similarity refinement.
-3. **PCA + semantic ranking + ICP** — the same pool and refinement budget, with class-balanced SegFormer label distances added to candidate ranking.
+## SegFormer ablation on 0929
 
-All variants use the same **48,081 held-out Gaussian centers** and LAS reference.
-The primary comparison refines one candidate. A **16-setting × 3-seed ablation**
-tests candidate budget, semantic weight, confidence filtering, trimming, voxel
-resolution, shuffled source labels, and **30 / 200 / 500 iterations per gate**.
-No RTK, fitted baseline pose or manual initialization is used in these controlled
-fits. The primary cap is 500, with early stopping at the original tolerances.
+SegFormer predicts classes such as built surface, bare ground and vegetation in rendered views. We transferred confident labels to 3D observations and tested whether they helped rank PCA starts or weight correspondences in the final ICP stages. Ranking reproduced the geometric result above. In a visual review of 12 flagged building–ground conflicts, five source patches appeared to be mislabeled and seven pairs remained unresolved. None supplied a verified example of an incorrect correspondence accepted by ICP. [Reviewed pairs](results/semantic_label_audit_0929/review_comparison.csv)
 
-**Correction:** the earlier 30-step results were iteration-limited. They are
-[preserved in the archive](results/ablation_30_iterations/ARCHIVE.md), together
-with a new numerical reproduction of their matrices and metrics. The current
-report distinguishes a converged terminal update from reaching the iteration cap.
+| Timing experiment on Apple M2 Pro | PCA + ICP | With SegFormer labels |
+|---|---:|---:|
+| Complete run, labels generated per run | 19.73 s | 113.75 s |
+| ICP alone, labels already available | 16.11 s | 15.97 s |
+| Complete registration, labels already available | 18.75 s | 19.54 s |
 
-| Primary method | Mean median, m | Mean P90, m | Mean RMSE, m | Terminal convergence |
-|---|---:|---:|---:|---:|
-| PCA only | 2.278 | 14.703 | 15.321 | N/A |
-| PCA + ICP | 0.220 | 0.885 | 15.511 | 2/3 |
-| PCA + semantic ranking + ICP | 0.220 | 0.885 | 15.511 | 2/3 |
+Fresh segmentation and label preparation took **94.94 s** on average across three seeds. The cached experiment used eight seeds and two repeats per method per seed (32 runs). The paired difference in ICP time was **−0.14 s** (95% bootstrap interval **−1.12 to +0.61 s**). The median LAS distance rounded to **22.05 cm** for both methods, and every paired difference in median and 90th-percentile distance was below 0.5 mm. [Fresh-label timing](results/timing_0929/summary.json) · [Cached-label timing](results/cached_timing_0929/summary.json) · [Paired measurements](results/cached_timing_0929/pairs.csv)
 
-Values average the per-run metrics over three sampling seeds. Semantic ranking
-selects the same final matrices as geometry in the primary comparison and gives
-no additional pose benefit here. It does not constrain ICP correspondences.
+![Fresh-label wall time and cached-label paired timing intervals](docs/research_paper/figures/04_timing.png)
 
-The geometric branch's mean median is 1.350 m with a 30-step cap, 0.220 m with 200, and 0.220 m with 500. These comparisons keep the fitting samples, distance gates and evaluation cohort fixed.
+## BIM inspection and camera localization
 
-The full untrimmed cohort retains extreme distances: the low median is not an
-error bound for the whole scene, and RMSE remains much larger. Iteration-limited
-settings stay in the tables. Numerical convergence is not survey validation. In the primary geometric branch, 2/3 runs reach the terminal tolerance; the other runs remain explicitly flagged.
-
-The report includes every run, stage-by-stage metrics, paired spatial-block
-bootstrap intervals, class-label images, candidate traces, and **local/global
-4×4 transformation matrices**. The [numerical verifier](results/ablation/verification.json)
-recomputes distances and candidate selection, checks every stop reason, and
-probes additional terminal updates for stationarity and oscillation.
-
-## What is separate
-
-- **Viewer baseline:** the historical 0929 RTK/COLMAP-assisted full-scene export.
-  It is preserved for inspection and has not been replaced by the PCA experiment.
-  Its original overlap-filtered median was about 0.219 m. Re-evaluating its saved
-  transform on the exact new cohort gives **0.223 m**.
-  This is a comparison only; its pose is never supplied to the new fits.
-- **BIM:** three IFC revisions are placed in the shared local frame. BIM is not
-  used as a target or an accuracy certificate for the controlled registration.
-- **Photo-to-camera pose:** SIFT/RootSIFT retrieval and matching, LAS depths,
-  EPnP-RANSAC and LM refinement. All 12 historical queries passed the internal
-  gate; median camera-center difference from COLMAP was 0.167 m. Reference camera
-  poses are inputs; query pose is used only for evaluation.
+The viewer displays a historical RTK/COLMAP-assisted scene export alongside LAS and three supplied IFC revisions in the shared coordinate frame. The controlled PCA + ICP experiment estimates its own transforms using LAS. In the separate photo experiment, RootSIFT matches and LAS depths supplied 2D–3D correspondences for camera pose estimation. All 12 calibrated queries passed the internal check, with a median camera-center difference of 0.167 m relative to COLMAP. [BIM inspection](results/0929_bim/BIM_CHECK.md) · [Camera experiment](results/camera_localization/REPORT.md)
 
 ## Run locally
 
+Read the paper and inspect the published tables and figures directly on GitHub. To browse the HTML reports locally, run the following from the project root:
+
 ```sh
-python3.11 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-npm ci --prefix viewer
-python -m unittest discover -s scripts -p 'test_*.py' -v
-python scripts/serve_viewer.py
+python3 scripts/serve_viewer.py
 ```
 
-Open [the local viewer](http://127.0.0.1:8765/viewer/) or
-[the controlled HTML report](http://127.0.0.1:8765/results/ablation/inspection.html).
-The report and its figures work without the raw dataset. The viewer requires the
-large local scene exports. GitHub displays Markdown; serve the repository locally
-to render the HTML report. See [reproduction instructions](docs/REPRODUCING.md).
-For a guided review and the 200-step results, see [the supervisor checklist](docs/SUPERVISOR_REVIEW.md).
+Open the [registration report](http://127.0.0.1:8765/results/ablation/inspection.html), [fresh-label timing report](http://127.0.0.1:8765/results/timing_0929/inspection.html) or [cached-label timing report](http://127.0.0.1:8765/results/cached_timing_0929/inspection.html). The [3D viewer](http://127.0.0.1:8765/viewer/) also requires local scene exports and browser dependencies.
 
-## Limits
-
-This is one previously explored capture, not an independent new-site test.
-Pretrained SegFormer labels and rendering settings were developed previously.
-Held-out centers do not enter fitting, but spatial dependence, overlapping
-Gaussian footprints, and shared reconstruction photographs remain. LAS is a
-reference, not surveyed ground truth. Reported distances are reference agreement,
-not certified positional accuracy, segmentation IoU or construction tolerances.
-No further dataset is assumed to be available.
-
-## Publication scope
-
-Only 0929 results and supporting code are published. Raw PLY/LAS/IFC inputs,
-photographs, semantic arrays, pretrained weights and full scene exports stay
-outside GitHub. This edition is published in a new independent repository with
-only its single-date history. The former repository and full research archive
-remain private; their history is not imported into this repository.
+Only capture **0929** is represented in this public study. Full numerical reruns require authorized inputs. Raw PLY, LAS, IFC files, photographs, label arrays, model weights and full scene exports stay outside the public repository. [Setup and commands](docs/REPRODUCING.md) · [Supervisor review and 200-step results](docs/SUPERVISOR_REVIEW.md)

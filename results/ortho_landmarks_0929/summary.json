@@ -1,0 +1,116 @@
+{
+  "starts": {
+    "rgb": {
+      "accepted": true,
+      "matches": 194,
+      "inliers": 89,
+      "cells": 62,
+      "initial_cm": 27.06798531419542,
+      "final_cm": 22.05401427877554,
+      "recovered": 3
+    },
+    "veto": {
+      "accepted": true,
+      "matches": 192,
+      "inliers": 88,
+      "cells": 61,
+      "initial_cm": 27.083428774316182,
+      "final_cm": 22.05401427877546,
+      "recovered": 3
+    },
+    "veto_shuffled": {
+      "accepted": true,
+      "matches": 188,
+      "inliers": 85,
+      "cells": 59,
+      "initial_cm": 26.973328320253287,
+      "final_cm": 22.05401427877542,
+      "recovered": 3
+    },
+    "within": {
+      "accepted": true,
+      "matches": 57,
+      "inliers": 9,
+      "cells": 8,
+      "initial_cm": 80.63906104000276,
+      "final_cm": 22.047892156369496,
+      "recovered": 3
+    },
+    "within_shuffled": {
+      "accepted": false,
+      "matches": 51,
+      "inliers": 0,
+      "cells": 0
+    },
+    "known_rgb": {
+      "accepted": true,
+      "matches": 61,
+      "inliers": 12,
+      "cells": 11,
+      "initial_cm": 26.265730251221974,
+      "final_cm": 22.0478921563806,
+      "recovered": 3
+    },
+    "context": {
+      "accepted": true,
+      "matches": 144,
+      "inliers": 70,
+      "cells": 48,
+      "initial_cm": 26.922133033170276,
+      "final_cm": 22.054014278776123,
+      "recovered": 3
+    },
+    "coverage": {
+      "accepted": true,
+      "matches": 151,
+      "inliers": 66,
+      "cells": 45,
+      "initial_cm": 27.45723534690133,
+      "final_cm": 22.054014278777096,
+      "recovered": 3
+    },
+    "context_shuffle": {
+      "accepted": true,
+      "matches": 137,
+      "inliers": 64,
+      "cells": 46,
+      "initial_cm": 26.18291288884853,
+      "final_cm": 22.053740998787408,
+      "recovered": 3
+    }
+  },
+  "refined_cm": {
+    "geometry": 22.049509927619937,
+    "rgb": 22.293429234014813,
+    "veto": 22.296593881227757,
+    "veto_shuffled": 22.311863973241845,
+    "within": 22.127610178148807,
+    "known_rgb": 22.288112698853745
+  },
+  "controls": {
+    "spatial_mask": {
+      "accepted": 20,
+      "median_cm": 31.552464917780448,
+      "as_good": 3
+    },
+    "class_permutation": {
+      "accepted": 0,
+      "median_cm": null,
+      "as_good": 0
+    }
+  },
+  "area_checks": {
+    "known_rgb": {
+      "accepted": 8,
+      "paired": 8,
+      "better": 5,
+      "median_difference_cm": -0.16943607085401213
+    },
+    "within": {
+      "accepted": 8,
+      "paired": 8,
+      "better": 4,
+      "median_difference_cm": 0.3846914457941025
+    }
+  }
+}

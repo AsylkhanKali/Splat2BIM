@@ -1,0 +1,32 @@
+{
+  "schedule": [
+    [
+      17,
+      "geometry"
+    ],
+    [
+      17,
+      "semantic"
+    ],
+    [
+      29,
+      "semantic"
+    ],
+    [
+      29,
+      "geometry"
+    ],
+    [
+      43,
+      "geometry"
+    ],
+    [
+      43,
+      "semantic"
+    ]
+  ],
+  "processor": "Apple M2 Pro",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "equal_accuracy": "Per paired seed <=2 mm absolute difference in both median and P90. Validate on the frozen 48081 points outside timing.",
+  "scope": "Fresh processes from launch to matrix and trace on disk, installed dependencies and weights, preconfigured up axes, normal OS caches. Semantic arm runs the existing full two-model segmentation command each time and uses its newly generated files for PCA ranking and soft conflicts in the final two ICP gates."
+}

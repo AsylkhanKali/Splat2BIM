@@ -1,0 +1,25 @@
+pair,stratum,source_card,target_card,original,original_las,review_3dgs,review_las,source_index,reason,nadir,oblique,visible_0,score_0,visible_-25,score_-25,visible_25,score_25
+P01,agree_built,V17,V37,built,built,built,built,23089,Regular roof array bounded by parapets,built,built,True,0.7810443043708801,True,0.3879067003726959,True,0.5747944712638855
+P02,conflict,V01,V36,ground,built,built,built,24296,Repeating roof modules inside a rectangular frame,ground,ground,True,0.30557793378829956,True,0.0891341120004654,True,0.5524974465370178
+P03,conflict,V26,V42,ground,built,uncertain,uncertain,32328,Dark band alongside the platform could be a road or shadow,ground,ground,False,,False,,False,
+P04,agree_ground,V43,V22,ground,ground,uncertain,uncertain,105928,Narrow service corridor with indistinct objects,ground,ground,True,0.07548841834068298,True,0.026188258081674576,True,0.03358720988035202
+P05,agree_ground,V13,V15,ground,ground,ground,ground,55938,Light unfinished track between rubble piles,ground,ground,True,0.004210460465401411,True,0.0008267799858003855,True,0.018056532368063927
+P06,agree_ground,V02,V06,ground,ground,ground,ground,54212,Patch of exposed rubble and stone,ground,ground,True,0.01808108389377594,True,0.006092534400522709,True,0.004087183158844709
+P07,agree_ground,V03,V46,ground,ground,uncertain,uncertain,97774,Narrow light strip beside an area with missing image coverage,ground,ground,True,0.002466458361595869,True,0.007040542084723711,False,
+P08,conflict,V04,V11,ground,built,built,built,40075,Apparent structural floor inside a continuous rectangular rim,ground,ground,True,0.45427942276000977,True,0.3802874684333801,True,0.5901851654052734
+P09,conflict,V38,V33,ground,built,uncertain,uncertain,33443,Marker is on outer edge against missing surface detail,ground,ground,True,0.29095542430877686,False,,True,0.17434324324131012
+P10,agree_built,V39,V25,built,built,built,uncertain,23570,Apparent structural floor enclosed by a regular perimeter,built,built,True,0.8161607980728149,True,0.6976542472839355,True,0.9558385014533997
+P11,conflict,V35,V27,ground,built,uncertain,uncertain,20726,Corner of structure and adjacent clutter both under the marker,ground,ground,True,0.46039992570877075,True,0.5263753533363342,True,0.4547036588191986
+P12,agree_ground,V19,V40,ground,ground,ground,ground,68147,Exposed stone and rubble field,ground,ground,True,0.013028950430452824,True,0.003130718134343624,True,0.04348636418581009
+P13,conflict,V34,V45,ground,built,built,built,41685,Light perimeter framing continuing along the rectangular block,ground,ground,False,,True,0.26619023084640503,False,
+P14,agree_built,V23,V08,built,built,built,built,34560,Continuous roof structure with repetitive panel rows,built,built,True,0.7597887516021729,False,,True,0.6268987059593201
+P15,conflict,V29,V48,ground,built,built,built,27799,Rows of modules inside a rectangular roof,ground,ground,True,0.36333927512168884,True,0.06051124632358551,True,0.6472429037094116
+P16,agree_ground,V10,V14,ground,ground,uncertain,uncertain,80560,Work yard with objects at the marked pixel,ground,ground,True,0.010335203260183334,True,0.002164033707231283,True,0.011444540694355965
+P17,agree_built,V47,V05,built,built,built,built,29577,Rectangular roof with rows of panels and framing,built,built,True,0.9191685914993286,True,0.5633455514907837,True,0.6920737624168396
+P18,agree_built,V32,V07,built,built,built,uncertain,18198,Repeated fixed-looking floor grid inside a continuous rim,built,built,True,0.8515430092811584,True,0.8023284673690796,True,0.9016973972320557
+P19,conflict,V44,V41,ground,built,uncertain,uncertain,32354,Junction at underside of platform close to shadow,ground,ground,True,0.3941592276096344,False,,True,0.3404701054096222
+P20,agree_built,V28,V12,built,built,built,uncertain,28260,Framed linear link with visible transverse members,built,built,True,0.6582443714141846,False,,True,0.46249234676361084
+P21,conflict,V21,V30,ground,built,uncertain,uncertain,26466,Marker straddles the shadow below the bright slab edge,ground,ground,False,,False,,True,0.16420336067676544
+P22,conflict,V24,V09,ground,built,built,uncertain,32339,Regularly framed link joins two engineered surfaces,ground,ground,True,0.41495370864868164,False,,True,0.3882896602153778
+P23,conflict,V20,V16,ground,built,uncertain,built,2824,Small blue object could be a container or shelter,ground,ground,True,0.258850634098053,True,0.2603992223739624,True,0.3010013997554779
+P24,conflict,V31,V18,ground,built,uncertain,uncertain,33420,Dark strip beside the framed link has little surface detail,ground,ground,True,0.25987929105758667,False,,True,0.19191676378250122
