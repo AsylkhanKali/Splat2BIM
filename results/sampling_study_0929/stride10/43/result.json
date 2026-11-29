@@ -1,0 +1,300 @@
+{
+  "protocol": "stride10",
+  "seed": 43,
+  "start": 0,
+  "matrix": [
+    [
+      -23.67199258934926,
+      -5.4311693306147735,
+      -58.549577823973586,
+      1.316431730763489
+    ],
+    [
+      46.927718073352274,
+      36.285890497175,
+      -22.339143315463538,
+      90.89970909241079
+    ],
+    [
+      35.43077673565363,
+      -51.68897800637141,
+      -9.53013690243467,
+      99.05935791912873
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "parts": {
+    "scale": 63.38701678430531,
+    "rotation": [
+      [
+        -0.37345175384891227,
+        -0.08568267771767951,
+        -0.9236840727685187
+      ],
+      [
+        0.7403364356621942,
+        0.5724498854497191,
+        -0.3524245886421765
+      ],
+      [
+        0.5589595240965233,
+        -0.8154505548393256,
+        -0.15034840549231118
+      ]
+    ],
+    "translation_local_m": [
+      1.316431730763489,
+      90.89970909241079,
+      99.05935791912873
+    ]
+  },
+  "convergence": {
+    "terminal_converged": false,
+    "stages_at_limit": 9,
+    "total_iterations": 1800
+  },
+  "trace": [
+    {
+      "stage": "point_to_point",
+      "gate_m": 40.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.03294044837938336,
+      "tolerance": 0.0004,
+      "update_measure": "RMS correspondence displacement, metres",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_point",
+      "gate_m": 20.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.053402675930120415,
+      "tolerance": 0.0002,
+      "update_measure": "RMS correspondence displacement, metres",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_point",
+      "gate_m": 10.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.012905560975359644,
+      "tolerance": 0.0001,
+      "update_measure": "RMS correspondence displacement, metres",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_point",
+      "gate_m": 5.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.034469790380953,
+      "tolerance": 5e-05,
+      "update_measure": "RMS correspondence displacement, metres",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_plane",
+      "gate_m": 18.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.06953008012480213,
+      "tolerance": 1e-06,
+      "update_measure": "Norm of bounded rotation/translation/log-scale increment",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_plane",
+      "gate_m": 9.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.05373814762558831,
+      "tolerance": 1e-06,
+      "update_measure": "Norm of bounded rotation/translation/log-scale increment",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_plane",
+      "gate_m": 4.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.603792138107169e-05,
+      "tolerance": 1e-06,
+      "update_measure": "Norm of bounded rotation/translation/log-scale increment",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_plane",
+      "gate_m": 2.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.6037921389805783e-05,
+      "tolerance": 1e-06,
+      "update_measure": "Norm of bounded rotation/translation/log-scale increment",
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "stage": "point_to_plane",
+      "gate_m": 1.0,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.6037921372802515e-05,
+      "tolerance": 1e-06,
+      "update_measure": "Norm of bounded rotation/translation/log-scale increment",
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "fit_points": 10000,
+  "fit_cells": 746,
+  "seconds": {
+    "load_split": 0.1283728339985828,
+    "prep_pca_rank": 0.03545733300052234,
+    "icp": 17.42036295899925,
+    "eval_all_heldout_nearest": 0.20787695800026995,
+    "pose_total": 17.584193125998354
+  },
+  "metrics": {
+    "original_48k": {
+      "point": {
+        "n": 48081,
+        "median_m": 0.22047444981947792,
+        "p90_m": 0.8850319753674748,
+        "rmse_m": 15.508298794107775,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      },
+      "covered": {
+        "n": 47088,
+        "median_m": 0.21691449367633395,
+        "p90_m": 0.7539710559743731,
+        "rmse_m": 1.0881668309121828,
+        "within_025m": 0.589513251783894,
+        "within_05m": 0.832059123343527,
+        "within_1m": 0.9320633707101597
+      },
+      "covered_fraction": 0.9793473513446059,
+      "cell_balanced": {
+        "cells": 776,
+        "median_m": 0.37538891091513304,
+        "p90_m": 128.7702561135605
+      },
+      "point_on_surface_supported": {
+        "n": 43879,
+        "median_m": 0.20630743010884975,
+        "p90_m": 0.5171085962565659,
+        "rmse_m": 0.3178474792060328,
+        "within_025m": 0.6326260853711343,
+        "within_05m": 0.8929100480867841,
+        "within_1m": 1.0
+      },
+      "plane": {
+        "n": 43879,
+        "median_m": 0.10847998411177835,
+        "p90_m": 0.4532904447874311,
+        "rmse_m": 0.26158011121620894,
+        "within_025m": 0.7633264203833269,
+        "within_05m": 0.9178422480001823,
+        "within_1m": 1.0
+      },
+      "surface_supported_fraction": 0.9126058110272249
+    },
+    "all_heldout": {
+      "point": {
+        "n": 482389,
+        "median_m": 0.22086184658942262,
+        "p90_m": 0.8763985486368353,
+        "rmse_m": 15.286394710856074,
+        "within_025m": 0.5767772482374184,
+        "within_05m": 0.8164655495875736,
+        "within_1m": 0.9135925570442112
+      },
+      "covered": {
+        "n": 472482,
+        "median_m": 0.21746459929000733,
+        "p90_m": 0.7495113622622058,
+        "rmse_m": 1.0234936069310923,
+        "within_025m": 0.5888711104338367,
+        "within_05m": 0.833585194779907,
+        "within_1m": 0.9327487607993532
+      },
+      "covered_fraction": 0.9794626328543976,
+      "cell_balanced": {
+        "cells": 956,
+        "median_m": 0.7173180595806392,
+        "p90_m": 132.93569740026425
+      },
+      "point_on_surface_supported": {
+        "n": 440597,
+        "median_m": 0.20667849853016781,
+        "p90_m": 0.5150694932290562,
+        "rmse_m": 0.3180899866154727,
+        "within_025m": 0.631486369630297,
+        "within_05m": 0.8939098541297376,
+        "within_1m": 1.0
+      },
+      "plane": {
+        "n": 440597,
+        "median_m": 0.10893571424157582,
+        "p90_m": 0.4531785022394362,
+        "rmse_m": 0.26176777841300786,
+        "within_025m": 0.7639316654448396,
+        "within_05m": 0.9176934931467986,
+        "within_1m": 1.0
+      },
+      "surface_supported_fraction": 0.913364525310486
+    },
+    "translucent_heldout": {
+      "point": {
+        "n": 200209,
+        "median_m": 0.42657363502237927,
+        "p90_m": 2.999257684302885,
+        "rmse_m": 17.54563889897578,
+        "within_025m": 0.3250653067544416,
+        "within_05m": 0.5416839402824049,
+        "within_1m": 0.7087943099461064
+      },
+      "covered": {
+        "n": 194900,
+        "median_m": 0.40614547107229004,
+        "p90_m": 2.5176186735508854,
+        "rmse_m": 2.5397771906861424,
+        "within_025m": 0.3339199589533094,
+        "within_05m": 0.5564391995895331,
+        "within_1m": 0.7281015905592612
+      },
+      "covered_fraction": 0.973482710567457,
+      "cell_balanced": {
+        "cells": 1219,
+        "median_m": 4.996389894402642,
+        "p90_m": 135.41344007238564
+      },
+      "point_on_surface_supported": {
+        "n": 141825,
+        "median_m": 0.2696382775324727,
+        "p90_m": 0.7353960291413758,
+        "rmse_m": 0.4209412244615601,
+        "within_025m": 0.4588824255244139,
+        "within_05m": 0.7646747752511899,
+        "within_1m": 1.0
+      },
+      "plane": {
+        "n": 141825,
+        "median_m": 0.18113784700724284,
+        "p90_m": 0.6769546262288815,
+        "rmse_m": 0.3685449394299143,
+        "within_025m": 0.5927868852459016,
+        "within_05m": 0.8061836770668077,
+        "within_1m": 1.0
+      },
+      "surface_supported_fraction": 0.7083847379488435
+    }
+  },
+  "reproduces_archived_200_iteration_pose": true
+}

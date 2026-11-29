@@ -1,0 +1,62 @@
+{
+  "date": "0929",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "protocols": [
+    {
+      "name": "stride10",
+      "stride": 10,
+      "selection": "random",
+      "budget": 10000
+    },
+    {
+      "name": "full_random",
+      "stride": 1,
+      "selection": "random",
+      "budget": 10000
+    },
+    {
+      "name": "full_spatial",
+      "stride": 1,
+      "selection": "spatial",
+      "budget": 10000
+    },
+    {
+      "name": "full_spatial40",
+      "stride": 1,
+      "selection": "spatial",
+      "budget": 40000
+    },
+    {
+      "name": "full_spatial_fit",
+      "stride": 1,
+      "selection": "spatial",
+      "rank_selection": "random",
+      "budget": 10000
+    }
+  ],
+  "iterations_per_gate": 200,
+  "pose_pipeline": "Four PCA hypotheses, geometric 75th-percentile ranking on 4096 points, one start, point-to-point then point-to-plane ICP (trim 0.75, fine voxel 0.6 m)",
+  "heldout_rule": "sum(floor(source_xyz / 0.4)) modulo 4 == 0; identical for every protocol, so no protocol fits on any held-out center",
+  "spatial_cell_source_units": 0.1,
+  "balance_cell_source_units": 0.1,
+  "coverage_rule": "transformed center within 1 m horizontally of any LAS return",
+  "surface_rule": "LAS voxelized at 0.2 m, normals from <=30 neighbours within 1 m; |(p-q).n| for nearest voxel point within 1 m",
+  "input_sha256": {
+    "assets/0929/0929.ply": "1976c0f7301fde4b9fd55564a20297eb614339eaf061af109d038825ecbdd828",
+    "assets/0929/0929.las": "f29f15e7bfede278be3b4259ca2c309463edcb84f5863ad8120a4baabe7ded05",
+    "results/ablation/evaluation.npz": "3857850b4895fbf6348cc45fd8a6ff9eb2f4ef64d4ddecfa69ad731f4b4a98b0"
+  },
+  "runtime": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "open3d": "0.20.0",
+    "laspy": "2.7.0",
+    "plyfile": "1.1.5"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "frozen_at_utc": "2026-11-29T17:13:53Z"
+}

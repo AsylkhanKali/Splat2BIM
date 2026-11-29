@@ -29,3 +29,4 @@ results/**
 !results/**/*.png
 !results/**/*.jpg
 !results/**/*.svg
+.deps/

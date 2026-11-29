@@ -1,0 +1,77 @@
+{
+  "full": {
+    "stride": 1,
+    "records_considered": 2874168,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 832270,
+    "excluded_alpha_at_most_005": 16437,
+    "excluded_alpha_005_to_rule": 815833,
+    "kept": 2041898
+  },
+  "stride10": {
+    "stride": 10,
+    "records_considered": 287417,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 83504,
+    "excluded_alpha_at_most_005": 1654,
+    "excluded_alpha_005_to_rule": 81850,
+    "kept": 203913,
+    "fit_records": 152324,
+    "heldout_records": 48081
+  },
+  "full_random": {
+    "stride": 1,
+    "records_considered": 2874168,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 832270,
+    "excluded_alpha_at_most_005": 16437,
+    "excluded_alpha_005_to_rule": 815833,
+    "kept": 2041898,
+    "fit_records": 1524405,
+    "heldout_records": 482389
+  },
+  "full_spatial": {
+    "stride": 1,
+    "records_considered": 2874168,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 832270,
+    "excluded_alpha_at_most_005": 16437,
+    "excluded_alpha_005_to_rule": 815833,
+    "kept": 2041898,
+    "fit_records": 1524405,
+    "heldout_records": 482389
+  },
+  "full_spatial40": {
+    "stride": 1,
+    "records_considered": 2874168,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 832270,
+    "excluded_alpha_at_most_005": 16437,
+    "excluded_alpha_005_to_rule": 815833,
+    "kept": 2041898,
+    "fit_records": 1524405,
+    "heldout_records": 482389
+  },
+  "full_spatial_fit": {
+    "stride": 1,
+    "records_considered": 2874168,
+    "nonfinite_coordinates_or_opacity": 0,
+    "opacity_rule": "logit > 0 (alpha > 0.500)",
+    "excluded_by_opacity": 832270,
+    "excluded_alpha_at_most_005": 16437,
+    "excluded_alpha_005_to_rule": 815833,
+    "kept": 2041898,
+    "fit_records": 1524405,
+    "heldout_records": 482389
+  },
+  "cohort_sizes": {
+    "original_48k": 48081,
+    "all_heldout": 482389,
+    "translucent_heldout": 200209
+  }
+}
