@@ -1,0 +1,60 @@
+{
+  "id": "H06",
+  "title": "Weight by normal reliability",
+  "seed": 29,
+  "status": "evaluated",
+  "config": {
+    "id": "H06",
+    "title": "Weight by normal reliability",
+    "weighting": "planarity"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22035123725067682,
+    "p90_m": 0.8854294933842655,
+    "rmse_m": 15.51208254639725,
+    "within_025m": 0.5777126099706745,
+    "within_05m": 0.8154780474615753,
+    "within_1m": 0.9129385828081779
+  },
+  "parts": {
+    "scale": 63.3964423557247,
+    "rotation": [
+      [
+        -0.3734250691765537,
+        -0.08569044497086843,
+        -0.9236941405850707
+      ],
+      [
+        0.7403581567893209,
+        0.5724300862353757,
+        -0.3524111179405554
+      ],
+      [
+        0.558948582059199,
+        -0.8154636374561659,
+        -0.1503181246580906
+      ]
+    ],
+    "translation_local_m": [
+      1.3077871188753978,
+      90.90139964533886,
+      99.07201952221344
+    ]
+  },
+  "training_median_m": 0.2140255666193348,
+  "incremental_seconds": 0.07321254199996474,
+  "shared_target_prepare_seconds": 8.749993867240846e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 10,
+      "pairs": 7500,
+      "last_update": 4.3996669582914463e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

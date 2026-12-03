@@ -1,0 +1,60 @@
+{
+  "id": "H04",
+  "title": "Spatially balanced fitting sample",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H04",
+    "title": "Spatially balanced fitting sample",
+    "source": "balanced"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22065858611681707,
+    "p90_m": 0.8851138159586767,
+    "rmse_m": 15.509955894026941,
+    "within_025m": 0.5765271105010296,
+    "within_05m": 0.8152492668621701,
+    "within_1m": 0.9132505563528213
+  },
+  "parts": {
+    "scale": 63.39466888165364,
+    "rotation": [
+      [
+        -0.37345647514527164,
+        -0.08566280809944998,
+        -0.9236840068338045
+      ],
+      [
+        0.7403490848997784,
+        0.5724363843956841,
+        -0.35241994595653325
+      ],
+      [
+        0.5589396153970067,
+        -0.8154621199838487,
+        -0.1503596927749536
+      ]
+    ],
+    "translation_local_m": [
+      1.3159096252041527,
+      90.89246180498878,
+      99.07871320192888
+    ]
+  },
+  "training_median_m": 0.2157223621038296,
+  "incremental_seconds": 0.09733491699989827,
+  "shared_target_prepare_seconds": 9.58000327955233e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 13,
+      "pairs": 7246,
+      "last_update": 4.08453475047937e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

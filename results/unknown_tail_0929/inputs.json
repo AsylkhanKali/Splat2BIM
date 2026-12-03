@@ -1,0 +1,17 @@
+{
+  "assets/0929/0929.ply": "1976c0f7301fde4b9fd55564a20297eb614339eaf061af109d038825ecbdd828",
+  "assets/0929/0929.las": "f29f15e7bfede278be3b4259ca2c309463edcb84f5863ad8120a4baabe7ded05",
+  "results/segmentation/source_labels.npz": "63369abb26730e104f3a0807059e4a4fc3232d35fd5085e91c505dd6a56b43b0",
+  "results/segmentation/target_labels.npz": "ac112596088727f21315cd531b8218dc0c0cf03bce7896d84660c0dbbfc04a67",
+  "results/unknown_tail_0929/protocol.json": "d843d02beba63ae053ada536239417d00be60096e52955733d0375e492152d39",
+  "results/ablation/evaluation.npz": "3857850b4895fbf6348cc45fd8a6ff9eb2f4ef64d4ddecfa69ad731f4b4a98b0",
+  "results/semantic_exclusion_0929/training_tail.csv": "988d8b54e8ce3357d6c1bfb7aca4e7c7661d7522de26ba4bf200b56866b8590c",
+  "results/structural_sampling_0929/protocol.json": "bc51a557c7dae52f2c3f4a7947ef72ac6197e3d512da28d2e69ccf27fe0af9e6",
+  "scripts/audit_unknown_tail.py": "5015197a2a2942f41893ad64ab0ee0dcde8950aba3232992cb4fe0e603389b84",
+  "results/ablation/iteration_budget_200/17/result.json": "6615ef48676aa84ef6b6a8c31b64cf2e2734ce524cf211f57eec590e8bfc0cbb",
+  "results/ablation/iteration_budget_200/29/result.json": "520053ddfcae67f196862be29512fa05eb19406022a83d7cb88b39a793ea791a",
+  "results/ablation/iteration_budget_200/43/result.json": "a80334797349d1ad946cb53ffcef9784b2af69dce816af84b323863c830e0aac",
+  "results/semantic_exclusion_0929/runs/indices_17.npz": "966bf9f2c4a0ad937a2f1441e8821e0717242782a305c46bd8346b7c28d2171a",
+  "results/semantic_exclusion_0929/runs/indices_29.npz": "fd9929f363a9f1b3c6f301b13ed4c8862a1c9fc7d27060c338b6c3fdb97836f0",
+  "results/semantic_exclusion_0929/runs/indices_43.npz": "89f16897f2388db05250648b3b187ff29aaba67ce851e2e16bb8836694562a0f"
+}

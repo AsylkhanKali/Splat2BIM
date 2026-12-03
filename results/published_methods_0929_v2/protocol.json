@@ -1,0 +1,124 @@
+{
+  "date": "0929",
+  "created_utc": "2026-11-16T09:17:15Z",
+  "methods": [
+    {
+      "id": "production_control",
+      "label": "Common Sim(3) refinement only",
+      "kind": "identity"
+    },
+    {
+      "id": "plane_control",
+      "label": "Open3D rigid point-to-plane",
+      "kind": "plane"
+    },
+    {
+      "id": "symmetric",
+      "label": "Symmetric ICP",
+      "kind": "symmetric"
+    },
+    {
+      "id": "ndt",
+      "label": "Normal Distributions Transform",
+      "kind": "ndt"
+    },
+    {
+      "id": "vgicp_100",
+      "label": "Voxelized GICP \u00b7 1.0 m",
+      "kind": "vgicp",
+      "resolution": 1.0
+    },
+    {
+      "id": "vgicp_050",
+      "label": "Voxelized GICP \u00b7 0.5 m",
+      "kind": "vgicp",
+      "resolution": 0.5
+    },
+    {
+      "id": "fricp_point",
+      "label": "Fast Robust ICP \u00b7 point-to-point",
+      "kind": "native",
+      "mode": 3
+    },
+    {
+      "id": "fricp_plane",
+      "label": "Fast Robust ICP \u00b7 point-to-plane",
+      "kind": "native",
+      "mode": 5
+    },
+    {
+      "id": "sparse_point",
+      "label": "Sparse ICP \u00b7 point-to-point",
+      "kind": "native",
+      "mode": 6
+    },
+    {
+      "id": "sparse_plane",
+      "label": "Sparse ICP \u00b7 point-to-plane",
+      "kind": "native",
+      "mode": 7
+    }
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "starts": [
+    "final",
+    "coarse"
+  ],
+  "references": {
+    "symmetric": "https://gfx.cs.princeton.edu/pubs/Rusinkiewicz_2019_ASO/index.php",
+    "symmetric_implementation": "https://www.open3d.org/docs/latest/tutorial/pipelines/icp_registration.html",
+    "ndt": "https://www.open3d.org/docs/latest/tutorial/pipelines/ndt_registration.html",
+    "vgicp": "https://github.com/koide3/small_gicp",
+    "fricp": "https://arxiv.org/abs/2007.07627",
+    "fricp_implementation": "https://github.com/yaoyx689/Fast-Robust-ICP",
+    "sparse": "https://github.com/OpenGP/sparseicp"
+  },
+  "input_sha256": {
+    "assets/0929/0929.ply": "1976c0f7301fde4b9fd55564a20297eb614339eaf061af109d038825ecbdd828",
+    "assets/0929/0929.las": "f29f15e7bfede278be3b4259ca2c309463edcb84f5863ad8120a4baabe7ded05",
+    "results/ablation/evaluation.npz": "3857850b4895fbf6348cc45fd8a6ff9eb2f4ef64d4ddecfa69ad731f4b4a98b0",
+    "scripts/published_registration_methods.py": "9b54372ef57d5063f989f5d228a505cf99dc7ffb340fb4be1af2f7617b489e60",
+    "scripts/published_icp_bridge.cpp": "f638bb2590c3353d8fb7a51eea4c86706051d92f6f0d5bf2c234c75de3a1d2f5",
+    "scripts/accuracy_hypotheses.py": "78e3d876103340544823a9bfd2dd47f68464d1e4266b257c76ef22cc114f8c5c",
+    "scripts/registration_ablation.py": "29a4a737a2f26fd13d4ecafc870c5189e7f478e947df361b0b7d9b23fdbde546",
+    "results/ablation/iteration_budget_200/17/T_final_local.txt": "80d043e7e5c37c7d403cc1b401c0cc8162fda8000da857c750bc19d484ecfde1",
+    "results/ablation/iteration_budget_200/17/T_point_to_point_icp_local.txt": "d8ea781bfc4cd7f8ceaaa704fdbdcd065248187ce127836ad7f8ca1f3cfdba04",
+    "results/ablation/iteration_budget_200/29/T_final_local.txt": "6b01e2628bb72307f6ef886be97bee17d2b5d521bc5cc19a32dc75d2394b905b",
+    "results/ablation/iteration_budget_200/29/T_point_to_point_icp_local.txt": "b4304eddc26b1be75811ddf3ba95d7ed51cb38dd758bcc8750f13d878d494ae2",
+    "results/ablation/iteration_budget_200/43/T_final_local.txt": "bae6e8045a56dd6d4a894236516df613cd7f5d7ca035f1f4c0b6e854c55e77d9",
+    "results/ablation/iteration_budget_200/43/T_point_to_point_icp_local.txt": "2242b7bec2157cb3feb8c683a4bc50ac7c1813c9a8fc5a8344cf23b356ed7f6e"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "open3d": "0.20.0",
+    "small_gicp": "1.0.1",
+    "fricp_commit": "d6fdc925606749e4f4fa0290e92df2b6cb9e3f6a"
+  },
+  "external_sha256": {
+    "/tmp/splat2bim-registration-methods/libpublished_icp.dylib": "40256d1f310d68c7bcf5241ff2a4969657a09763f755429b329d007450c1789d",
+    "/tmp/splat2bim-registration-methods/Fast-Robust-ICP/FRICP.h": "e3478e427a83a603db281f89c725c04e2ae43e6da941a2ef04e84e7a30b31a5e",
+    "/tmp/splat2bim-registration-methods/Fast-Robust-ICP/ICP.h": "b0bfd9d62e5f02a1e34edfd9e7beab41938ef052f623f3c264bcdee6c3b9d882",
+    "/tmp/splat2bim-registration-methods/Fast-Robust-ICP/AndersonAcceleration.h": "c83b5deb214f1c769b3e2461eaedc6b84db90efb84d752686c56972a2123b57e"
+  },
+  "evaluation": "All original 48081 held centers to all original LAS returns. No filtering or metric changes.",
+  "source": "Same 10000 fitting voxel means per seed as archived baseline; normals from full training pool.",
+  "target": "0.6 m LAS means for correspondence methods. NDT uses raw LAS to estimate cell distributions.",
+  "starts_description": "Archived final Sim(3), or archived point-to-point ICP Sim(3), before point-to-plane.",
+  "normalization": "Native authors code: shared center and common bounding-box-diagonal scale, inverted exactly; no independent recentering.",
+  "native": "Unchanged algorithms from pinned authors FRICP repository, including its Sparse ICP implementation; p=.4, stop=1e-8 in normalized units, max_icp=200. Sparse max_outer=100, max_inner=1. Robust plane code internally uses its own 6-to-10 iteration continuation stages.",
+  "scale": "Published methods estimate 6-DoF corrections; inherited similarity scale is fixed. Direct and common Sim(3) polished outputs are both reported.",
+  "polish": "Same robust Sim(3) point-to-plane gates [18,9,4,2,1] m, trim .75, Huber .25 m, cap 200 per gate.",
+  "selection": "No test-based pose selection. Every prespecified result is retained, including failures and worsening.",
+  "timeout_per_method_seconds": 180,
+  "success": "Descriptive >=2mm mean median reduction, improvement in all 3 seeds, mean P90 increase <=2mm; target median <20cm for every seed.",
+  "limitations": [
+    "One previously explored capture; exploratory comparisons, not an independent validation set.",
+    "The two initializations share a geometric point-to-point prefix; these are not complete global registration tests.",
+    "Method-specific preprocessing and objectives differ. This is not a claim of exhaustive parameter tuning.",
+    "No nonrigid deformation, reconstruction retraining, evaluation-point removal, or ground truth pose is used."
+  ]
+}

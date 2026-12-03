@@ -1,0 +1,11 @@
+{
+  "verified_poses": 72,
+  "records": 73,
+  "evaluation_count": 48081,
+  "input_hashes_unchanged": true,
+  "all_saved_distances_recomputed": true,
+  "all_global_matrices_checked": true,
+  "fixed_scale_arms_preserve_scale": true,
+  "failed_runs": [],
+  "test_data_used_for_fitting": false
+}

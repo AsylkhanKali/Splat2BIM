@@ -1,0 +1,91 @@
+{
+  "start": "final",
+  "id": "ndt",
+  "label": "Normal Distributions Transform",
+  "seed": 29,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.22062059266114717,
+      "p90_m": 0.888491291637393,
+      "rmse_m": 15.510709627964141,
+      "within_025m": 0.5771718558266259,
+      "within_05m": 0.8142509515193112,
+      "within_1m": 0.9122730392462719
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.2206352541426026,
+      "p90_m": 0.8850855180129963,
+      "rmse_m": 15.512699950960492,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8156028368794326,
+      "within_1m": 0.91283459162663
+    }
+  },
+  "method_seconds": 0.646143041999494,
+  "polish_seconds": 0.1375998339999569,
+  "trace": [
+    {
+      "voxel_m": 2.0,
+      "fitness": 0.6488,
+      "inlier_rmse": 0.9331877334839825,
+      "actual_iterations": "not exposed by Open3D API"
+    },
+    {
+      "voxel_m": 1.0,
+      "fitness": 0.4053,
+      "inlier_rmse": 0.524510898564015,
+      "actual_iterations": "not exposed by Open3D API"
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 10,
+      "pairs": 7500,
+      "last_update": 3.1543268787491607e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 5.328130744735374e-08,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 9.061958861845752e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 1.5460160660151408e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 2.6374069318877215e-10,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ],
+  "worker_and_evaluation_seconds": 1.6863100840000698
+}

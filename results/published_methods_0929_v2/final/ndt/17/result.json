@@ -1,0 +1,91 @@
+{
+  "start": "final",
+  "id": "ndt",
+  "label": "Normal Distributions Transform",
+  "seed": 17,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.2199911058953554,
+      "p90_m": 0.8865834734384809,
+      "rmse_m": 15.509653841640791,
+      "within_025m": 0.577213452299245,
+      "within_05m": 0.8151036792080032,
+      "within_1m": 0.9126058110272249
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22044271582569158,
+      "p90_m": 0.8838146569012344,
+      "rmse_m": 15.51196483131074,
+      "within_025m": 0.5780453817516275,
+      "within_05m": 0.8153116615710988,
+      "within_1m": 0.9130425739897257
+    }
+  },
+  "method_seconds": 0.6552976659995693,
+  "polish_seconds": 9.123608083000363,
+  "trace": [
+    {
+      "voxel_m": 2.0,
+      "fitness": 0.6378,
+      "inlier_rmse": 0.9413100292925309,
+      "actual_iterations": "not exposed by Open3D API"
+    },
+    {
+      "voxel_m": 1.0,
+      "fitness": 0.3837,
+      "inlier_rmse": 0.5232330112546111,
+      "actual_iterations": "not exposed by Open3D API"
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270156887385444,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270156887449408,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270156887449408,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270156887449408,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270156887449408,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "worker_and_evaluation_seconds": 10.70307529100046
+}

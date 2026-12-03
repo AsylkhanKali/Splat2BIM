@@ -1,0 +1,57 @@
+{
+  "id": "H15",
+  "title": "Minimize training median directly",
+  "seed": 29,
+  "status": "evaluated",
+  "config": {
+    "id": "H15",
+    "title": "Minimize training median directly",
+    "kind": "median"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22082179873408844,
+    "p90_m": 0.8852848812181401,
+    "rmse_m": 15.511789792973817,
+    "within_025m": 0.5759655581206714,
+    "within_05m": 0.8155612404068135,
+    "within_1m": 0.9124810216093675
+  },
+  "parts": {
+    "scale": 63.39635352028058,
+    "rotation": [
+      [
+        -0.37337818234326553,
+        -0.08562261159028735,
+        -0.9237193845181071
+      ],
+      [
+        0.7403988826316602,
+        0.5724226411666083,
+        -0.35233764272025486
+      ],
+      [
+        0.5589259589138901,
+        -0.8154759887723793,
+        -0.1503352393414596
+      ]
+    ],
+    "translation_local_m": [
+      1.2774726548961866,
+      90.86323753513739,
+      99.06576680311169
+    ]
+  },
+  "training_median_m": 0.21527169174633734,
+  "incremental_seconds": 5.76242212499983,
+  "shared_target_prepare_seconds": 7.500002539018169e-07,
+  "trace": [
+    {
+      "function_evaluations": 303,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "retained_update": true
+    }
+  ]
+}

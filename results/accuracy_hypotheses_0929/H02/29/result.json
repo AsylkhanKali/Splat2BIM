@@ -1,0 +1,60 @@
+{
+  "id": "H02",
+  "title": "Real LAS representatives per voxel",
+  "seed": 29,
+  "status": "evaluated",
+  "config": {
+    "id": "H02",
+    "title": "Real LAS representatives per voxel",
+    "target": "representatives"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22055126191949545,
+    "p90_m": 0.8851722517262592,
+    "rmse_m": 15.51360353967625,
+    "within_025m": 0.5779413905700796,
+    "within_05m": 0.815873213951457,
+    "within_1m": 0.9128137933903205
+  },
+  "parts": {
+    "scale": 63.398135449012806,
+    "rotation": [
+      [
+        -0.3734137252597642,
+        -0.08568212275869878,
+        -0.9236994985530746
+      ],
+      [
+        0.7403611104637585,
+        0.5724352661175074,
+        -0.35239649858913347
+      ],
+      [
+        0.5589522483186548,
+        -0.8154608757902049,
+        -0.15031947363847412
+      ]
+    ],
+    "translation_local_m": [
+      1.2994487291306562,
+      90.90496689102373,
+      99.074503101897
+    ]
+  },
+  "training_median_m": 0.21442318461247584,
+  "incremental_seconds": 0.09067724999977145,
+  "shared_target_prepare_seconds": 3.5753749580003387,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 11,
+      "pairs": 7500,
+      "last_update": 1.9661482984020285e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

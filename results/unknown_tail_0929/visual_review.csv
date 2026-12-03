@@ -1,0 +1,15 @@
+case,review,interpretation
+C01,Coverage exterior,The opposite-bank vegetation is visible in the source context. The nearest measured return lies about 181 m away horizontally.
+C02,Coverage exterior,The LAS projection is empty and the section shows a long horizontal gap toward the survey strip.
+C03,Coverage exterior,The overhead source shows the bank fringe and the oblique photo ray lands over water. Coverage evidence is geometric and does not require assigning an object class.
+C04,Coverage exterior,The photo shows a vegetated water margin. The LAS section starts more than 120 m away.
+C05,Possible equipment or mixed heights,A crane is visible near the photo ray. The query lies above the local returns. The evidence leaves both object identity and any actual motion open.
+C06,Additional lower source layer,The query is well below the measured yard layer. Other nearby Gaussian centers agree with that measured layer.
+C07,Additional lower source layer,The ray crosses vegetation. The section shows a lower query under a mutually supported upper layer.
+C08,Additional lower source layer,Vegetation and a change in surface elevation appear in the imagery and section. The deeper query has an alternative locally supported layer.
+C09,Unresolved edge,The section crosses a height break near construction and the photograph shows a framing grid. The exact member represented by the Gaussian remains ambiguous.
+C10,Unresolved layered structure,Several height levels and an almost vertical face appear at the projected building edge. The nearest 3D return may belong to another face.
+C11,Unresolved layered structure,The slice contains multiple slab levels near a building edge. The marked photo ray intersects foreground construction.
+C12,Unresolved equipment or frame,A crane-like frame and a vertical cluster occur in the same area. A corresponding individual steel member cannot be identified reliably.
+C13,Additional lower source layer inside a reviewed roof footprint,The solar roof is visible from above in both rasters. The query lies about 22 m below the visible centers. A single oblique photo ray here crosses unrelated foreground or background and cannot establish depth.
+C14,Additional lower source layer inside a reviewed ramp footprint,The overhead views show the ramp. Its visible source and LAS centers are roughly 5.7 m above the query and the section contains a mutually supported upper surface.

@@ -1,0 +1,60 @@
+{
+  "id": "H05",
+  "title": "Multiscale surface normals",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H05",
+    "title": "Multiscale surface normals",
+    "normal": "multiscale"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22033716698717837,
+    "p90_m": 0.8844656392343666,
+    "rmse_m": 15.511185362963092,
+    "within_025m": 0.5780245835153179,
+    "within_05m": 0.8152700650984797,
+    "within_1m": 0.9130841704623448
+  },
+  "parts": {
+    "scale": 63.39349915614286,
+    "rotation": [
+      [
+        -0.37341762751121665,
+        -0.08561477938861525,
+        -0.9237041653116552
+      ],
+      [
+        0.7403937623911679,
+        0.5724111460317851,
+        -0.35236707637173575
+      ],
+      [
+        0.5589063893678115,
+        -0.8154848799633643,
+        -0.15035976348434812
+      ]
+    ],
+    "translation_local_m": [
+      1.3112677814267137,
+      90.91165973188355,
+      99.0698454533425
+    ]
+  },
+  "training_median_m": 0.21442704373229204,
+  "incremental_seconds": 1.3391093749996799,
+  "shared_target_prepare_seconds": 11.711522916999456,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 7.096594535816955e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ]
+}

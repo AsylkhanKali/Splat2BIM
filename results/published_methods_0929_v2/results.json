@@ -1,0 +1,5450 @@
+[
+  {
+    "start": "final",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.220375634554475,
+        "p90_m": 0.8836572529864195,
+        "rmse_m": 15.511913223490192,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2203756360540862,
+        "p90_m": 0.8836572524562599,
+        "rmse_m": 15.511913224440027,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 0.009574542000336805,
+    "polish_seconds": 0.05090799999925366,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.584512412867071e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.567398346075499e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.2076769630656284e-11,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.2508953909946784e-12,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3913608914929373e-12,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 0.980432500000461
+  },
+  {
+    "start": "final",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2206352134548025,
+        "p90_m": 0.8850855714261783,
+        "rmse_m": 15.512699945386913,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2206352539806804,
+        "p90_m": 0.8850855181163372,
+        "rmse_m": 15.51269995094243,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 0.0029796669996358105,
+    "polish_seconds": 0.04885649999960151,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2070649694967326e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.7097671595492117e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.280961812275159e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.0708945781416892e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.8381631429809505e-11,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 0.9454086249997999
+  },
+  {
+    "start": "final",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2204744498195534,
+        "p90_m": 0.8850319753674872,
+        "rmse_m": 15.50829879410779,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047444982274375,
+        "p90_m": 0.8850319753653852,
+        "rmse_m": 15.508298794107926,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 0.006558125000083237,
+    "polish_seconds": 9.054705084000489,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921369198762e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921370621246e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921396604635e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921361670916e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921370701084e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 9.964667042000656
+  },
+  {
+    "start": "final",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2198832412253512,
+        "p90_m": 0.8872158294787564,
+        "rmse_m": 15.509306073586838,
+        "within_025m": 0.5778373993885318,
+        "within_05m": 0.8143757409371686,
+        "within_1m": 0.9126058110272249
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.220406471625715,
+        "p90_m": 0.8836558238954247,
+        "rmse_m": 15.51193193224666,
+        "within_025m": 0.5779621888063892,
+        "within_05m": 0.8152700650984797,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 1.2135565419994236,
+    "polish_seconds": 9.16683195800033,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8558,
+        "inlier_rmse": 0.38530328220899696,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7296,
+        "inlier_rmse": 0.2946196984927348,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2916,
+        "inlier_rmse": 0.1854298525244574,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.2798857546371235e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 3.4284333460567653e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 1.938637586484472e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.279885755283256e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 3.4284333405906178e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.323473292000017
+  },
+  {
+    "start": "final",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2203428031658328,
+        "p90_m": 0.8872469785916351,
+        "rmse_m": 15.50799213998381,
+        "within_025m": 0.5767766893367442,
+        "within_05m": 0.8140637673925251,
+        "within_1m": 0.9124810216093675
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22065860302164594,
+        "p90_m": 0.8852322566229132,
+        "rmse_m": 15.512696212000884,
+        "within_025m": 0.5778581976248414,
+        "within_05m": 0.8156444333520517,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.2574431670000195,
+    "polish_seconds": 0.17151683300016884,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8614,
+        "inlier_rmse": 0.3801622559319104,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7399,
+        "inlier_rmse": 0.29419747479024555,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2989,
+        "inlier_rmse": 0.18644609144701932,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 13,
+        "pairs": 7500,
+        "last_update": 6.309925921798279e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.01737696860947e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.517434138458283e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.492646399691271e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.54360418367208e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.3605849160003345
+  },
+  {
+    "start": "final",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22025484762990144,
+        "p90_m": 0.8857061815172034,
+        "rmse_m": 15.507094518535292,
+        "within_025m": 0.5766726981551964,
+        "within_05m": 0.8147085127181215,
+        "within_1m": 0.9127929951540109
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22051895109860137,
+        "p90_m": 0.8856283689337546,
+        "rmse_m": 15.508535108028703,
+        "within_025m": 0.5774214346623406,
+        "within_05m": 0.8149164950812171,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 1.2167480830003115,
+    "polish_seconds": 0.30296208300023864,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8605,
+        "inlier_rmse": 0.3833740842039723,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7345,
+        "inlier_rmse": 0.2940398311060563,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2969,
+        "inlier_rmse": 0.18568809928968275,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 3.477872836589514e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0438236774218206e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437668632193544e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437666637666005e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437667643273276e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.464324583999769
+  },
+  {
+    "start": "final",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22009877784750195,
+        "p90_m": 0.8864529138748752,
+        "rmse_m": 15.510145109067375,
+        "within_025m": 0.5777958029159127,
+        "within_05m": 0.8144173374097876,
+        "within_1m": 0.9126058110272249
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22045518678000398,
+        "p90_m": 0.8837824868855693,
+        "rmse_m": 15.511959957783217,
+        "within_025m": 0.5780869782242466,
+        "within_05m": 0.8152492668621701,
+        "within_1m": 0.9130841704623448
+      }
+    },
+    "method_seconds": 1.2301446249994115,
+    "polish_seconds": 0.15036400000008143,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8558,
+        "inlier_rmse": 0.3853053916148491,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7295,
+        "inlier_rmse": 0.2947037869215971,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2917,
+        "inlier_rmse": 0.1854887317710146,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 2.0887885721591734e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.202778187970916e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.775771234466512e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.886350184522399e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.992236183045351e-11,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.2731707079992702
+  },
+  {
+    "start": "final",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22029656764802358,
+        "p90_m": 0.8876428959612223,
+        "rmse_m": 15.50818991507429,
+        "within_025m": 0.5767974875730538,
+        "within_05m": 0.8140429691562155,
+        "within_1m": 0.912460223373058
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22065860301958135,
+        "p90_m": 0.8852322566207848,
+        "rmse_m": 15.512696212001153,
+        "within_025m": 0.5778581976248414,
+        "within_05m": 0.8156444333520517,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.5266182080004,
+    "polish_seconds": 0.17315454200070235,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8611,
+        "inlier_rmse": 0.37982142318043366,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7396,
+        "inlier_rmse": 0.29410698101124344,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2989,
+        "inlier_rmse": 0.18639314589841005,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 13,
+        "pairs": 7500,
+        "last_update": 6.348647723963806e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.1195944370987e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.731782927690461e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5308766581350442e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.60516622812613e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.633425374999206
+  },
+  {
+    "start": "final",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22108159451821033,
+        "p90_m": 0.887440161135291,
+        "rmse_m": 15.506565183353535,
+        "within_025m": 0.5754664004492419,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9127098022087727
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22051895109862177,
+        "p90_m": 0.8856283689337541,
+        "rmse_m": 15.5085351080287,
+        "within_025m": 0.5774214346623406,
+        "within_05m": 0.8149164950812171,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 1.2468722500007061,
+    "polish_seconds": 0.33169570799964276,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8607,
+        "inlier_rmse": 0.38373682344239046,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7343,
+        "inlier_rmse": 0.2940471747542023,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.296,
+        "inlier_rmse": 0.18557819059239639,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 3.045604557413257e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437670530061696e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437666467315863e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437666966438476e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766695042505e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.538974750000307
+  },
+  {
+    "start": "final",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2199911058953554,
+        "p90_m": 0.8865834734384809,
+        "rmse_m": 15.509653841640791,
+        "within_025m": 0.577213452299245,
+        "within_05m": 0.8151036792080032,
+        "within_1m": 0.9126058110272249
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22044271582569158,
+        "p90_m": 0.8838146569012344,
+        "rmse_m": 15.51196483131074,
+        "within_025m": 0.5780453817516275,
+        "within_05m": 0.8153116615710988,
+        "within_1m": 0.9130425739897257
+      }
+    },
+    "method_seconds": 0.6552976659995693,
+    "polish_seconds": 9.123608083000363,
+    "trace": [
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.6378,
+        "inlier_rmse": 0.9413100292925309,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.3837,
+        "inlier_rmse": 0.5232330112546111,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270156887385444,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270156887449408,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270156887449408,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270156887449408,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270156887449408,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 10.70307529100046
+  },
+  {
+    "start": "final",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22062059266114717,
+        "p90_m": 0.888491291637393,
+        "rmse_m": 15.510709627964141,
+        "within_025m": 0.5771718558266259,
+        "within_05m": 0.8142509515193112,
+        "within_1m": 0.9122730392462719
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2206352541426026,
+        "p90_m": 0.8850855180129963,
+        "rmse_m": 15.512699950960492,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 0.646143041999494,
+    "polish_seconds": 0.1375998339999569,
+    "trace": [
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.6488,
+        "inlier_rmse": 0.9331877334839825,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.4053,
+        "inlier_rmse": 0.524510898564015,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 10,
+        "pairs": 7500,
+        "last_update": 3.1543268787491607e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.328130744735374e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.061958861845752e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5460160660151408e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.6374069318877215e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 1.6863100840000698
+  },
+  {
+    "start": "final",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22053907148047858,
+        "p90_m": 0.8871138301200533,
+        "rmse_m": 15.506231893284934,
+        "within_025m": 0.5771302593540067,
+        "within_05m": 0.8145629250639546,
+        "within_1m": 0.9125226180819866
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22053808110580406,
+        "p90_m": 0.8856309526669025,
+        "rmse_m": 15.508459349033162,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.8149372933175266,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 0.6600187910007662,
+    "polish_seconds": 0.16310012499980076,
+    "trace": [
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.6432,
+        "inlier_rmse": 0.934334626270629,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.399,
+        "inlier_rmse": 0.5194395754418364,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 9.529123494601915e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.416845661579273e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2526269078084674e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.6416456267849267e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.893019155830643e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 1.7645148330002485
+  },
+  {
+    "start": "final",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22195464659825065,
+        "p90_m": 0.8855198797223908,
+        "rmse_m": 15.51202705540723,
+        "within_025m": 0.5726794367837608,
+        "within_05m": 0.815394854516337,
+        "within_1m": 0.9123354339552006
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22043451742588682,
+        "p90_m": 0.8838264738625606,
+        "rmse_m": 15.51195187263651,
+        "within_025m": 0.578066179987937,
+        "within_05m": 0.8153116615710988,
+        "within_1m": 0.9130425739897257
+      }
+    },
+    "method_seconds": 1.4533931659998416,
+    "polish_seconds": 9.14706337500047,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 7183
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 6,
+        "converged": true,
+        "inliers": 4196
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 7,
+        "converged": true,
+        "inliers": 910
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270152810529961,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270152809524026,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270152810075032,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270152809557038,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.00011270152809498547,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.53397195800062
+  },
+  {
+    "start": "final",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2203954073520414,
+        "p90_m": 0.8894133720174042,
+        "rmse_m": 15.51005468001118,
+        "within_025m": 0.5762983299016243,
+        "within_05m": 0.8141261621014538,
+        "within_1m": 0.9120026621742476
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22065860281824967,
+        "p90_m": 0.8852322562595152,
+        "rmse_m": 15.512696212063316,
+        "within_025m": 0.5778581976248414,
+        "within_05m": 0.8156444333520517,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.2708232089999,
+    "polish_seconds": 0.14978070800043497,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 9,
+        "converged": true,
+        "inliers": 7242
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 17,
+        "converged": true,
+        "inliers": 4314
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 13,
+        "converged": true,
+        "inliers": 975
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 1.6393845199126502e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.5027844363795123e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.851406070811067e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.977224182506079e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.36462479354172e-11,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.3354339170000458
+  },
+  {
+    "start": "final",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2225486332610968,
+        "p90_m": 0.8846008476071506,
+        "rmse_m": 15.50450120535599,
+        "within_025m": 0.5717643143861401,
+        "within_05m": 0.8146461180091928,
+        "within_1m": 0.9128761880992492
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2205189510985396,
+        "p90_m": 0.8856283689338262,
+        "rmse_m": 15.508535108028662,
+        "within_025m": 0.5774214346623406,
+        "within_05m": 0.8149164950812171,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 1.5945512500002224,
+    "polish_seconds": 0.35267237500011106,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 7240
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 4234
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 11,
+        "converged": true,
+        "inliers": 964
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 17,
+        "pairs": 7500,
+        "last_update": 3.045438595100709e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766977586277e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766640415792e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766690575155e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766718298171e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.8733767499998066
+  },
+  {
+    "start": "final",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2240662951101446,
+        "p90_m": 0.8875079863260256,
+        "rmse_m": 15.51306964087097,
+        "within_025m": 0.5685613859944677,
+        "within_05m": 0.8129406626318089,
+        "within_1m": 0.9119194692290093
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22045518681983595,
+        "p90_m": 0.8837824869541105,
+        "rmse_m": 15.51195995780802,
+        "within_025m": 0.5780869782242466,
+        "within_05m": 0.8152492668621701,
+        "within_1m": 0.9130841704623448
+      }
+    },
+    "method_seconds": 1.6030349170005138,
+    "polish_seconds": 0.19375020899951778,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 15,
+        "converged": true,
+        "inliers": 3825
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 9,
+        "converged": true,
+        "inliers": 3672
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 1520
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 3.2223298324432577e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.1144071334049e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.1767921104101398e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.290312205886048e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.5005863676953513e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.772615040999881
+  },
+  {
+    "start": "final",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22009489827598774,
+        "p90_m": 0.885858858780585,
+        "rmse_m": 15.508872864963262,
+        "within_025m": 0.5767766893367442,
+        "within_05m": 0.8145213285913354,
+        "within_1m": 0.9127513986813918
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047509775781649,
+        "p90_m": 0.8855102793049688,
+        "rmse_m": 15.512573644171958,
+        "within_025m": 0.5780037852790083,
+        "within_05m": 0.8154780474615753,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 1.6499331670001993,
+    "polish_seconds": 0.1493282920000638,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 9,
+        "converged": true,
+        "inliers": 3913
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 3749
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 1605
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 4.828189984315592e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.26632264271485e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.722403293783617e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.1293291375145e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.592846010031472e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.718419249999897
+  },
+  {
+    "start": "final",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2254324711187012,
+        "p90_m": 0.8931549688354599,
+        "rmse_m": 15.501939044035963,
+        "within_025m": 0.5638193881158877,
+        "within_05m": 0.8118591543437117,
+        "within_1m": 0.912127451592105
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22051895109845004,
+        "p90_m": 0.8856283689338483,
+        "rmse_m": 15.508535108028626,
+        "within_025m": 0.5774214346623406,
+        "within_05m": 0.8149164950812171,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 1.5560244160005823,
+    "polish_seconds": 0.31073454200031847,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "iterations": 8,
+        "converged": true,
+        "inliers": 3887
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 3715
+      },
+      {
+        "gate_m": 0.25,
+        "iterations": 14,
+        "converged": true,
+        "inliers": 1591
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 13,
+        "pairs": 7500,
+        "last_update": 9.638699183173489e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043279817528092e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437664840526847e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766590465269e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766667439781e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.7772482500004116
+  },
+  {
+    "start": "final",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.21978218152131904,
+        "p90_m": 0.8873244388884094,
+        "rmse_m": 15.5089232437172,
+        "within_025m": 0.5776918117343649,
+        "within_05m": 0.8143965391734781,
+        "within_1m": 0.9126890039724631
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2204166837172111,
+        "p90_m": 0.8836319358956096,
+        "rmse_m": 15.511933470032647,
+        "within_025m": 0.578066179987937,
+        "within_05m": 0.8152700650984797,
+        "within_1m": 0.9130841704623448
+      }
+    },
+    "method_seconds": 2.4766522499994608,
+    "polish_seconds": 0.15044754199971067,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 2.451888084411621,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 2.712257281630827e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.946653384550632e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.055758277143384e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.6632932761858885e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.063061793067591e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.5723980829998254
+  },
+  {
+    "start": "final",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22100446745640656,
+        "p90_m": 0.8869204024946489,
+        "rmse_m": 15.510033609737862,
+        "within_025m": 0.5764647157921008,
+        "within_05m": 0.8147709074270502,
+        "within_1m": 0.912647407499844
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2204750977395042,
+        "p90_m": 0.8855102793192667,
+        "rmse_m": 15.512573644164029,
+        "within_025m": 0.5780037852790083,
+        "within_05m": 0.8154780474615753,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 2.152305000000524,
+    "polish_seconds": 0.151298124999812,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 2.132219076156616,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 5.881553641368983e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.465407273383025e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5281425101062703e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.473485735694169e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.013437918694164e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.227756917000079
+  },
+  {
+    "start": "final",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22028335871205748,
+        "p90_m": 0.8859604255139185,
+        "rmse_m": 15.5055010389983,
+        "within_025m": 0.577546224080198,
+        "within_05m": 0.8149580915538363,
+        "within_1m": 0.9127929951540109
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22051895109862102,
+        "p90_m": 0.8856283689337648,
+        "rmse_m": 15.508535108028697,
+        "within_025m": 0.5774214346623406,
+        "within_05m": 0.8149164950812171,
+        "within_1m": 0.9128553898629396
+      }
+    },
+    "method_seconds": 2.024354707999919,
+    "polish_seconds": 0.28576520800015714,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 2.0032899379730225,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 10,
+        "pairs": 7500,
+        "last_update": 4.949161560246613e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0438462477555805e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766704048723e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.0437666658102866e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 5,
+        "pairs": 7500,
+        "last_update": 3.043766689638162e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.2040012090001255
+  },
+  {
+    "start": "final",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2197732291669247,
+        "p90_m": 0.8876413831216535,
+        "rmse_m": 15.50813926136343,
+        "within_025m": 0.5770678646450781,
+        "within_05m": 0.8144381356460972,
+        "within_1m": 0.9124810216093675
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22045518679158843,
+        "p90_m": 0.8837824868674704,
+        "rmse_m": 15.511959957780359,
+        "within_025m": 0.5780869782242466,
+        "within_05m": 0.8152492668621701,
+        "within_1m": 0.9130841704623448
+      }
+    },
+    "method_seconds": 1.4310294580000118,
+    "polish_seconds": 0.21641512499991222,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.4072699546813965,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 18,
+        "pairs": 7500,
+        "last_update": 2.127846076659497e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.257790637292768e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.916152113412336e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.453335341470305e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.2258761073764663e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.535414832999777
+  },
+  {
+    "start": "final",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2201493779571551,
+        "p90_m": 0.8857256079257739,
+        "rmse_m": 15.508183530246141,
+        "within_025m": 0.5770054699361494,
+        "within_05m": 0.814542126827645,
+        "within_1m": 0.91283459162663
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2206169106671897,
+        "p90_m": 0.8852403692812765,
+        "rmse_m": 15.512704972410438,
+        "within_025m": 0.577733408206984,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 1.3632598750000398,
+    "polish_seconds": 0.16992124999978842,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.3416762351989746,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 13,
+        "pairs": 7500,
+        "last_update": 2.5818912262322376e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.774667987780812e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.636558346903473e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 8.666323622160722e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3765294261790866e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.4607353330002297
+  },
+  {
+    "start": "final",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22049079572626826,
+        "p90_m": 0.8882077049069411,
+        "rmse_m": 15.509607323256285,
+        "within_025m": 0.5749256463051933,
+        "within_05m": 0.814729310954431,
+        "within_1m": 0.9126058110272249
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047183546216,
+        "p90_m": 0.8850233507997979,
+        "rmse_m": 15.50829787870234,
+        "within_025m": 0.577359039953412,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.455073999999513,
+    "polish_seconds": 9.140843875000428,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.4301609992980957,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183276555e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183656255e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.0893661842942866e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.0893661832243823e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366182745191e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.506381916999999
+  },
+  {
+    "start": "final",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2204786851967554,
+        "p90_m": 0.8837928045910595,
+        "rmse_m": 15.510526527573306,
+        "within_025m": 0.5773798381897215,
+        "within_05m": 0.815062082735384,
+        "within_1m": 0.9132297581165117
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2204551868194309,
+        "p90_m": 0.8837824869548194,
+        "rmse_m": 15.511959957847768,
+        "within_025m": 0.5780869782242466,
+        "within_05m": 0.8152492668621701,
+        "within_1m": 0.9130841704623448
+      }
+    },
+    "method_seconds": 8.366272166000272,
+    "polish_seconds": 0.18907170799957385,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 8.345899105072021,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 3.238058715196538e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.147671321334488e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.1839598945181659e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.3059390825937e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.534897652072118e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 9.475453332999678
+  },
+  {
+    "start": "final",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22049141519337234,
+        "p90_m": 0.8830047004528772,
+        "rmse_m": 15.511759911220167,
+        "within_025m": 0.5775254258438884,
+        "within_05m": 0.8156236351157422,
+        "within_1m": 0.9131881616438926
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22061691060237038,
+        "p90_m": 0.8852403695946653,
+        "rmse_m": 15.512704972433372,
+        "within_025m": 0.577733408206984,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 8.254412125000272,
+    "polish_seconds": 0.2022238749996177,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 8.231070041656494,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 16,
+        "pairs": 7500,
+        "last_update": 5.832823629205748e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.310597456738288e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.845884667864302e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.0665876791451377e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5478332130262046e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 9.367467291000139
+  },
+  {
+    "start": "final",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22100710903857626,
+        "p90_m": 0.8838167029454805,
+        "rmse_m": 15.509204699327395,
+        "within_025m": 0.5764023210831721,
+        "within_05m": 0.8149580915538363,
+        "within_1m": 0.9130425739897257
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22048656077435283,
+        "p90_m": 0.8850075271957838,
+        "rmse_m": 15.508304437753004,
+        "within_025m": 0.5773174434807928,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 8.34011691700016,
+    "polish_seconds": 9.044162458000756,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 8.316626071929932,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.4799714677873036e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467695465e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971466414435e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467580411e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.4799714676634673e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 18.322737125000458
+  },
+  {
+    "start": "final",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.2273731876940781,
+        "p90_m": 0.880668945822189,
+        "rmse_m": 15.512949401183443,
+        "within_025m": 0.560304486179572,
+        "within_05m": 0.813689399138953,
+        "within_1m": 0.9135209334248455
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22040001025058617,
+        "p90_m": 0.8835538932682694,
+        "rmse_m": 15.511928167022138,
+        "within_025m": 0.5781285746968657,
+        "within_05m": 0.8152700650984797,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 9.208135582999603,
+    "polish_seconds": 9.171709291999832,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.179128170013428,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 8.773780507920838e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 8.773780505792107e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 8.773780505623097e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 8.773780506164417e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 8.773780506986219e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 19.288099542000054
+  },
+  {
+    "start": "final",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22366822866135888,
+        "p90_m": 0.8836462861613812,
+        "rmse_m": 15.513961663436962,
+        "within_025m": 0.5709531831700672,
+        "within_05m": 0.8150204862627649,
+        "within_1m": 0.9125434163182962
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2206926899113555,
+        "p90_m": 0.8851005465844484,
+        "rmse_m": 15.512749029566839,
+        "within_025m": 0.577733408206984,
+        "within_05m": 0.8156444333520517,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 9.203447667000546,
+    "polish_seconds": 0.1593690419995255,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.17940092086792,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 6.397635823603989e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.811272545506586e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5095820265334458e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.3299860615162688e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.6077571728621286e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 10.301836374999766
+  },
+  {
+    "start": "final",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.22113463493608845,
+        "p90_m": 0.8850610931571785,
+        "rmse_m": 15.509473333433103,
+        "within_025m": 0.574800856887336,
+        "within_05m": 0.8147709074270502,
+        "within_1m": 0.9129177845718683
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047183546345178,
+        "p90_m": 0.8850233507976758,
+        "rmse_m": 15.5082978787018,
+        "within_025m": 0.577359039953412,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 9.136976583999967,
+    "polish_seconds": 9.08706195800005,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.113649129867554,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.0893661833613794e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.0893661834275076e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183451615e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183407935e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183316103e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 19.155355332999534
+  },
+  {
+    "start": "coarse",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2509919243235423,
+        "p90_m": 6.005124013811989,
+        "rmse_m": 13.326760936563453,
+        "within_025m": 0.09352966868409558,
+        "within_05m": 0.23940849815935608,
+        "within_1m": 0.43520309477756286
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563455428716,
+        "p90_m": 0.883657252986398,
+        "rmse_m": 15.511913223490186,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 0.007355957999607199,
+    "polish_seconds": 7.397380874999726,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.10609167836192004,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06198507732302354,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 115,
+        "pairs": 7500,
+        "last_update": 3.663454939336824e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.981508636206512e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.755256144825487e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 8.423358041999563
+  },
+  {
+    "start": "coarse",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1890052652904173,
+        "p90_m": 5.867678590040103,
+        "rmse_m": 13.043359673223412,
+        "within_025m": 0.09427840519123978,
+        "within_05m": 0.24652149497722592,
+        "within_1m": 0.44897152721449224
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2206352134547772,
+        "p90_m": 0.8850855714261657,
+        "rmse_m": 15.51269994538691,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 0.005060708000200975,
+    "polish_seconds": 10.004369625000436,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.05544295207273924,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.02719148966999665,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.043697247421012095,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 184,
+        "pairs": 7500,
+        "last_update": 8.016840073388969e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3236167728815764e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.00428541600013
+  },
+  {
+    "start": "coarse",
+    "id": "production_control",
+    "label": "Common Sim(3) refinement only",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2026217650712494,
+        "p90_m": 5.8467509247284255,
+        "rmse_m": 13.084578662497533,
+        "within_025m": 0.09706536885672094,
+        "within_05m": 0.24735342442960837,
+        "within_1m": 0.44655893180258316
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047444981948264,
+        "p90_m": 0.8850319753674759,
+        "rmse_m": 15.508298794107786,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 0.007288791999599198,
+    "polish_seconds": 10.293057625000074,
+    "trace": [],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06953008012480373,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.05373814762558075,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792137881395e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921392837615e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792136543656e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.309210208000877
+  },
+  {
+    "start": "coarse",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.44602641588564723,
+        "p90_m": 1.8843557896929433,
+        "rmse_m": 15.015412848192206,
+        "within_025m": 0.2783427965308542,
+        "within_05m": 0.5403381793223935,
+        "within_1m": 0.7596763794430232
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563597089072,
+        "p90_m": 0.8836572524701215,
+        "rmse_m": 15.51191322439481,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 1.8251269169995794,
+    "polish_seconds": 0.4711345839996284,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9683,
+        "inlier_rmse": 1.1359773443162342,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8889,
+        "inlier_rmse": 0.7845479876835967,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.7083,
+        "inlier_rmse": 0.49255655002073084,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4786,
+        "inlier_rmse": 0.32273212094947995,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 47,
+        "pairs": 7500,
+        "last_update": 3.690232837901427e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.026121423515602e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.829363695746287e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5965756553422806e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.5862308144269806e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.2683810830003495
+  },
+  {
+    "start": "coarse",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4731329674384825,
+        "p90_m": 2.0006538543032923,
+        "rmse_m": 14.922350594172888,
+        "within_025m": 0.2601651379962979,
+        "within_05m": 0.5194151535949751,
+        "within_1m": 0.7452632016804975
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063525366264472,
+        "p90_m": 0.8850855184756365,
+        "rmse_m": 15.512699950898552,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 2.151571833000162,
+    "polish_seconds": 0.6476849999999104,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9678,
+        "inlier_rmse": 1.1591487484529759,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8836,
+        "inlier_rmse": 0.7947685713887823,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.6946,
+        "inlier_rmse": 0.49669972858549194,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4622,
+        "inlier_rmse": 0.324284247591781,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 68,
+        "pairs": 7500,
+        "last_update": 7.96148672417248e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.316260800398849e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.1979619460896372e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.6998978893999155e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.2735618680995e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.6751469159999033
+  },
+  {
+    "start": "coarse",
+    "id": "plane_control",
+    "label": "Open3D rigid point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.47703526758727544,
+        "p90_m": 2.0258541294836396,
+        "rmse_m": 14.877439093498648,
+        "within_025m": 0.2558183066075997,
+        "within_05m": 0.5168777687652087,
+        "within_1m": 0.7403548179114411
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047444982126765,
+        "p90_m": 0.8850319753663428,
+        "rmse_m": 15.50829879410785,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.9111286659999678,
+    "polish_seconds": 7.632646208000551,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9652,
+        "inlier_rmse": 1.1909473599000246,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8765,
+        "inlier_rmse": 0.8094997240996413,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.6854,
+        "inlier_rmse": 0.501532304808725,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4512,
+        "inlier_rmse": 0.3291717618535107,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792137729542e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921396527027e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792136150063e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921361241396e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921371927428e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 10.419144833000246
+  },
+  {
+    "start": "coarse",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4431688836183509,
+        "p90_m": 1.8829396320637255,
+        "rmse_m": 15.017018533374557,
+        "within_025m": 0.278114015931449,
+        "within_05m": 0.5409621264116803,
+        "within_1m": 0.7586364676275452
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2203756359713533,
+        "p90_m": 0.8836572524716297,
+        "rmse_m": 15.511913224394714,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 2.1226969580002333,
+    "polish_seconds": 0.4669095829995058,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9684,
+        "inlier_rmse": 1.1381295214158271,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8873,
+        "inlier_rmse": 0.7812523949161284,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.7073,
+        "inlier_rmse": 0.49122336759425245,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4753,
+        "inlier_rmse": 0.3217583272880447,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 47,
+        "pairs": 7500,
+        "last_update": 3.663582329817844e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.981818022895833e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.755935977113723e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.584649858540622e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.567515116943972e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.46582566699999
+  },
+  {
+    "start": "coarse",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4707438214715638,
+        "p90_m": 1.9843244054955242,
+        "rmse_m": 14.907540984672494,
+        "within_025m": 0.2612258480480855,
+        "within_05m": 0.5207254424824775,
+        "within_1m": 0.7468646658763337
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063525367086284,
+        "p90_m": 0.885085518469166,
+        "rmse_m": 15.512699950899421,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 1.9770035829997141,
+    "polish_seconds": 0.6319476250000662,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9678,
+        "inlier_rmse": 1.1594154545920698,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8838,
+        "inlier_rmse": 0.7964297259916054,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.6937,
+        "inlier_rmse": 0.4977047215373064,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4592,
+        "inlier_rmse": 0.32275901855789246,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 68,
+        "pairs": 7500,
+        "last_update": 8.015591859714032e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3233551606917334e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2065639947286676e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.7088441569769664e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.279079997083979e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.4912687500000175
+  },
+  {
+    "start": "coarse",
+    "id": "symmetric",
+    "label": "Symmetric ICP",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.47732498267799667,
+        "p90_m": 2.0255506047254404,
+        "rmse_m": 14.875610188352947,
+        "within_025m": 0.25625506957010047,
+        "within_05m": 0.5171689440735425,
+        "within_1m": 0.7406251949834654
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22048656081530246,
+        "p90_m": 0.8850075272240111,
+        "rmse_m": 15.508304437714846,
+        "within_025m": 0.5773174434807928,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.9306632079997144,
+    "polish_seconds": 8.013808708000397,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "fitness": 0.9651,
+        "inlier_rmse": 1.1894503173771078,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 2.0,
+        "fitness": 0.8757,
+        "inlier_rmse": 0.8077866117474787,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 1.0,
+        "fitness": 0.6848,
+        "inlier_rmse": 0.5009973389434663,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.4496,
+        "inlier_rmse": 0.3282603289419777,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467144604e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467995327e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971466858549e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467255086e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467798691e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 10.804582666999522
+  },
+  {
+    "start": "coarse",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.280270214778647,
+        "p90_m": 6.021704477841632,
+        "rmse_m": 13.342114592759232,
+        "within_025m": 0.09633743058588631,
+        "within_05m": 0.23959568228614214,
+        "within_1m": 0.42447120484182943
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563455431963,
+        "p90_m": 0.8836572529864362,
+        "rmse_m": 15.511913223490195,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 0.7059858749998966,
+    "polish_seconds": 6.19854475000011,
+    "trace": [
+      {
+        "voxel_m": 4.0,
+        "fitness": 0.2854,
+        "inlier_rmse": 1.9751880206651882,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.1459,
+        "inlier_rmse": 1.0023214969239402,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.0612,
+        "inlier_rmse": 0.5484128167246279,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.1051434241876808,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.0506091626761188,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 131,
+        "pairs": 7500,
+        "last_update": 3.663454918499412e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.981508791967973e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.755255844065877e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 8.109416958999645
+  },
+  {
+    "start": "coarse",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2708934624508479,
+        "p90_m": 5.9223518442529794,
+        "rmse_m": 13.164519457050648,
+        "within_025m": 0.08712381190075082,
+        "within_05m": 0.22834383644266967,
+        "within_1m": 0.42571909902040306
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063524589076255,
+        "p90_m": 0.8850855282174522,
+        "rmse_m": 15.512699949823388,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 0.701212250000026,
+    "polish_seconds": 6.323274708000099,
+    "trace": [
+      {
+        "voxel_m": 4.0,
+        "fitness": 0.2939,
+        "inlier_rmse": 1.9528491027041517,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.1587,
+        "inlier_rmse": 1.0158981230403565,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.0706,
+        "inlier_rmse": 0.5524134285341151,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.10539990724657873,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.045890887284890935,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 157,
+        "pairs": 7500,
+        "last_update": 8.016840259287337e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3236167593607325e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2070770404926796e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 8.000877250000485
+  },
+  {
+    "start": "coarse",
+    "id": "ndt",
+    "label": "Normal Distributions Transform",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2311500711482266,
+        "p90_m": 5.9392454577618645,
+        "rmse_m": 13.23469107833327,
+        "within_025m": 0.10132900730018095,
+        "within_05m": 0.24259062831471892,
+        "within_1m": 0.43530708595911066
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2204865608150307,
+        "p90_m": 0.8850075272248252,
+        "rmse_m": 15.508304437714832,
+        "within_025m": 0.5773174434807928,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 0.6721572919996106,
+    "polish_seconds": 8.970443915999567,
+    "trace": [
+      {
+        "voxel_m": 4.0,
+        "fitness": 0.2882,
+        "inlier_rmse": 1.9715251962524638,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 2.0,
+        "fitness": 0.1479,
+        "inlier_rmse": 1.0053939643706338,
+        "actual_iterations": "not exposed by Open3D API"
+      },
+      {
+        "voxel_m": 1.0,
+        "fitness": 0.0653,
+        "inlier_rmse": 0.5292428533210003,
+        "actual_iterations": "not exposed by Open3D API"
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.09063396644309224,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.049715787945034104,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467585714e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467048404e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467246579e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 10.552671209000437
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4591409358535034,
+        "p90_m": 1.8830591306205937,
+        "rmse_m": 15.01080637380624,
+        "within_025m": 0.2728520621451301,
+        "within_05m": 0.5289823422973732,
+        "within_1m": 0.758262099373973
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563592536602,
+        "p90_m": 0.8836572524578962,
+        "rmse_m": 15.511913224381768,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 1.4864884579992577,
+    "polish_seconds": 0.4363394590000098,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 3112
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 5123
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 11,
+        "converged": true,
+        "inliers": 5014
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 2407
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 48,
+        "pairs": 7500,
+        "last_update": 3.4349700140089773e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.570084675278496e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 8.941924030512917e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.4349058530412423e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.3737159605896794e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 2.812873791000129
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.49035287359624624,
+        "p90_m": 1.883926487939784,
+        "rmse_m": 14.785060251288371,
+        "within_025m": 0.248081362700443,
+        "within_05m": 0.5067074312098334,
+        "within_1m": 0.7382957925167946
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063525367078207,
+        "p90_m": 0.8850855184690771,
+        "rmse_m": 15.512699950899512,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 1.3747868749996996,
+    "polish_seconds": 0.7399344169998585,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 2967
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 94,
+        "converged": true,
+        "inliers": 4758
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 24,
+        "converged": true,
+        "inliers": 4687
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 2264
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 83,
+        "pairs": 7500,
+        "last_update": 8.015591753204621e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3233551464702595e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2065630709291836e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.708835381753329e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.27916337198174e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 3.0080611659996066
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_100",
+    "label": "Voxelized GICP \u00b7 1.0 m",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.5092093626538798,
+        "p90_m": 2.059855726915346,
+        "rmse_m": 14.843914583008445,
+        "within_025m": 0.24300659304091013,
+        "within_05m": 0.4940413052973108,
+        "within_1m": 0.7248809300971277
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047183546190063,
+        "p90_m": 0.8850233508010348,
+        "rmse_m": 15.508297878702242,
+        "within_025m": 0.577359039953412,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.4480893750005635,
+    "polish_seconds": 7.412255874999573,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 3243
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 135,
+        "converged": true,
+        "inliers": 4730
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 70,
+        "converged": true,
+        "inliers": 4676
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 2198
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183687662e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.0893661832437245e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183019438e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183324802e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.089366183277272e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 9.725723042000027
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1548726423634905,
+        "p90_m": 5.923253537232627,
+        "rmse_m": 13.398928383009698,
+        "within_025m": 0.09369605457457207,
+        "within_05m": 0.2434017595307918,
+        "within_1m": 0.4571244358478401
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2203756345542964,
+        "p90_m": 0.8836572529864076,
+        "rmse_m": 15.511913223490195,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 1.3738055419999,
+    "polish_seconds": 5.1558445000000575,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 105,
+        "converged": true,
+        "inliers": 811
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 0,
+        "converged": true,
+        "inliers": 811
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 0,
+        "converged": false,
+        "inliers": 811
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 776
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.12324544940627218,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06954882962168275,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 68,
+        "pairs": 7500,
+        "last_update": 3.6634550022679855e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.981508581342962e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.755252321561159e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 7.490559374999975
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1950455382875151,
+        "p90_m": 6.025153009741777,
+        "rmse_m": 12.86273716991829,
+        "within_025m": 0.0902227491108754,
+        "within_05m": 0.23724548158316175,
+        "within_1m": 0.4426904598490048
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063521345477238,
+        "p90_m": 0.8850855714262226,
+        "rmse_m": 15.512699945386931,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 1.486728791999667,
+    "polish_seconds": 7.176836624999851,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 779
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 777
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 789
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 719
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.10362436032396619,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.05675522671801686,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.13298837406939454,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 27,
+        "pairs": 7500,
+        "last_update": 8.016840011099876e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3236166939608965e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 9.647437542000262
+  },
+  {
+    "start": "coarse",
+    "id": "vgicp_050",
+    "label": "Voxelized GICP \u00b7 0.5 m",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1577849620768257,
+        "p90_m": 5.699709572491497,
+        "rmse_m": 13.057730889745224,
+        "within_025m": 0.09843805245315197,
+        "within_05m": 0.25523595599093196,
+        "within_1m": 0.4546286474906928
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22048656081507637,
+        "p90_m": 0.8850075272248557,
+        "rmse_m": 15.5083044377148,
+        "within_025m": 0.5773174434807928,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.448306207999849,
+    "polish_seconds": 8.961800499999299,
+    "trace": [
+      {
+        "gate_m": 5.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 816
+      },
+      {
+        "gate_m": 2.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 810
+      },
+      {
+        "gate_m": 1.0,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 814
+      },
+      {
+        "gate_m": 0.5,
+        "iterations": 199,
+        "converged": false,
+        "inliers": 753
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06266072052957683,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.07010657382566991,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971466939694e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.4799714674187893e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.479971467568801e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.356095041999652
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4438343483305604,
+        "p90_m": 1.8792767789378744,
+        "rmse_m": 15.019356655297788,
+        "within_025m": 0.27894594538383144,
+        "within_05m": 0.5406501528670369,
+        "within_1m": 0.7598427653334997
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563598022503,
+        "p90_m": 0.8836572525564278,
+        "rmse_m": 15.51191322440515,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 3.3683772919994226,
+    "polish_seconds": 0.4256330420002996,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 3.3382461071014404,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 48,
+        "pairs": 7500,
+        "last_update": 7.099926038731704e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.2063748190651782e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.1000655687165702e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.773980302972702e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 7.058149874263768e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 4.62784691700017
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.47651472876404344,
+        "p90_m": 1.9765325714805142,
+        "rmse_m": 14.900160522123267,
+        "within_025m": 0.2612258480480855,
+        "within_05m": 0.5172313387824713,
+        "within_1m": 0.7432873692310892
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063525367067297,
+        "p90_m": 0.8850855184691192,
+        "rmse_m": 15.512699950899446,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 3.292175292000138,
+    "polish_seconds": 0.5862987089994931,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 3.2718639373779297,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 66,
+        "pairs": 7500,
+        "last_update": 8.011885393330618e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3227143621061776e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2054913384945207e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.70708670114873e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.276388164838944e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 4.74391362499955
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_point",
+    "label": "Fast Robust ICP \u00b7 point-to-point",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.4889740235925215,
+        "p90_m": 2.0170276483711764,
+        "rmse_m": 14.862769204087304,
+        "within_025m": 0.25301054470580897,
+        "within_05m": 0.5071233959360246,
+        "within_1m": 0.7349680747072648
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2204773919480362,
+        "p90_m": 0.8850334568788101,
+        "rmse_m": 15.50829894230805,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 2.965400915999453,
+    "polish_seconds": 7.22313695899993,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 2.9406111240386963,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598493253937e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598472555114e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598498737455e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598469939064e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.2575984951534e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.022463500000413
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.0839542931301482,
+        "p90_m": 5.498051447662447,
+        "rmse_m": 13.642724940847087,
+        "within_025m": 0.10727730288471538,
+        "within_05m": 0.2636384434599946,
+        "within_1m": 0.4740126037312036
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.2203756355915978,
+        "p90_m": 0.8836572525122272,
+        "rmse_m": 15.511913224185514,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 1.733530833000259,
+    "polish_seconds": 4.135444041000483,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.713587999343872,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.07959825165746907,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 169,
+        "pairs": 7500,
+        "last_update": 2.4902254546053796e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 4.029948605103116e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.522967735397125e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.056993552668725e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 6.762560000000121
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2193513562508338,
+        "p90_m": 5.908186838425771,
+        "rmse_m": 13.224505249534639,
+        "within_025m": 0.09583827291445686,
+        "within_05m": 0.24338096129448222,
+        "within_1m": 0.43919635614899855
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.220635245649897,
+        "p90_m": 0.8850855283984225,
+        "rmse_m": 15.512699949791575,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 1.6602006249995611,
+    "polish_seconds": 5.9319534999995085,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.6351399421691895,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06260467592442287,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.04180112331763951,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 145,
+        "pairs": 7500,
+        "last_update": 7.958005164940023e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3156329519417284e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.1968650718139283e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 8.510613375000503
+  },
+  {
+    "start": "coarse",
+    "id": "fricp_plane",
+    "label": "Fast Robust ICP \u00b7 point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1670720704713868,
+        "p90_m": 5.768433958455725,
+        "rmse_m": 13.208495847403897,
+        "within_025m": 0.10303446267756494,
+        "within_05m": 0.2570869990224829,
+        "within_1m": 0.45485742809009794
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047739194654187,
+        "p90_m": 0.8850334568796907,
+        "rmse_m": 15.508298942308022,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 1.6739805829993202,
+    "polish_seconds": 8.744363666000027,
+    "trace": [
+      {
+        "upstream_iteration_counter": 0.0,
+        "native_seconds": 1.6480228900909424,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.0783933524201656,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06381357706291223,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.25759848528869e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598494499312e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.257598477780971e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.386148042000059
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.2280154636235845,
+        "p90_m": 5.979376683422802,
+        "rmse_m": 13.340895917168897,
+        "within_025m": 0.09471516815374056,
+        "within_05m": 0.24535679374389052,
+        "within_1m": 0.4424408810132901
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22037563458387452,
+        "p90_m": 0.8836572529013548,
+        "rmse_m": 15.51191322354901,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 9.751157124999736,
+    "polish_seconds": 5.631985500000155,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.73190712928772,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.0759503915516754,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.06169336274276398,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 102,
+        "pairs": 7500,
+        "last_update": 3.639603675240479e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.934805014743315e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.66937309061322e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 16.33634224999969
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1863408522102534,
+        "p90_m": 5.8480450943116535,
+        "rmse_m": 13.06439649891435,
+        "within_025m": 0.09434079990016847,
+        "within_05m": 0.24689586323079804,
+        "within_1m": 0.45128013144485346
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063521341406478,
+        "p90_m": 0.8850855714721085,
+        "rmse_m": 15.512699945429372,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 9.69764750000013,
+    "polish_seconds": 8.268329208999603,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.662034034729004,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.1200042064857421,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.033770607219358255,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.03342907321955611,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 166,
+        "pairs": 7500,
+        "last_update": 8.01683990843003e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3236167043409615e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 18.859812917000454
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_point",
+    "label": "Sparse ICP \u00b7 point-to-point",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 1.1987288298008758,
+        "p90_m": 5.836837695983903,
+        "rmse_m": 13.090970946235673,
+        "within_025m": 0.09785570183648426,
+        "within_05m": 0.2493500551153262,
+        "within_1m": 0.4472244753644891
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047444980062236,
+        "p90_m": 0.8850319753367368,
+        "rmse_m": 15.508298794151065,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 9.665923290999672,
+    "polish_seconds": 9.116181541000515,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.642515897750854,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.07123639058202526,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.0509851823114509,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792138226344e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.60379213657371e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921385314028e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 19.698494958000083
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 17,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.45936450896137415,
+        "p90_m": 1.8253778009658193,
+        "rmse_m": 14.967529537979024,
+        "within_025m": 0.2666541877248809,
+        "within_05m": 0.52960628938666,
+        "within_1m": 0.759925958278738
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.220375635972598,
+        "p90_m": 0.8836572524708639,
+        "rmse_m": 15.51191322439559,
+        "within_025m": 0.5779413905700796,
+        "within_05m": 0.8152908633347892,
+        "within_1m": 0.9130633722260353
+      }
+    },
+    "method_seconds": 9.720791833000476,
+    "polish_seconds": 0.7034985420004887,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.698377132415771,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 73,
+        "pairs": 7500,
+        "last_update": 3.639725031759193e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.935126027488496e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 9.669991592014869e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5696992823389435e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.543299362406137e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.280375166999875
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 29,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.47581171605956035,
+        "p90_m": 1.971130919533683,
+        "rmse_m": 14.895989932424095,
+        "within_025m": 0.26058110272248913,
+        "within_05m": 0.5168569705288991,
+        "within_1m": 0.7453879910983549
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22063525366788614,
+        "p90_m": 0.8850855184716195,
+        "rmse_m": 15.512699950899016,
+        "within_025m": 0.5779205923337701,
+        "within_05m": 0.8156028368794326,
+        "within_1m": 0.91283459162663
+      }
+    },
+    "method_seconds": 9.741708542000197,
+    "polish_seconds": 0.6080823329994018,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.714422941207886,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 68,
+        "pairs": 7500,
+        "last_update": 8.010134247848345e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.3233369104901882e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2077757499775422e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 3.712624307558802e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 6.288290445797378e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ],
+    "worker_and_evaluation_seconds": 11.205700624999736
+  },
+  {
+    "start": "coarse",
+    "id": "sparse_plane",
+    "label": "Sparse ICP \u00b7 point-to-plane",
+    "seed": 43,
+    "status": "evaluated",
+    "metrics": {
+      "direct": {
+        "n": 48081,
+        "median_m": 0.48654563629680236,
+        "p90_m": 2.0092726615036907,
+        "rmse_m": 14.856596288749577,
+        "within_025m": 0.2520538258355691,
+        "within_05m": 0.5098687631288866,
+        "within_1m": 0.7375262577733408
+      },
+      "polished": {
+        "n": 48081,
+        "median_m": 0.22047444982138903,
+        "p90_m": 0.8850319753662653,
+        "rmse_m": 15.508298794107834,
+        "within_025m": 0.5773382417171024,
+        "within_05m": 0.814874898608598,
+        "within_1m": 0.9128137933903205
+      }
+    },
+    "method_seconds": 9.74568916699991,
+    "polish_seconds": 7.219351000000643,
+    "trace": [
+      {
+        "upstream_iteration_counter": 200.0,
+        "native_seconds": 9.720452070236206,
+        "normalization_scale_m": 927.3294806245168
+      }
+    ],
+    "polish_trace": [
+      {
+        "gate_m": 18.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792138676997e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 9.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792137595626e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 4.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792138144208e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 2.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.603792138183854e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921375221468e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ],
+    "worker_and_evaluation_seconds": 17.84552604199962
+  }
+]

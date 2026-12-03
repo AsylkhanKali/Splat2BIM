@@ -1,0 +1,4726 @@
+[
+  {
+    "id": "baseline",
+    "title": "Archived PCA + ICP",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "baseline",
+      "title": "Archived PCA + ICP",
+      "kind": "archive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22037563455431997,
+      "p90_m": 0.8836572529863872,
+      "rmse_m": 15.51191322349018,
+      "within_025m": 0.5779413905700796,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.3928985328881,
+      "rotation": [
+        [
+          -0.37341239421873584,
+          -0.08559970647233935,
+          -0.923707677837338
+        ],
+        [
+          0.7404048815170217,
+          0.5724035847960358,
+          -0.3523559954624903
+        ],
+        [
+          0.5588951558831238,
+          -0.8154917696485586,
+          -0.15036415252954138
+        ]
+      ],
+      "translation_local_m": [
+        1.3057896875853423,
+        90.91983599527958,
+        99.06878999128838
+      ]
+    },
+    "training_median_m": 0.21457378042713848,
+    "incremental_seconds": 1.457999587728409e-06,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": []
+  },
+  {
+    "id": "baseline",
+    "title": "Archived PCA + ICP",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "baseline",
+      "title": "Archived PCA + ICP",
+      "kind": "archive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2206352134548002,
+      "p90_m": 0.8850855714262016,
+      "rmse_m": 15.51269994538692,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8156028368794326,
+      "within_1m": 0.91283459162663
+    },
+    "parts": {
+      "scale": 63.39771180187676,
+      "rotation": [
+        [
+          -0.3734379472161779,
+          -0.08568005058138754,
+          -0.923689898456918
+        ],
+        [
+          0.7403591863527633,
+          0.5724253816547213,
+          -0.35241659668715164
+        ],
+        [
+          0.5589386144846551,
+          -0.8154680320955598,
+          -0.15033134692447006
+        ]
+      ],
+      "translation_local_m": [
+        1.3060503084119295,
+        90.90542209901403,
+        99.07316496199064
+      ]
+    },
+    "training_median_m": 0.21411454533014568,
+    "incremental_seconds": 1.5840000742173288e-06,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": []
+  },
+  {
+    "id": "baseline",
+    "title": "Archived PCA + ICP",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "baseline",
+      "title": "Archived PCA + ICP",
+      "kind": "archive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22047444981947792,
+      "p90_m": 0.8850319753674748,
+      "rmse_m": 15.508298794107775,
+      "within_025m": 0.5773382417171024,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    },
+    "parts": {
+      "scale": 63.38701678430531,
+      "rotation": [
+        [
+          -0.37345175384891227,
+          -0.08568267771767951,
+          -0.9236840727685187
+        ],
+        [
+          0.7403364356621942,
+          0.5724498854497191,
+          -0.3524245886421765
+        ],
+        [
+          0.5589595240965233,
+          -0.8154505548393256,
+          -0.15034840549231118
+        ]
+      ],
+      "translation_local_m": [
+        1.316431730763489,
+        90.89970909241079,
+        99.05935791912873
+      ]
+    },
+    "training_median_m": 0.2145778869048971,
+    "incremental_seconds": 1.7089996617869474e-06,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": []
+  },
+  {
+    "id": "control",
+    "title": "Extra ordinary plane-ICP gate",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "control",
+      "title": "Extra ordinary plane-ICP gate",
+      "kind": "plane"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22037563569666258,
+      "p90_m": 0.8836572525410339,
+      "rmse_m": 15.51191322423207,
+      "within_025m": 0.5779413905700796,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.39289853495037,
+      "rotation": [
+        [
+          -0.3734123942195972,
+          -0.08559970647533938,
+          -0.9237076778367115
+        ],
+        [
+          0.740404881515283,
+          0.5724035847969482,
+          -0.3523559954646605
+        ],
+        [
+          0.5588951558848511,
+          -0.815491769647603,
+          -0.1503641525283027
+        ]
+      ],
+      "translation_local_m": [
+        1.3057896875095252,
+        90.91983599653382,
+        99.06878999442951
+      ]
+    },
+    "training_median_m": 0.21457377940031525,
+    "incremental_seconds": 0.01583816599986676,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5845106851268035e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "control",
+    "title": "Extra ordinary plane-ICP gate",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "control",
+      "title": "Extra ordinary plane-ICP gate",
+      "kind": "plane"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2206352458907752,
+      "p90_m": 0.885085528217431,
+      "rmse_m": 15.512699949823341,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8156028368794326,
+      "within_1m": 0.91283459162663
+    },
+    "parts": {
+      "scale": 63.397711815391546,
+      "rotation": [
+        [
+          -0.3734379472507606,
+          -0.0856800505940929,
+          -0.9236898984417571
+        ],
+        [
+          0.7403591863356973,
+          0.5724253816555208,
+          -0.35241659672170306
+        ],
+        [
+          0.5589386144841536,
+          -0.8154680320936628,
+          -0.15033134693662054
+        ]
+      ],
+      "translation_local_m": [
+        1.3060503001134247,
+        90.90542209670902,
+        99.07316497909716
+      ]
+    },
+    "training_median_m": 0.21411453886566023,
+    "incremental_seconds": 0.01255470800015246,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2070777053028856e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "control",
+    "title": "Extra ordinary plane-ICP gate",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "control",
+      "title": "Extra ordinary plane-ICP gate",
+      "kind": "plane"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22047444982016434,
+      "p90_m": 0.8850319753670478,
+      "rmse_m": 15.50829879410779,
+      "within_025m": 0.5773382417171024,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    },
+    "parts": {
+      "scale": 63.38701678430524,
+      "rotation": [
+        [
+          -0.3734517538489084,
+          -0.08568267771767457,
+          -0.9236840727685136
+        ],
+        [
+          0.7403364356622043,
+          0.5724498854497215,
+          -0.3524245886421717
+        ],
+        [
+          0.5589595240965222,
+          -0.8154505548393238,
+          -0.15034840549231085
+        ]
+      ],
+      "translation_local_m": [
+        1.3164317307634346,
+        90.89970909241131,
+        99.05935791912843
+      ]
+    },
+    "training_median_m": 0.21457788690515361,
+    "incremental_seconds": 1.632260832999691,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921377884167e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "title": "Full LAS correspondences",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H01",
+      "title": "Full LAS correspondences",
+      "target": "full"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22109841196832472,
+      "p90_m": 0.8824291152927383,
+      "rmse_m": 15.513203639745583,
+      "within_025m": 0.5772550487718642,
+      "within_05m": 0.815873213951457,
+      "within_1m": 0.913125766934964
+    },
+    "parts": {
+      "scale": 63.39586576881783,
+      "rotation": [
+        [
+          -0.3733859598237887,
+          -0.08561085347583547,
+          -0.923717330558203
+        ],
+        [
+          0.7404048352774407,
+          0.5724141126804854,
+          -0.3523389894717126
+        ],
+        [
+          0.5589128777405991,
+          -0.8154832097421703,
+          -0.15034470301415898
+        ]
+      ],
+      "translation_local_m": [
+        1.3065374757029515,
+        90.92101219690582,
+        99.07564850622448
+      ]
+    },
+    "training_median_m": 0.21498827813020288,
+    "incremental_seconds": 0.10418554199986829,
+    "shared_target_prepare_seconds": 1.068537500000275,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 10,
+        "pairs": 7500,
+        "last_update": 2.167837664305869e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "title": "Full LAS correspondences",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H01",
+      "title": "Full LAS correspondences",
+      "target": "full"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22014431770043852,
+      "p90_m": 0.8853413211538238,
+      "rmse_m": 15.51266665396562,
+      "within_025m": 0.5781285746968657,
+      "within_05m": 0.8154988456978848,
+      "within_1m": 0.9128761880992492
+    },
+    "parts": {
+      "scale": 63.39545714893613,
+      "rotation": [
+        [
+          -0.37341285047187806,
+          -0.085628805838218,
+          -0.9237047963030174
+        ],
+        [
+          0.7403792618844927,
+          0.5724296108130206,
+          -0.3523675484999433
+        ],
+        [
+          0.5589287894480153,
+          -0.8154704459851138,
+          -0.15035478060564111
+        ]
+      ],
+      "translation_local_m": [
+        1.2915761818346183,
+        90.89854912507133,
+        99.06742273682434
+      ]
+    },
+    "training_median_m": 0.2147733806698789,
+    "incremental_seconds": 0.14274379200014664,
+    "shared_target_prepare_seconds": 1.068537500000275,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 7500,
+        "last_update": 1.664013619694784e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "title": "Full LAS correspondences",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H01",
+      "title": "Full LAS correspondences",
+      "target": "full"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22066895898509592,
+      "p90_m": 0.8846555767926783,
+      "rmse_m": 15.510004198792702,
+      "within_025m": 0.5761319440111479,
+      "within_05m": 0.8152284686258605,
+      "within_1m": 0.9126890039724631
+    },
+    "parts": {
+      "scale": 63.38770206907699,
+      "rotation": [
+        [
+          -0.3734125759194216,
+          -0.08568325228471958,
+          -0.9236998584080673
+        ],
+        [
+          0.7403425134143283,
+          0.572462605354426,
+          -0.3523911580930701
+        ],
+        [
+          0.5589776480116287,
+          -0.8154415648890879,
+          -0.15032978172896103
+        ]
+      ],
+      "translation_local_m": [
+        1.3040812005278055,
+        90.90115391293989,
+        99.0610568758671
+      ]
+    },
+    "training_median_m": 0.2148700865826601,
+    "incremental_seconds": 2.069146207999893,
+    "shared_target_prepare_seconds": 1.068537500000275,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.68269947189642e-06,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "title": "Real LAS representatives per voxel",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H02",
+      "title": "Real LAS representatives per voxel",
+      "target": "representatives"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22072841953120353,
+      "p90_m": 0.8841604954055612,
+      "rmse_m": 15.5117559041701,
+      "within_025m": 0.577878995861151,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9131881616438926
+    },
+    "parts": {
+      "scale": 63.39274085101737,
+      "rotation": [
+        [
+          -0.37337959002285886,
+          -0.08561222360959814,
+          -0.9237197783543167
+        ],
+        [
+          0.7404062419513261,
+          0.5724150826413111,
+          -0.3523344576452956
+        ],
+        [
+          0.5589152696374471,
+          -0.8154823850540251,
+          -0.15034028413164519
+        ]
+      ],
+      "translation_local_m": [
+        1.3159989691426037,
+        90.92372646025208,
+        99.06959523385636
+      ]
+    },
+    "training_median_m": 0.21494107636607784,
+    "incremental_seconds": 0.16595795900002486,
+    "shared_target_prepare_seconds": 3.5753749580003387,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 21,
+        "pairs": 7500,
+        "last_update": 3.454132828176624e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "title": "Real LAS representatives per voxel",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H02",
+      "title": "Real LAS representatives per voxel",
+      "target": "representatives"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22055126191949545,
+      "p90_m": 0.8851722517262592,
+      "rmse_m": 15.51360353967625,
+      "within_025m": 0.5779413905700796,
+      "within_05m": 0.815873213951457,
+      "within_1m": 0.9128137933903205
+    },
+    "parts": {
+      "scale": 63.398135449012806,
+      "rotation": [
+        [
+          -0.3734137252597642,
+          -0.08568212275869878,
+          -0.9236994985530746
+        ],
+        [
+          0.7403611104637585,
+          0.5724352661175074,
+          -0.35239649858913347
+        ],
+        [
+          0.5589522483186548,
+          -0.8154608757902049,
+          -0.15031947363847412
+        ]
+      ],
+      "translation_local_m": [
+        1.2994487291306562,
+        90.90496689102373,
+        99.074503101897
+      ]
+    },
+    "training_median_m": 0.21442318461247584,
+    "incremental_seconds": 0.09067724999977145,
+    "shared_target_prepare_seconds": 3.5753749580003387,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 1.9661482984020285e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "title": "Real LAS representatives per voxel",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H02",
+      "title": "Real LAS representatives per voxel",
+      "target": "representatives"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22065243957211056,
+      "p90_m": 0.8848639500236555,
+      "rmse_m": 15.509077559113305,
+      "within_025m": 0.5767142946278155,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9128969863355587
+    },
+    "parts": {
+      "scale": 63.386635551986664,
+      "rotation": [
+        [
+          -0.37346293005926784,
+          -0.08568059765888347,
+          -0.9236797470207296
+        ],
+        [
+          0.7403440216302961,
+          0.5724333907098896,
+          -0.35243544492103096
+        ],
+        [
+          0.5589420090741766,
+          -0.8154623525247752,
+          -0.15034953311181484
+        ]
+      ],
+      "translation_local_m": [
+        1.3066070278434285,
+        90.90488338189745,
+        99.06048141600257
+      ]
+    },
+    "training_median_m": 0.21482449682280325,
+    "incremental_seconds": 1.5199332920001325,
+    "shared_target_prepare_seconds": 3.5753749580003387,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 0.0002169082167678929,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H03a",
+    "title": "30,000 fitting voxels",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H03a",
+      "title": "30,000 fitting voxels",
+      "count": 30000
+    },
+    "fit_count": 30000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22044537980691503,
+      "p90_m": 0.8849628440530067,
+      "rmse_m": 15.510458735884127,
+      "within_025m": 0.5780453817516275,
+      "within_05m": 0.8152700650984797,
+      "within_1m": 0.9128553898629396
+    },
+    "parts": {
+      "scale": 63.39053757861128,
+      "rotation": [
+        [
+          -0.37345126124268374,
+          -0.08568654004183004,
+          -0.9236839136478846
+        ],
+        [
+          0.7403587357193784,
+          0.5724161517526022,
+          -0.352432534900929
+        ],
+        [
+          0.5589303157999894,
+          -0.815473829174451,
+          -0.1503307553741665
+        ]
+      ],
+      "translation_local_m": [
+        1.3087131457431416,
+        90.91013294943227,
+        99.06562583421504
+      ]
+    },
+    "training_median_m": 0.21385289140885183,
+    "incremental_seconds": 0.5820070830000077,
+    "shared_target_prepare_seconds": 7.090002327458933e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 22,
+        "pairs": 22500,
+        "last_update": 2.3823744135629316e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H03a",
+    "title": "30,000 fitting voxels",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H03a",
+      "title": "30,000 fitting voxels",
+      "count": 30000
+    },
+    "fit_count": 30000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22062621517410663,
+      "p90_m": 0.8843166502245401,
+      "rmse_m": 15.509078336522744,
+      "within_025m": 0.5763399263742435,
+      "within_05m": 0.8149372933175266,
+      "within_1m": 0.9128761880992492
+    },
+    "parts": {
+      "scale": 63.39020156588481,
+      "rotation": [
+        [
+          -0.37348111423337826,
+          -0.08569987401106705,
+          -0.9236706062799088
+        ],
+        [
+          0.7403507380474951,
+          0.5724061129150891,
+          -0.3524656388500874
+        ],
+        [
+          0.5589209621972571,
+          -0.8154794745987866,
+          -0.15033490787084705
+        ]
+      ],
+      "translation_local_m": [
+        1.3067074189990358,
+        90.89332659526987,
+        99.06771485195615
+      ]
+    },
+    "training_median_m": 0.2149975554836563,
+    "incremental_seconds": 0.28052225000010367,
+    "shared_target_prepare_seconds": 7.090002327458933e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 22500,
+        "last_update": 9.851080258331212e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H03a",
+    "title": "30,000 fitting voxels",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H03a",
+      "title": "30,000 fitting voxels",
+      "count": 30000
+    },
+    "fit_count": 30000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2205074517699699,
+      "p90_m": 0.8849661104305647,
+      "rmse_m": 15.50976433780361,
+      "within_025m": 0.5765687069736486,
+      "within_05m": 0.8149580915538363,
+      "within_1m": 0.9127513986813918
+    },
+    "parts": {
+      "scale": 63.39145452134445,
+      "rotation": [
+        [
+          -0.37349996238994554,
+          -0.08568724479219098,
+          -0.923664156592953
+        ],
+        [
+          0.7403530544013702,
+          0.5723970583909639,
+          -0.35247547770581006
+        ],
+        [
+          0.5589052987164405,
+          -0.815487157241196,
+          -0.1503514663760077
+        ]
+      ],
+      "translation_local_m": [
+        1.2986755279210846,
+        90.89272347067187,
+        99.06506684900086
+      ]
+    },
+    "training_median_m": 0.21468619861343857,
+    "incremental_seconds": 0.40333283300014955,
+    "shared_target_prepare_seconds": 7.090002327458933e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 17,
+        "pairs": 22500,
+        "last_update": 9.478802276783044e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H03b",
+    "title": "100,000 original fitting centers",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H03b",
+      "title": "100,000 original fitting centers",
+      "source": "raw",
+      "count": 100000
+    },
+    "fit_count": 100000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22057789708070735,
+      "p90_m": 0.8882580621575672,
+      "rmse_m": 15.510688308679498,
+      "within_025m": 0.5775670223165076,
+      "within_05m": 0.8146253197728832,
+      "within_1m": 0.9123978286641293
+    },
+    "parts": {
+      "scale": 63.392123205569284,
+      "rotation": [
+        [
+          -0.3734283903120158,
+          -0.08567380438649545,
+          -0.9236943415172004
+        ],
+        [
+          0.7403978302919629,
+          0.5723767014435045,
+          -0.3524144783398452
+        ],
+        [
+          0.5588938094199517,
+          -0.8155028576814682,
+          -0.1503090113915424
+        ]
+      ],
+      "translation_local_m": [
+        1.3102640522983238,
+        90.91096693946787,
+        99.05582749471196
+      ]
+    },
+    "training_median_m": 0.21313427746612063,
+    "incremental_seconds": 10.198610625000128,
+    "shared_target_prepare_seconds": 7.08000243321294e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 75000,
+        "last_update": 1.9593539344784895e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H03b",
+    "title": "100,000 original fitting centers",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H03b",
+      "title": "100,000 original fitting centers",
+      "source": "raw",
+      "count": 100000
+    },
+    "fit_count": 100000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.220570352050457,
+      "p90_m": 0.8875398160914713,
+      "rmse_m": 15.510627385952409,
+      "within_025m": 0.5778166011522223,
+      "within_05m": 0.8145837233002642,
+      "within_1m": 0.912314635718891
+    },
+    "parts": {
+      "scale": 63.39130971254764,
+      "rotation": [
+        [
+          -0.37343912073696983,
+          -0.08566464034632698,
+          -0.9236908533148662
+        ],
+        [
+          0.7403995060812893,
+          0.5723717788195244,
+          -0.3524189526764818
+        ],
+        [
+          0.558884419623382,
+          -0.8155072753846492,
+          -0.15031995641596035
+        ]
+      ],
+      "translation_local_m": [
+        1.3084735703251607,
+        90.91409480584727,
+        99.05388673050075
+      ]
+    },
+    "training_median_m": 0.21308300299561472,
+    "incremental_seconds": 0.734279332999904,
+    "shared_target_prepare_seconds": 7.08000243321294e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 75000,
+        "last_update": 1.9806173799794456e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H03b",
+    "title": "100,000 original fitting centers",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H03b",
+      "title": "100,000 original fitting centers",
+      "source": "raw",
+      "count": 100000
+    },
+    "fit_count": 100000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22034315394264384,
+      "p90_m": 0.8871400117100836,
+      "rmse_m": 15.510153682203915,
+      "within_025m": 0.5778166011522223,
+      "within_05m": 0.8145629250639546,
+      "within_1m": 0.9124186269004388
+    },
+    "parts": {
+      "scale": 63.39110960484464,
+      "rotation": [
+        [
+          -0.3734319180341983,
+          -0.08566002443113875,
+          -0.9236941933387346
+        ],
+        [
+          0.7404016968199093,
+          0.5723743531051905,
+          -0.35241016905534867
+        ],
+        [
+          0.5588863300703832,
+          -0.8155059534558308,
+          -0.15032002507520875
+        ]
+      ],
+      "translation_local_m": [
+        1.3106042200777737,
+        90.90973993597831,
+        99.0538679114168
+      ]
+    },
+    "training_median_m": 0.21316600737758729,
+    "incremental_seconds": 0.7203356659997553,
+    "shared_target_prepare_seconds": 7.08000243321294e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 75000,
+        "last_update": 3.4643227736545826e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "title": "Spatially balanced fitting sample",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H04",
+      "title": "Spatially balanced fitting sample",
+      "source": "balanced"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22065858611681707,
+      "p90_m": 0.8851138159586767,
+      "rmse_m": 15.509955894026941,
+      "within_025m": 0.5765271105010296,
+      "within_05m": 0.8152492668621701,
+      "within_1m": 0.9132505563528213
+    },
+    "parts": {
+      "scale": 63.39466888165364,
+      "rotation": [
+        [
+          -0.37345647514527164,
+          -0.08566280809944998,
+          -0.9236840068338045
+        ],
+        [
+          0.7403490848997784,
+          0.5724363843956841,
+          -0.35241994595653325
+        ],
+        [
+          0.5589396153970067,
+          -0.8154621199838487,
+          -0.1503596927749536
+        ]
+      ],
+      "translation_local_m": [
+        1.3159096252041527,
+        90.89246180498878,
+        99.07871320192888
+      ]
+    },
+    "training_median_m": 0.2157223621038296,
+    "incremental_seconds": 0.09733491699989827,
+    "shared_target_prepare_seconds": 9.58000327955233e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 13,
+        "pairs": 7246,
+        "last_update": 4.08453475047937e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "title": "Spatially balanced fitting sample",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H04",
+      "title": "Spatially balanced fitting sample",
+      "source": "balanced"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22060160032056328,
+      "p90_m": 0.8837441901903694,
+      "rmse_m": 15.51045179591972,
+      "within_025m": 0.5763815228468626,
+      "within_05m": 0.8155196439341944,
+      "within_1m": 0.913125766934964
+    },
+    "parts": {
+      "scale": 63.39270604140942,
+      "rotation": [
+        [
+          -0.37344409215282426,
+          -0.085692465684024,
+          -0.9236862624079447
+        ],
+        [
+          0.7403466157394821,
+          0.5724355640216674,
+          -0.3524264655305042
+        ],
+        [
+          0.5589511594041398,
+          -0.8154595798494088,
+          -0.15033055255851607
+        ]
+      ],
+      "translation_local_m": [
+        1.3085216483182243,
+        90.89667784848653,
+        99.07670880922691
+      ]
+    },
+    "training_median_m": 0.2151912179066381,
+    "incremental_seconds": 0.12510291599983248,
+    "shared_target_prepare_seconds": 9.58000327955233e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 17,
+        "pairs": 7266,
+        "last_update": 4.828984677051694e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "title": "Spatially balanced fitting sample",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H04",
+      "title": "Spatially balanced fitting sample",
+      "source": "balanced"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22092369218742317,
+      "p90_m": 0.8831613948235991,
+      "rmse_m": 15.510825192663056,
+      "within_025m": 0.576319128137934,
+      "within_05m": 0.8156236351157422,
+      "within_1m": 0.913125766934964
+    },
+    "parts": {
+      "scale": 63.3917601908511,
+      "rotation": [
+        [
+          -0.37341369338697844,
+          -0.08570580344526608,
+          -0.9236973145175007
+        ],
+        [
+          0.7403512541819907,
+          0.5724406285813254,
+          -0.3524084947622217
+        ],
+        [
+          0.5589653245258546,
+          -0.8154546228977076,
+          -0.15030477029194336
+        ]
+      ],
+      "translation_local_m": [
+        1.305869626800904,
+        90.8982009243107,
+        99.07717147521497
+      ]
+    },
+    "training_median_m": 0.21526433382079624,
+    "incremental_seconds": 1.4123191250000673,
+    "shared_target_prepare_seconds": 9.58000327955233e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7280,
+        "last_update": 2.8215552394190526e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "title": "Multiscale surface normals",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H05",
+      "title": "Multiscale surface normals",
+      "normal": "multiscale"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22033716698717837,
+      "p90_m": 0.8844656392343666,
+      "rmse_m": 15.511185362963092,
+      "within_025m": 0.5780245835153179,
+      "within_05m": 0.8152700650984797,
+      "within_1m": 0.9130841704623448
+    },
+    "parts": {
+      "scale": 63.39349915614286,
+      "rotation": [
+        [
+          -0.37341762751121665,
+          -0.08561477938861525,
+          -0.9237041653116552
+        ],
+        [
+          0.7403937623911679,
+          0.5724111460317851,
+          -0.35236707637173575
+        ],
+        [
+          0.5589063893678115,
+          -0.8154848799633643,
+          -0.15035976348434812
+        ]
+      ],
+      "translation_local_m": [
+        1.3112677814267137,
+        90.91165973188355,
+        99.0698454533425
+      ]
+    },
+    "training_median_m": 0.21442704373229204,
+    "incremental_seconds": 1.3391093749996799,
+    "shared_target_prepare_seconds": 11.711522916999456,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 7.096594535816955e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "title": "Multiscale surface normals",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H05",
+      "title": "Multiscale surface normals",
+      "normal": "multiscale"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.21996822974683392,
+      "p90_m": 0.8850091482773715,
+      "rmse_m": 15.510980400116162,
+      "within_025m": 0.5781909694057944,
+      "within_05m": 0.815207670389551,
+      "within_1m": 0.9129385828081779
+    },
+    "parts": {
+      "scale": 63.39440806664271,
+      "rotation": [
+        [
+          -0.3734219974560023,
+          -0.08565503572442999,
+          -0.9236986665958915
+        ],
+        [
+          0.7403759203061212,
+          0.5724193887365167,
+          -0.35239117473258225
+        ],
+        [
+          0.5589271047702163,
+          -0.8154748667209464,
+          -0.15033706562119892
+        ]
+      ],
+      "translation_local_m": [
+        1.3133107242297979,
+        90.90396738332682,
+        99.06904918872938
+      ]
+    },
+    "training_median_m": 0.21429758653153558,
+    "incremental_seconds": 0.10045079200062901,
+    "shared_target_prepare_seconds": 11.711522916999456,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 7500,
+        "last_update": 1.8074132362591118e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "title": "Multiscale surface normals",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H05",
+      "title": "Multiscale surface normals",
+      "normal": "multiscale"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22030869869716177,
+      "p90_m": 0.8857100031842678,
+      "rmse_m": 15.507862952649084,
+      "within_025m": 0.5765479087373391,
+      "within_05m": 0.8147085127181215,
+      "within_1m": 0.9129177845718683
+    },
+    "parts": {
+      "scale": 63.386328244668114,
+      "rotation": [
+        [
+          -0.37344025755658666,
+          -0.08566026584275534,
+          -0.9236907993975918
+        ],
+        [
+          0.740352042736091,
+          0.5724420661362671,
+          -0.35240450299924514
+        ],
+        [
+          0.5589465330893543,
+          -0.8154583985547146,
+          -0.15035415981615521
+        ]
+      ],
+      "translation_local_m": [
+        1.3192050964074489,
+        90.9006508703318,
+        99.05796891708746
+      ]
+    },
+    "training_median_m": 0.21474878996979155,
+    "incremental_seconds": 1.5271251250005662,
+    "shared_target_prepare_seconds": 11.711522916999456,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 5.3764778304787734e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "title": "Weight by normal reliability",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H06",
+      "title": "Weight by normal reliability",
+      "weighting": "planarity"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22119636634248574,
+      "p90_m": 0.8834994819876768,
+      "rmse_m": 15.51392050647645,
+      "within_025m": 0.5777542064432936,
+      "within_05m": 0.815873213951457,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.39661825172355,
+      "rotation": [
+        [
+          -0.3734180127231227,
+          -0.08563888492412358,
+          -0.9237017750133604
+        ],
+        [
+          0.7403874289739506,
+          0.5724109766847704,
+          -0.352380658930198
+        ],
+        [
+          0.558914521900515,
+          -0.8154824677206626,
+          -0.15034261554537132
+        ]
+      ],
+      "translation_local_m": [
+        1.304445451651156,
+        90.92792145550155,
+        99.07458883398195
+      ]
+    },
+    "training_median_m": 0.21477870303158866,
+    "incremental_seconds": 0.08989433300030214,
+    "shared_target_prepare_seconds": 8.749993867240846e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 1.8867609328820188e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "title": "Weight by normal reliability",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H06",
+      "title": "Weight by normal reliability",
+      "weighting": "planarity"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22035123725067682,
+      "p90_m": 0.8854294933842655,
+      "rmse_m": 15.51208254639725,
+      "within_025m": 0.5777126099706745,
+      "within_05m": 0.8154780474615753,
+      "within_1m": 0.9129385828081779
+    },
+    "parts": {
+      "scale": 63.3964423557247,
+      "rotation": [
+        [
+          -0.3734250691765537,
+          -0.08569044497086843,
+          -0.9236941405850707
+        ],
+        [
+          0.7403581567893209,
+          0.5724300862353757,
+          -0.3524111179405554
+        ],
+        [
+          0.558948582059199,
+          -0.8154636374561659,
+          -0.1503181246580906
+        ]
+      ],
+      "translation_local_m": [
+        1.3077871188753978,
+        90.90139964533886,
+        99.07201952221344
+      ]
+    },
+    "training_median_m": 0.2140255666193348,
+    "incremental_seconds": 0.07321254199996474,
+    "shared_target_prepare_seconds": 8.749993867240846e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 10,
+        "pairs": 7500,
+        "last_update": 4.3996669582914463e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "title": "Weight by normal reliability",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H06",
+      "title": "Weight by normal reliability",
+      "weighting": "planarity"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2204360075387662,
+      "p90_m": 0.885268754969823,
+      "rmse_m": 15.5089720827855,
+      "within_025m": 0.5769014787546016,
+      "within_05m": 0.8149788897901458,
+      "within_1m": 0.9128553898629396
+    },
+    "parts": {
+      "scale": 63.38760703711122,
+      "rotation": [
+        [
+          -0.3734180048276758,
+          -0.08568228560610387,
+          -0.9236977533824421
+        ],
+        [
+          0.7403453677241802,
+          0.5724557887803245,
+          -0.3523962349135574
+        ],
+        [
+          0.5589702408535797,
+          -0.8154464518441679,
+          -0.15033081525390693
+        ]
+      ],
+      "translation_local_m": [
+        1.3116136509341472,
+        90.89674420777742,
+        99.06096054763893
+      ]
+    },
+    "training_median_m": 0.21472157016503376,
+    "incremental_seconds": 0.06185620799988101,
+    "shared_target_prepare_seconds": 8.749993867240846e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 8,
+        "pairs": 7500,
+        "last_update": 9.246620137259183e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "title": "Balance surface directions",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H07",
+      "title": "Balance surface directions",
+      "weighting": "directions"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22128011718824217,
+      "p90_m": 0.8827701963618662,
+      "rmse_m": 15.510675631451612,
+      "within_025m": 0.5756119881034089,
+      "within_05m": 0.8154988456978848,
+      "within_1m": 0.9134169422432977
+    },
+    "parts": {
+      "scale": 63.390134072430726,
+      "rotation": [
+        [
+          -0.373426736144952,
+          -0.08559130583319588,
+          -0.9237026583797739
+        ],
+        [
+          0.7403658328814251,
+          0.5724557801965601,
+          -0.3523532506183108
+        ],
+        [
+          0.5589373008074745,
+          -0.8154560123546553,
+          -0.1504014151555211
+        ]
+      ],
+      "translation_local_m": [
+        1.3038749907154044,
+        90.90801324818256,
+        99.07814243103498
+      ]
+    },
+    "training_median_m": 0.21658058468762714,
+    "incremental_seconds": 0.12069416600024852,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 4.370379983190399e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "title": "Balance surface directions",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H07",
+      "title": "Balance surface directions",
+      "weighting": "directions"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2214665608825457,
+      "p90_m": 0.8835179616706464,
+      "rmse_m": 15.513853747273476,
+      "within_025m": 0.5752376198498367,
+      "within_05m": 0.8154364509889561,
+      "within_1m": 0.913125766934964
+    },
+    "parts": {
+      "scale": 63.40229414368221,
+      "rotation": [
+        [
+          -0.37348365742752954,
+          -0.08571664660022572,
+          -0.9236680216020148
+        ],
+        [
+          0.7403322328294174,
+          0.5724252954055834,
+          -0.35247335532444674
+        ],
+        [
+          0.5589437741565328,
+          -0.8154642467180457,
+          -0.15033269656390952
+        ]
+      ],
+      "translation_local_m": [
+        1.3035305929619627,
+        90.90171289435004,
+        99.09033903594936
+      ]
+    },
+    "training_median_m": 0.2156359712215412,
+    "incremental_seconds": 0.17186820799997804,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 16,
+        "pairs": 7500,
+        "last_update": 2.636401258831598e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "title": "Balance surface directions",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H07",
+      "title": "Balance surface directions",
+      "weighting": "directions"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2216152479294864,
+      "p90_m": 0.8850438913050123,
+      "rmse_m": 15.509811454567973,
+      "within_025m": 0.575695181048647,
+      "within_05m": 0.8154572492252657,
+      "within_1m": 0.9131465651712735
+    },
+    "parts": {
+      "scale": 63.39213240804712,
+      "rotation": [
+        [
+          -0.3735979707812346,
+          -0.08551037342094986,
+          -0.9236409108877173
+        ],
+        [
+          0.740363164812414,
+          0.5723952253277054,
+          -0.3524572175612216
+        ],
+        [
+          0.5588263955980725,
+          -0.815507009203163,
+          -0.15053696397707636
+        ]
+      ],
+      "translation_local_m": [
+        1.2977340388015686,
+        90.91220900326395,
+        99.07147560839847
+      ]
+    },
+    "training_median_m": 0.21694145018808447,
+    "incremental_seconds": 0.2615382080002746,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 23,
+        "pairs": 7500,
+        "last_update": 4.098716246076908e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "title": "Tight final distance gates",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H08",
+      "title": "Tight final distance gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.21972224393608925,
+      "p90_m": 0.8871237936305753,
+      "rmse_m": 15.508534620429009,
+      "within_025m": 0.5776502152617458,
+      "within_05m": 0.8144173374097876,
+      "within_1m": 0.9123978286641293
+    },
+    "parts": {
+      "scale": 63.390265111769935,
+      "rotation": [
+        [
+          -0.3734125000678734,
+          -0.0856279563162455,
+          -0.923705016707244
+        ],
+        [
+          0.7404117538197439,
+          0.5723827217997661,
+          -0.3523754454989907
+        ],
+        [
+          0.5588859808571472,
+          -0.8155034474986813,
+          -0.15033491783080355
+        ]
+      ],
+      "translation_local_m": [
+        1.3208606973243344,
+        90.90060136782009,
+        99.0499583006309
+      ]
+    },
+    "training_median_m": 0.21374264938207826,
+    "incremental_seconds": 0.19795787499970174,
+    "shared_target_prepare_seconds": 6.250002115848474e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.5845106851268035e-09,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.75,
+        "iterations": 17,
+        "pairs": 7287,
+        "last_update": 1.7771104996565932e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.75,
+        "iterations": 16,
+        "pairs": 2915,
+        "last_update": 1.0681128191956767e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "title": "Tight final distance gates",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H08",
+      "title": "Tight final distance gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22039614952594588,
+      "p90_m": 0.8872574897024378,
+      "rmse_m": 15.507784727620285,
+      "within_025m": 0.5767766893367442,
+      "within_05m": 0.8141261621014538,
+      "within_1m": 0.912460223373058
+    },
+    "parts": {
+      "scale": 63.39719175279973,
+      "rotation": [
+        [
+          -0.37346594588827026,
+          -0.08557972065292727,
+          -0.923687879467278
+        ],
+        [
+          0.7404263840268955,
+          0.5723500209890611,
+          -0.352397819673603
+        ],
+        [
+          0.5588308841667736,
+          -0.8155314616167633,
+          -0.15038775885876599
+        ]
+      ],
+      "translation_local_m": [
+        1.3288966597186749,
+        90.88138492459873,
+        99.05693547531119
+      ]
+    },
+    "training_median_m": 0.21437086695032875,
+    "incremental_seconds": 0.17078008399948885,
+    "shared_target_prepare_seconds": 6.250002115848474e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 2.2070777053028856e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.75,
+        "iterations": 6,
+        "pairs": 7398,
+        "last_update": 3.948366223651409e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.75,
+        "iterations": 23,
+        "pairs": 2986,
+        "last_update": 1.8160750449503256e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "title": "Tight final distance gates",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H08",
+      "title": "Tight final distance gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22007771880767715,
+      "p90_m": 0.8863944565585008,
+      "rmse_m": 15.50766551506509,
+      "within_025m": 0.5769846716998398,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9127513986813918
+    },
+    "parts": {
+      "scale": 63.38946678995766,
+      "rotation": [
+        [
+          -0.3733847460849922,
+          -0.08572120519807365,
+          -0.9237075870481639
+        ],
+        [
+          0.7403467417296151,
+          0.5724574461911707,
+          -0.35239065582198
+        ],
+        [
+          0.5589906380266582,
+          -0.8154411979288984,
+          -0.1502834632250305
+        ]
+      ],
+      "translation_local_m": [
+        1.3172123813828025,
+        90.86948684982302,
+        99.0536399190141
+      ]
+    },
+    "training_median_m": 0.21462013864945823,
+    "incremental_seconds": 2.8045257090007,
+    "shared_target_prepare_seconds": 6.250002115848474e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 2.6037921377884167e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7331,
+        "last_update": 3.228980969064903e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.75,
+        "iterations": 16,
+        "pairs": 2975,
+        "last_update": 1.6698428646138207e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H09a",
+    "title": "Adaptive Huber kernel",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H09a",
+      "title": "Adaptive Huber kernel",
+      "robust": "adaptive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2203026852914026,
+      "p90_m": 0.8852371207306114,
+      "rmse_m": 15.511353705088597,
+      "within_025m": 0.5781701711694849,
+      "within_05m": 0.815207670389551,
+      "within_1m": 0.9129177845718683
+    },
+    "parts": {
+      "scale": 63.39316539296747,
+      "rotation": [
+        [
+          -0.37341789967503397,
+          -0.08561610391647395,
+          -0.9237039325197313
+        ],
+        [
+          0.7404004381868285,
+          0.5724007486816284,
+          -0.352369939185244
+        ],
+        [
+          0.5588973638648357,
+          -0.8154920389917454,
+          -0.1503544844895149
+        ]
+      ],
+      "translation_local_m": [
+        1.3093121935181524,
+        90.91453969474139,
+        99.06555477146587
+      ]
+    },
+    "training_median_m": 0.21382549155116165,
+    "incremental_seconds": 0.10266212500027905,
+    "shared_target_prepare_seconds": 5.829997462569736e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 7500,
+        "last_update": 6.046385816197623e-07,
+        "robust_scale_m": 0.14338158320356947,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H09a",
+    "title": "Adaptive Huber kernel",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H09a",
+      "title": "Adaptive Huber kernel",
+      "robust": "adaptive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2204708693212328,
+      "p90_m": 0.8858890722851143,
+      "rmse_m": 15.512290473464269,
+      "within_025m": 0.5778581976248414,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9126890039724631
+    },
+    "parts": {
+      "scale": 63.39780527835909,
+      "rotation": [
+        [
+          -0.3734490749977598,
+          -0.08567442987263126,
+          -0.9236859208894169
+        ],
+        [
+          0.7403701014684708,
+          0.572405406591491,
+          -0.352426110491873
+        ],
+        [
+          0.5589167211981297,
+          -0.8154826439421115,
+          -0.15033348327724885
+        ]
+      ],
+      "translation_local_m": [
+        1.3066040793572176,
+        90.90377948501634,
+        99.07000423234048
+      ]
+    },
+    "training_median_m": 0.21373479609159945,
+    "incremental_seconds": 0.11201970799993433,
+    "shared_target_prepare_seconds": 5.829997462569736e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 9.82420815862109e-07,
+        "robust_scale_m": 0.1390569380984228,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H09a",
+    "title": "Adaptive Huber kernel",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H09a",
+      "title": "Adaptive Huber kernel",
+      "robust": "adaptive"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22049376598909837,
+      "p90_m": 0.8852965102920953,
+      "rmse_m": 15.508783713953338,
+      "within_025m": 0.5771926540629355,
+      "within_05m": 0.8148125038996693,
+      "within_1m": 0.9128761880992492
+    },
+    "parts": {
+      "scale": 63.388451466924145,
+      "rotation": [
+        [
+          -0.3734267860540786,
+          -0.08570855853957383,
+          -0.9236917659318812
+        ],
+        [
+          0.7403314426038452,
+          0.5724611920258799,
+          -0.3524167117439599
+        ],
+        [
+          0.5589828177587124,
+          -0.8154398976119492,
+          -0.15031960229181374
+        ]
+      ],
+      "translation_local_m": [
+        1.3169320991475153,
+        90.8949994299988,
+        99.05941318118255
+      ]
+    },
+    "training_median_m": 0.2143178728095695,
+    "incremental_seconds": 1.4196080839992646,
+    "shared_target_prepare_seconds": 5.829997462569736e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 4.376589221055106e-05,
+        "robust_scale_m": 0.1436586988658268,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H09b",
+    "title": "Adaptive Cauchy kernel",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H09b",
+      "title": "Adaptive Cauchy kernel",
+      "robust": "cauchy"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22023483426353013,
+      "p90_m": 0.8856508453243999,
+      "rmse_m": 15.51032287370683,
+      "within_025m": 0.5780037852790083,
+      "within_05m": 0.8150204862627649,
+      "within_1m": 0.9127098022087727
+    },
+    "parts": {
+      "scale": 63.39189237052858,
+      "rotation": [
+        [
+          -0.37341765296215673,
+          -0.08563787082441446,
+          -0.9237020144704895
+        ],
+        [
+          0.7403927582806114,
+          0.5724037880191066,
+          -0.35238113875029936
+        ],
+        [
+          0.5589077025251014,
+          -0.8154876201035159,
+          -0.1503400196757852
+        ]
+      ],
+      "translation_local_m": [
+        1.3123227009830314,
+        90.90698140189778,
+        99.06041988108531
+      ]
+    },
+    "training_median_m": 0.21380596989652373,
+    "incremental_seconds": 1.5185027919997083,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 3.8479998762455154e-05,
+        "robust_scale_m": 0.1436866498245826,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H09b",
+    "title": "Adaptive Cauchy kernel",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H09b",
+      "title": "Adaptive Cauchy kernel",
+      "robust": "cauchy"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22024103373427184,
+      "p90_m": 0.8865853539121781,
+      "rmse_m": 15.511832576882682,
+      "within_025m": 0.5778997940974605,
+      "within_05m": 0.8149164950812171,
+      "within_1m": 0.9126058110272249
+    },
+    "parts": {
+      "scale": 63.39838220071036,
+      "rotation": [
+        [
+          -0.3734807082451722,
+          -0.08567201091891728,
+          -0.9236733552039954
+        ],
+        [
+          0.7403749195873979,
+          0.572381688214524,
+          -0.35245450974938375
+        ],
+        [
+          0.5588892010180746,
+          -0.815499546009553,
+          -0.15034411010593715
+        ]
+      ],
+      "translation_local_m": [
+        1.3049414017933685,
+        90.89941795913651,
+        99.06691416308159
+      ]
+    },
+    "training_median_m": 0.21397287445502466,
+    "incremental_seconds": 0.2308401660002346,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 32,
+        "pairs": 7500,
+        "last_update": 6.179415243826954e-07,
+        "robust_scale_m": 0.1402643041988726,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H09b",
+    "title": "Adaptive Cauchy kernel",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H09b",
+      "title": "Adaptive Cauchy kernel",
+      "robust": "cauchy"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2201557104449214,
+      "p90_m": 0.8852765750962324,
+      "rmse_m": 15.509430393866571,
+      "within_025m": 0.5780245835153179,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9127306004450823
+    },
+    "parts": {
+      "scale": 63.390977235290165,
+      "rotation": [
+        [
+          -0.3734176377122183,
+          -0.08572294072235948,
+          -0.923694129720047
+        ],
+        [
+          0.7403304069596288,
+          0.572462307248499,
+          -0.3524170757933302
+        ],
+        [
+          0.5589903007892527,
+          -0.8154376028940946,
+          -0.15030422286126432
+        ]
+      ],
+      "translation_local_m": [
+        1.3158081039996419,
+        90.88974314358106,
+        99.06061995649658
+      ]
+    },
+    "training_median_m": 0.21417635525396378,
+    "incremental_seconds": 0.2911323340003946,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 41,
+        "pairs": 7500,
+        "last_update": 5.977366620153481e-07,
+        "robust_scale_m": 0.14163951951386283,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "title": "Trim changes between gates",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H10",
+      "title": "Trim changes between gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "trims": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2197222439360991,
+      "p90_m": 0.8871237936306161,
+      "rmse_m": 15.508534620429005,
+      "within_025m": 0.5776502152617458,
+      "within_05m": 0.8144173374097876,
+      "within_1m": 0.9123978286641293
+    },
+    "parts": {
+      "scale": 63.390265111769935,
+      "rotation": [
+        [
+          -0.37341250006787335,
+          -0.08562795631624537,
+          -0.9237050167072439
+        ],
+        [
+          0.7404117538197437,
+          0.5723827217997661,
+          -0.3523754454989908
+        ],
+        [
+          0.5588859808571478,
+          -0.8155034474986821,
+          -0.15033491783080366
+        ]
+      ],
+      "translation_local_m": [
+        1.3208606973243204,
+        90.90060136782007,
+        99.049958300631
+      ]
+    },
+    "training_median_m": 0.2137426493820765,
+    "incremental_seconds": 0.2994570000000749,
+    "shared_target_prepare_seconds": 7.080006980686449e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.9,
+        "iterations": 15,
+        "pairs": 8552,
+        "last_update": 4.697602938757412e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.8,
+        "iterations": 14,
+        "pairs": 7287,
+        "last_update": 1.9752461580738238e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.7,
+        "iterations": 16,
+        "pairs": 2915,
+        "last_update": 1.0681209098616643e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "title": "Trim changes between gates",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H10",
+      "title": "Trim changes between gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "trims": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22039614952592912,
+      "p90_m": 0.8872574897024471,
+      "rmse_m": 15.507784727620276,
+      "within_025m": 0.5767766893367442,
+      "within_05m": 0.8141261621014538,
+      "within_1m": 0.912460223373058
+    },
+    "parts": {
+      "scale": 63.397191752799685,
+      "rotation": [
+        [
+          -0.37346594588827026,
+          -0.0855797206529269,
+          -0.9236878794672784
+        ],
+        [
+          0.7404263840268962,
+          0.5723500209890614,
+          -0.3523978196736032
+        ],
+        [
+          0.5588308841667738,
+          -0.8155314616167636,
+          -0.15038775885876604
+        ]
+      ],
+      "translation_local_m": [
+        1.3288966597186689,
+        90.88138492459875,
+        99.05693547531115
+      ]
+    },
+    "training_median_m": 0.2143708669502979,
+    "incremental_seconds": 0.2869655419999617,
+    "shared_target_prepare_seconds": 7.080006980686449e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.9,
+        "iterations": 11,
+        "pairs": 8611,
+        "last_update": 3.4479808341360275e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.8,
+        "iterations": 13,
+        "pairs": 7399,
+        "last_update": 3.304543539337493e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.7,
+        "iterations": 23,
+        "pairs": 2986,
+        "last_update": 1.4760567612427265e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "title": "Trim changes between gates",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H10",
+      "title": "Trim changes between gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "trims": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22007771880777527,
+      "p90_m": 0.8863944565584863,
+      "rmse_m": 15.507665515064982,
+      "within_025m": 0.5769846716998398,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9127513986813918
+    },
+    "parts": {
+      "scale": 63.389466789957545,
+      "rotation": [
+        [
+          -0.37338474608498695,
+          -0.08572120519807482,
+          -0.9237075870481627
+        ],
+        [
+          0.740346741729612,
+          0.5724574461911758,
+          -0.3523906558219812
+        ],
+        [
+          0.5589906380266599,
+          -0.8154411979289005,
+          -0.15028346322503075
+        ]
+      ],
+      "translation_local_m": [
+        1.3172123813831729,
+        90.86948684982258,
+        99.05363991901419
+      ]
+    },
+    "training_median_m": 0.21462013864940616,
+    "incremental_seconds": 2.8333552909998616,
+    "shared_target_prepare_seconds": 7.080006980686449e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.9,
+        "iterations": 200,
+        "pairs": 8598,
+        "last_update": 2.4413657498398695e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 0.5,
+        "trim": 0.8,
+        "iterations": 200,
+        "pairs": 7331,
+        "last_update": 3.228981432653628e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      },
+      {
+        "gate_m": 0.25,
+        "trim": 0.7,
+        "iterations": 16,
+        "pairs": 2975,
+        "last_update": 1.669767410016323e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "title": "Generalized ICP, fixed scale",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H11",
+      "title": "Generalized ICP, fixed scale",
+      "kind": "gicp"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22169839517652618,
+      "p90_m": 0.886763984600629,
+      "rmse_m": 15.505556366922727,
+      "within_025m": 0.5734281732909049,
+      "within_05m": 0.8139389779746677,
+      "within_1m": 0.9121898463010337
+    },
+    "parts": {
+      "scale": 63.39289853288727,
+      "rotation": [
+        [
+          -0.37332352219248643,
+          -0.08568262472793095,
+          -0.9237359122592818
+        ],
+        [
+          0.7404318222927467,
+          0.5723821096632539,
+          -0.3523342689458933
+        ],
+        [
+          0.5589188351756128,
+          -0.8154981351034583,
+          -0.1502415632533357
+        ]
+      ],
+      "translation_local_m": [
+        1.3343225660445972,
+        90.8471983114267,
+        99.05897474880751
+      ]
+    },
+    "training_median_m": 0.21514679358762479,
+    "incremental_seconds": 2.0937497909999365,
+    "shared_target_prepare_seconds": 9.169998520519584e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8557,
+        "inlier_rmse": 0.3859622437822758,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.728,
+        "inlier_rmse": 0.2946954789118071,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2903,
+        "inlier_rmse": 0.1859672762903567,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "title": "Generalized ICP, fixed scale",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H11",
+      "title": "Generalized ICP, fixed scale",
+      "kind": "gicp"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22475285555730704,
+      "p90_m": 0.8894161331890681,
+      "rmse_m": 15.51390467682185,
+      "within_025m": 0.5664815623635115,
+      "within_05m": 0.811983943761569,
+      "within_1m": 0.9118986709926998
+    },
+    "parts": {
+      "scale": 63.39771180187721,
+      "rotation": [
+        [
+          -0.3735267263108588,
+          -0.08559602448349718,
+          -0.9236617916337847
+        ],
+        [
+          0.7404415982798407,
+          0.5722877488049933,
+          -0.3524669801620103
+        ],
+        [
+          0.5587700996548288,
+          -0.815573450499905,
+          -0.1503859121439738
+        ]
+      ],
+      "translation_local_m": [
+        1.359332608215547,
+        91.01362572294997,
+        99.04272524262751
+      ]
+    },
+    "training_median_m": 0.21587855390363533,
+    "incremental_seconds": 1.5849410830005581,
+    "shared_target_prepare_seconds": 9.169998520519584e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8612,
+        "inlier_rmse": 0.38049256193663766,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7372,
+        "inlier_rmse": 0.29420079617897305,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2907,
+        "inlier_rmse": 0.1852752811885774,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "title": "Generalized ICP, fixed scale",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H11",
+      "title": "Generalized ICP, fixed scale",
+      "kind": "gicp"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22336036637221512,
+      "p90_m": 0.8877956160014431,
+      "rmse_m": 15.512199161462492,
+      "within_025m": 0.5696012978099457,
+      "within_05m": 0.8150204862627649,
+      "within_1m": 0.911981863937938
+    },
+    "parts": {
+      "scale": 63.38701678430531,
+      "rotation": [
+        [
+          -0.37329030985525713,
+          -0.0855745429464081,
+          -0.9237593529527224
+        ],
+        [
+          0.7404487607531868,
+          0.5724170950763929,
+          -0.3522418231320361
+        ],
+        [
+          0.5589185783880123,
+          -0.8154849274289748,
+          -0.15031419051082645
+        ]
+      ],
+      "translation_local_m": [
+        1.2331404520390858,
+        90.85357435013883,
+        99.04194096319021
+      ]
+    },
+    "training_median_m": 0.21690798606694983,
+    "incremental_seconds": 1.5027072920001956,
+    "shared_target_prepare_seconds": 9.169998520519584e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8597,
+        "inlier_rmse": 0.3824675993007902,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7344,
+        "inlier_rmse": 0.29423325344073387,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2922,
+        "inlier_rmse": 0.18572219225198036,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "title": "Reject incompatible normals",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H12",
+      "title": "Reject incompatible normals",
+      "correspondence": "normals"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22087731949174694,
+      "p90_m": 0.8845824447010094,
+      "rmse_m": 15.5133440387313,
+      "within_025m": 0.5783573552962709,
+      "within_05m": 0.8154156527526466,
+      "within_1m": 0.9130217757534161
+    },
+    "parts": {
+      "scale": 63.396107092407256,
+      "rotation": [
+        [
+          -0.3734141943547948,
+          -0.08561580825092864,
+          -0.9237054578337547
+        ],
+        [
+          0.7403931133702337,
+          0.5724136113778588,
+          -0.35236443518499366
+        ],
+        [
+          0.5589095428853547,
+          -0.8154830414465647,
+          -0.15035801270577828
+        ]
+      ],
+      "translation_local_m": [
+        1.3096914081044058,
+        90.92853838669949,
+        99.07322625685852
+      ]
+    },
+    "training_median_m": 0.21434617401106668,
+    "incremental_seconds": 0.10044254199965508,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7238,
+        "last_update": 1.792350566300692e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "title": "Reject incompatible normals",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H12",
+      "title": "Reject incompatible normals",
+      "correspondence": "normals"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22057612244560434,
+      "p90_m": 0.885785736883797,
+      "rmse_m": 15.512967407817532,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8158316174788378,
+      "within_1m": 0.91283459162663
+    },
+    "parts": {
+      "scale": 63.39765811224503,
+      "rotation": [
+        [
+          -0.3734369192998976,
+          -0.08567597117188833,
+          -0.9236906924222884
+        ],
+        [
+          0.7403613946716991,
+          0.5724242883928573,
+          -0.3524137331854971
+        ],
+        [
+          0.5589363761498803,
+          -0.8154692281267704,
+          -0.1503331812831868
+        ]
+      ],
+      "translation_local_m": [
+        1.3024218789024822,
+        90.90569475676389,
+        99.07272388812495
+      ]
+    },
+    "training_median_m": 0.21413022628422967,
+    "incremental_seconds": 0.09711845799938601,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7236,
+        "last_update": 2.3310774505244553e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "title": "Reject incompatible normals",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H12",
+      "title": "Reject incompatible normals",
+      "correspondence": "normals"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22060215666026084,
+      "p90_m": 0.8861108594452259,
+      "rmse_m": 15.508793780228986,
+      "within_025m": 0.576839084045673,
+      "within_05m": 0.8149788897901458,
+      "within_1m": 0.9126682057361536
+    },
+    "parts": {
+      "scale": 63.386547282146594,
+      "rotation": [
+        [
+          -0.37345201895834096,
+          -0.08568291551238674,
+          -0.923683943524616
+        ],
+        [
+          0.7403370215493823,
+          0.572448792419229,
+          -0.3524251332994388
+        ],
+        [
+          0.558958570968686,
+          -0.8154512971644002,
+          -0.15034792281112414
+        ]
+      ],
+      "translation_local_m": [
+        1.309033788131004,
+        90.90071199891882,
+        99.0577634772712
+      ]
+    },
+    "training_median_m": 0.21470271504854305,
+    "incremental_seconds": 1.4547836249994361,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7253,
+        "last_update": 0.00012551523683786194,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "title": "Downweight nonreciprocal pairs",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H13",
+      "title": "Downweight nonreciprocal pairs",
+      "correspondence": "reciprocal"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22040386977568205,
+      "p90_m": 0.8839678232513904,
+      "rmse_m": 15.51191789269059,
+      "within_025m": 0.578066179987937,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.39274020164823,
+      "rotation": [
+        [
+          -0.37341554531300886,
+          -0.08559863606535115,
+          -0.9237065031828585
+        ],
+        [
+          0.7404048747262549,
+          0.5724022491393924,
+          -0.3523581795016428
+        ],
+        [
+          0.5588930595384145,
+          -0.815492819517104,
+          -0.15036625058808517
+        ]
+      ],
+      "translation_local_m": [
+        1.3050486868493798,
+        90.92036541949733,
+        99.06819601154768
+      ]
+    },
+    "training_median_m": 0.21438718325398307,
+    "incremental_seconds": 0.07471658399936132,
+    "shared_target_prepare_seconds": 9.159994078800082e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 6,
+        "pairs": 7500,
+        "last_update": 1.7775305143946228e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "title": "Downweight nonreciprocal pairs",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H13",
+      "title": "Downweight nonreciprocal pairs",
+      "correspondence": "reciprocal"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2205058793421216,
+      "p90_m": 0.8854559253761579,
+      "rmse_m": 15.512602125929496,
+      "within_025m": 0.577878995861151,
+      "within_05m": 0.8155612404068135,
+      "within_1m": 0.9128761880992492
+    },
+    "parts": {
+      "scale": 63.39742652357617,
+      "rotation": [
+        [
+          -0.37343755810982976,
+          -0.0856779836306673,
+          -0.9236902474931535
+        ],
+        [
+          0.7403606061256733,
+          0.5724243154575556,
+          -0.35241534582110173
+        ],
+        [
+          0.5589369938465124,
+          -0.8154689976902364,
+          -0.15033213467472759
+        ]
+      ],
+      "translation_local_m": [
+        1.3057045270489707,
+        90.90510610158748,
+        99.0727612896326
+      ]
+    },
+    "training_median_m": 0.21401535158060472,
+    "incremental_seconds": 0.18591995799943106,
+    "shared_target_prepare_seconds": 9.159994078800082e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 10,
+        "pairs": 7500,
+        "last_update": 9.767999143743092e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "title": "Downweight nonreciprocal pairs",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H13",
+      "title": "Downweight nonreciprocal pairs",
+      "correspondence": "reciprocal"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2205407724912187,
+      "p90_m": 0.8849335589106363,
+      "rmse_m": 15.508294131434045,
+      "within_025m": 0.5770886628813876,
+      "within_05m": 0.8148333021359788,
+      "within_1m": 0.91283459162663
+    },
+    "parts": {
+      "scale": 63.387019808961426,
+      "rotation": [
+        [
+          -0.37345007579548084,
+          -0.08568535297140974,
+          -0.9236845030498466
+        ],
+        [
+          0.7403359370447462,
+          0.572450526183643,
+          -0.3524245953280786
+        ],
+        [
+          0.5589613056451037,
+          -0.8154498239366225,
+          -0.1503457463093508
+        ]
+      ],
+      "translation_local_m": [
+        1.3168013416217137,
+        90.89959873409492,
+        99.0596690275359
+      ]
+    },
+    "training_median_m": 0.21454579518066325,
+    "incremental_seconds": 2.244285540999954,
+    "shared_target_prepare_seconds": 9.159994078800082e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 200,
+        "pairs": 7500,
+        "last_update": 3.267047210565866e-05,
+        "robust_scale_m": 0.25,
+        "stop_reason": "iteration_limit"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "title": "Plane + 0.1 point residual",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H14",
+      "title": "Plane + 0.1 point residual",
+      "point_weight": 0.1
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22021713830968023,
+      "p90_m": 0.8832703324721617,
+      "rmse_m": 15.511647936454015,
+      "within_025m": 0.5781493729331753,
+      "within_05m": 0.8152492668621701,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.39322442900762,
+      "rotation": [
+        [
+          -0.3734110572066636,
+          -0.08560067466483991,
+          -0.9237081286059413
+        ],
+        [
+          0.7404034397106682,
+          0.5724060633890252,
+          -0.35235499863069786
+        ],
+        [
+          0.558897959220139,
+          -0.8154899282593524,
+          -0.15036371931820983
+        ]
+      ],
+      "translation_local_m": [
+        1.3082519538296717,
+        90.91685678792598,
+        99.06884901455582
+      ]
+    },
+    "training_median_m": 0.2144579648902562,
+    "incremental_seconds": 0.13620487499974843,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 14,
+        "pairs": 7500,
+        "last_update": 5.454666654713187e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "title": "Plane + 0.1 point residual",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H14",
+      "title": "Plane + 0.1 point residual",
+      "point_weight": 0.1
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2198767338976683,
+      "p90_m": 0.884868889366201,
+      "rmse_m": 15.511430066283314,
+      "within_025m": 0.5781285746968657,
+      "within_05m": 0.815394854516337,
+      "within_1m": 0.9128761880992492
+    },
+    "parts": {
+      "scale": 63.395361245985114,
+      "rotation": [
+        [
+          -0.3734251281874659,
+          -0.08566547371030099,
+          -0.9236964329541255
+        ],
+        [
+          0.7403704741064872,
+          0.5724216099488565,
+          -0.35239900898686644
+        ],
+        [
+          0.5589322272954851,
+          -0.8154722111007424,
+          -0.15033242568696875
+        ]
+      ],
+      "translation_local_m": [
+        1.3099360585458222,
+        90.9018562646454,
+        99.06956986996623
+      ]
+    },
+    "training_median_m": 0.21413645328226538,
+    "incremental_seconds": 0.13756933300010132,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 1.4350235110690423e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "title": "Plane + 0.1 point residual",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H14",
+      "title": "Plane + 0.1 point residual",
+      "point_weight": 0.1
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22044258437587694,
+      "p90_m": 0.8860184922704826,
+      "rmse_m": 15.508866534702365,
+      "within_025m": 0.5771926540629355,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9128553898629396
+    },
+    "parts": {
+      "scale": 63.38774876421502,
+      "rotation": [
+        [
+          -0.3734416209434736,
+          -0.08567257875924929,
+          -0.9236891062450558
+        ],
+        [
+          0.740342304710046,
+          0.5724508164167139,
+          -0.352410747055849
+        ],
+        [
+          0.5589585204679963,
+          -0.8154509623715035,
+          -0.1503499263840009
+        ]
+      ],
+      "translation_local_m": [
+        1.3142788419794607,
+        90.90157392303956,
+        99.05965752231403
+      ]
+    },
+    "training_median_m": 0.21471247160923188,
+    "incremental_seconds": 0.13315391699961765,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 2.123635904609126e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "title": "Minimize training median directly",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H15",
+      "title": "Minimize training median directly",
+      "kind": "median"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22398301049507138,
+      "p90_m": 0.8898519965252083,
+      "rmse_m": 15.504238030467997,
+      "within_025m": 0.5680206318504191,
+      "within_05m": 0.814729310954431,
+      "within_1m": 0.9122106445373432
+    },
+    "parts": {
+      "scale": 63.38239148715286,
+      "rotation": [
+        [
+          -0.37331870340167883,
+          -0.08565449537651665,
+          -0.9237404684824891
+        ],
+        [
+          0.7403952500009846,
+          0.5724488771723789,
+          -0.3523026494365466
+        ],
+        [
+          0.5589704996388377,
+          -0.8154542233908145,
+          -0.15028769107174603
+        ]
+      ],
+      "translation_local_m": [
+        1.2601611519705869,
+        90.78423865072322,
+        99.04768485684076
+      ]
+    },
+    "training_median_m": 0.21789867890643483,
+    "incremental_seconds": 8.216841625000598,
+    "shared_target_prepare_seconds": 7.500002539018169e-07,
+    "trace": [
+      {
+        "function_evaluations": 421,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "retained_update": true
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "title": "Minimize training median directly",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H15",
+      "title": "Minimize training median directly",
+      "kind": "median"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22082179873408844,
+      "p90_m": 0.8852848812181401,
+      "rmse_m": 15.511789792973817,
+      "within_025m": 0.5759655581206714,
+      "within_05m": 0.8155612404068135,
+      "within_1m": 0.9124810216093675
+    },
+    "parts": {
+      "scale": 63.39635352028058,
+      "rotation": [
+        [
+          -0.37337818234326553,
+          -0.08562261159028735,
+          -0.9237193845181071
+        ],
+        [
+          0.7403988826316602,
+          0.5724226411666083,
+          -0.35233764272025486
+        ],
+        [
+          0.5589259589138901,
+          -0.8154759887723793,
+          -0.1503352393414596
+        ]
+      ],
+      "translation_local_m": [
+        1.2774726548961866,
+        90.86323753513739,
+        99.06576680311169
+      ]
+    },
+    "training_median_m": 0.21527169174633734,
+    "incremental_seconds": 5.76242212499983,
+    "shared_target_prepare_seconds": 7.500002539018169e-07,
+    "trace": [
+      {
+        "function_evaluations": 303,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "retained_update": true
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "title": "Minimize training median directly",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H15",
+      "title": "Minimize training median directly",
+      "kind": "median"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2212148443498032,
+      "p90_m": 0.8820740212196277,
+      "rmse_m": 15.510329371489057,
+      "within_025m": 0.5753000145587654,
+      "within_05m": 0.8152284686258605,
+      "within_1m": 0.9129177845718683
+    },
+    "parts": {
+      "scale": 63.38591017665907,
+      "rotation": [
+        [
+          -0.3734370553236459,
+          -0.08577452279839087,
+          -0.9236814910724638
+        ],
+        [
+          0.7403062732410104,
+          0.5724670228900816,
+          -0.35246011051376885
+        ],
+        [
+          0.559009291077753,
+          -0.8154288681069036,
+          -0.1502809819860675
+        ]
+      ],
+      "translation_local_m": [
+        1.3154211599533796,
+        90.92282365000493,
+        99.06127159721113
+      ]
+    },
+    "training_median_m": 0.21500582005536512,
+    "incremental_seconds": 6.2521161670001675,
+    "shared_target_prepare_seconds": 7.500002539018169e-07,
+    "trace": [
+      {
+        "function_evaluations": 302,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "retained_update": true
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "title": "Fix scale during final ICP",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H16",
+      "title": "Fix scale during final ICP",
+      "rigid": true
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22037563459640952,
+      "p90_m": 0.883657253134735,
+      "rmse_m": 15.511913223499826,
+      "within_025m": 0.5779413905700796,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130633722260353
+    },
+    "parts": {
+      "scale": 63.3928985328881,
+      "rotation": [
+        [
+          -0.3734123942181101,
+          -0.08559970647395279,
+          -0.9237076778374415
+        ],
+        [
+          0.7404048815163428,
+          0.5724035847967592,
+          -0.3523559954627417
+        ],
+        [
+          0.5588951558844413,
+          -0.8154917696478815,
+          -0.15036415252831686
+        ]
+      ],
+      "translation_local_m": [
+        1.3057896872842787,
+        90.91983599481728,
+        99.06878999149357
+      ]
+    },
+    "training_median_m": 0.21457378063832638,
+    "incremental_seconds": 0.011033208999833732,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 5.800639702107994e-10,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "title": "Fix scale during final ICP",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H16",
+      "title": "Fix scale during final ICP",
+      "rigid": true
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22063520811271758,
+      "p90_m": 0.8850855633145717,
+      "rmse_m": 15.512699945098351,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8156028368794326,
+      "within_1m": 0.91283459162663
+    },
+    "parts": {
+      "scale": 63.397711801876795,
+      "rotation": [
+        [
+          -0.37343794724058954,
+          -0.08568005058169482,
+          -0.9236898984470194
+        ],
+        [
+          0.740359186344098,
+          0.5724253816536568,
+          -0.3524165967070831
+        ],
+        [
+          0.558938614479822,
+          -0.815468032096274,
+          -0.15033134693856137
+        ]
+      ],
+      "translation_local_m": [
+        1.3060502961108056,
+        90.90542208403691,
+        99.07316495995079
+      ]
+    },
+    "training_median_m": 0.21411454480257125,
+    "incremental_seconds": 0.011601083000641665,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 1,
+        "pairs": 7500,
+        "last_update": 1.747036947364881e-08,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "title": "Fix scale during final ICP",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H16",
+      "title": "Fix scale during final ICP",
+      "rigid": true
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22047720977527546,
+      "p90_m": 0.885033775913849,
+      "rmse_m": 15.508299050259312,
+      "within_025m": 0.5773382417171024,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    },
+    "parts": {
+      "scale": 63.38701678430531,
+      "rotation": [
+        [
+          -0.37345176235543315,
+          -0.08568267586573618,
+          -0.9236840695010642
+        ],
+        [
+          0.7403364336365397,
+          0.5724498843765725,
+          -0.3524245946405905
+        ],
+        [
+          0.5589595210961107,
+          -0.8154505557872705,
+          -0.1503484115057242
+        ]
+      ],
+      "translation_local_m": [
+        1.316431581760406,
+        90.89971383902756,
+        99.059357215082
+      ]
+    },
+    "training_median_m": 0.21457826353638826,
+    "incremental_seconds": 0.017506291000245255,
+    "shared_target_prepare_seconds": 8.329998308909126e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 2,
+        "pairs": 7500,
+        "last_update": 6.853134081092144e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "title": "Small restarts, training-selected",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H17",
+      "title": "Small restarts, training-selected",
+      "kind": "restarts"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2204526016042863,
+      "p90_m": 0.8837297676496632,
+      "rmse_m": 15.5119621581795,
+      "within_025m": 0.5780245835153179,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130841704623448
+    },
+    "parts": {
+      "scale": 63.39320571503537,
+      "rotation": [
+        [
+          -0.3734140289524609,
+          -0.08560230032692599,
+          -0.9237067766126846
+        ],
+        [
+          0.740403201454294,
+          0.5724041368630487,
+          -0.35235862892548914
+        ],
+        [
+          0.5588962893576481,
+          -0.8154911098723564,
+          -0.15036351772118947
+        ]
+      ],
+      "translation_local_m": [
+        1.3060290212113825,
+        90.91941266848103,
+        99.0690505871134
+      ]
+    },
+    "training_median_m": 0.21448556077344902,
+    "incremental_seconds": 7.879090874999747,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 11,
+        "pairs": 7500,
+        "last_update": 2.810293181431196e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "selected_restart": 5,
+        "training_candidates": [
+          {
+            "index": -1,
+            "median_m": 0.21457378042713848
+          },
+          {
+            "index": 0,
+            "median_m": 0.21457377940031525
+          },
+          {
+            "index": 1,
+            "median_m": 0.2145887328318507
+          },
+          {
+            "index": 2,
+            "median_m": 0.21459160577048714
+          },
+          {
+            "index": 3,
+            "median_m": 0.2145102106337148
+          },
+          {
+            "index": 4,
+            "median_m": 0.21459899727317688
+          },
+          {
+            "index": 5,
+            "median_m": 0.21448556077344902
+          },
+          {
+            "index": 6,
+            "median_m": 0.21459160584764575
+          },
+          {
+            "index": 7,
+            "median_m": 0.21460025144400097
+          },
+          {
+            "index": 8,
+            "median_m": 0.21458156707201392
+          },
+          {
+            "index": 9,
+            "median_m": 0.21460565767615122
+          },
+          {
+            "index": 10,
+            "median_m": 0.2145887328318509
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "title": "Small restarts, training-selected",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H17",
+      "title": "Small restarts, training-selected",
+      "kind": "restarts"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22065863044475018,
+      "p90_m": 0.8852322769720867,
+      "rmse_m": 15.51269620505989,
+      "within_025m": 0.5778581976248414,
+      "within_05m": 0.8156444333520517,
+      "within_1m": 0.9128137933903205
+    },
+    "parts": {
+      "scale": 63.397723592457076,
+      "rotation": [
+        [
+          -0.37343910849787787,
+          -0.08567892016114975,
+          -0.9236895338176906
+        ],
+        [
+          0.7403593535335282,
+          0.572424922620755,
+          -0.35241699107459673
+        ],
+        [
+          0.5589376171628732,
+          -0.8154684730893215,
+          -0.15033266284349509
+        ]
+      ],
+      "translation_local_m": [
+        1.3059543100371052,
+        90.90547180597024,
+        99.0730482078634
+      ]
+    },
+    "training_median_m": 0.21407063473174567,
+    "incremental_seconds": 1.2430641660002948,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 1.781302459845216e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "selected_restart": 5,
+        "training_candidates": [
+          {
+            "index": -1,
+            "median_m": 0.21411454533014568
+          },
+          {
+            "index": 0,
+            "median_m": 0.21411453886566023
+          },
+          {
+            "index": 1,
+            "median_m": 0.21414957642849414
+          },
+          {
+            "index": 2,
+            "median_m": 0.21418469656472686
+          },
+          {
+            "index": 3,
+            "median_m": 0.21414878841741777
+          },
+          {
+            "index": 4,
+            "median_m": 0.2141208854218365
+          },
+          {
+            "index": 5,
+            "median_m": 0.21407063473174567
+          },
+          {
+            "index": 6,
+            "median_m": 0.21418578587951034
+          },
+          {
+            "index": 7,
+            "median_m": 0.21418475613040144
+          },
+          {
+            "index": 8,
+            "median_m": 0.21414958740421908
+          },
+          {
+            "index": 9,
+            "median_m": 0.21418469255943773
+          },
+          {
+            "index": 10,
+            "median_m": 0.21412086960717083
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "title": "Small restarts, training-selected",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H17",
+      "title": "Small restarts, training-selected",
+      "kind": "restarts"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22051893918224108,
+      "p90_m": 0.8856283620815538,
+      "rmse_m": 15.508535111957613,
+      "within_025m": 0.5774214346623406,
+      "within_05m": 0.8149164950812171,
+      "within_1m": 0.9128553898629396
+    },
+    "parts": {
+      "scale": 63.38781500641574,
+      "rotation": [
+        [
+          -0.37345637346687943,
+          -0.08568523806620085,
+          -0.9236819675052895
+        ],
+        [
+          0.7403355530947655,
+          0.5724476247074624,
+          -0.3524301147612903
+        ],
+        [
+          0.5589576065685803,
+          -0.8154518728559977,
+          -0.1503483858071847
+        ]
+      ],
+      "translation_local_m": [
+        1.3151610627895638,
+        90.89879011320012,
+        99.06044373380715
+      ]
+    },
+    "training_median_m": 0.21455570342122554,
+    "incremental_seconds": 13.220350458000212,
+    "shared_target_prepare_seconds": 7.91999809734989e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 15,
+        "pairs": 7500,
+        "last_update": 3.3508523365682597e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      },
+      {
+        "selected_restart": 3,
+        "training_candidates": [
+          {
+            "index": -1,
+            "median_m": 0.2145778869048971
+          },
+          {
+            "index": 0,
+            "median_m": 0.21457788690515361
+          },
+          {
+            "index": 1,
+            "median_m": 0.21457788690510193
+          },
+          {
+            "index": 2,
+            "median_m": 0.21460828599175158
+          },
+          {
+            "index": 3,
+            "median_m": 0.21455570342122554
+          },
+          {
+            "index": 4,
+            "median_m": 0.21457788690512897
+          },
+          {
+            "index": 5,
+            "median_m": 0.21457801739141324
+          },
+          {
+            "index": 6,
+            "median_m": 0.21457789282681744
+          },
+          {
+            "index": 7,
+            "median_m": 0.21457054349475502
+          },
+          {
+            "index": 8,
+            "median_m": 0.2145778928268678
+          },
+          {
+            "index": 9,
+            "median_m": 0.21457801739142518
+          },
+          {
+            "index": 10,
+            "median_m": 0.214570543494758
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "seed": null,
+    "title": "Verified edge constraints",
+    "status": "ineligible_existing_evidence",
+    "evidence": {
+      "edges": {
+        "sha256": "4de2fea10ebb4c765afb0f15f19cccf719e17b8e55a25a19613d160c8ce3875e",
+        "eligible": false,
+        "paired_fit_lines": 1,
+        "evaluation_lines": [
+          "utility_side"
+        ],
+        "max_fit_angle_deg": 0.0
+      },
+      "dense_edges": {
+        "sha256": "4de2fea10ebb4c765afb0f15f19cccf719e17b8e55a25a19613d160c8ce3875e",
+        "eligible": false,
+        "paired_fit_lines": 1,
+        "evaluation_lines": [
+          "utility_side"
+        ],
+        "max_fit_angle_deg": 0.0
+      }
+    }
+  },
+  {
+    "id": "H19",
+    "title": "Colored ICP, fixed scale",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H19",
+      "title": "Colored ICP, fixed scale",
+      "kind": "colored"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2199345814344192,
+      "p90_m": 0.8869533922252378,
+      "rmse_m": 15.509147158175129,
+      "within_025m": 0.5778581976248414,
+      "within_05m": 0.8141885568103825,
+      "within_1m": 0.9125018198456771
+    },
+    "parts": {
+      "scale": 63.39289853288814,
+      "rotation": [
+        [
+          -0.37340741679362677,
+          -0.08561872362025813,
+          -0.9237079274581951
+        ],
+        [
+          0.7404147745321963,
+          0.5723846656547099,
+          -0.35236594071750316
+        ],
+        [
+          0.5588853753123002,
+          -0.8155030525320082,
+          -0.15033931146939195
+        ]
+      ],
+      "translation_local_m": [
+        1.3249856834525577,
+        90.90215778319947,
+        99.05413442108807
+      ]
+    },
+    "training_median_m": 0.21360877782471038,
+    "incremental_seconds": 11.373433458000363,
+    "shared_target_prepare_seconds": 6.669997674180195e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8558,
+        "inlier_rmse": 0.38530241458447484,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7294,
+        "inlier_rmse": 0.29454453313862405,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2915,
+        "inlier_rmse": 0.18541063489024176,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "title": "Colored ICP, fixed scale",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H19",
+      "title": "Colored ICP, fixed scale",
+      "kind": "colored"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22016934059977644,
+      "p90_m": 0.8872421540001487,
+      "rmse_m": 15.507055087067835,
+      "within_025m": 0.5763399263742435,
+      "within_05m": 0.8142509515193112,
+      "within_1m": 0.9125018198456771
+    },
+    "parts": {
+      "scale": 63.397711801876795,
+      "rotation": [
+        [
+          -0.37349541887686655,
+          -0.08556459694667345,
+          -0.9236773634919062
+        ],
+        [
+          0.7404352167603419,
+          0.5723264898896052,
+          -0.3524174779317017
+        ],
+        [
+          0.5587994826939646,
+          -0.815549562393349,
+          -0.15040628118841695
+        ]
+      ],
+      "translation_local_m": [
+        1.324636799336588,
+        90.87097082169629,
+        99.05817561823669
+      ]
+    },
+    "training_median_m": 0.2142862153493268,
+    "incremental_seconds": 11.465250041999752,
+    "shared_target_prepare_seconds": 6.669997674180195e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8614,
+        "inlier_rmse": 0.38016261065701396,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7398,
+        "inlier_rmse": 0.29416662428552076,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2978,
+        "inlier_rmse": 0.1865471091817289,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "title": "Colored ICP, fixed scale",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H19",
+      "title": "Colored ICP, fixed scale",
+      "kind": "colored"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22033481635522056,
+      "p90_m": 0.8857445814666498,
+      "rmse_m": 15.50710034389427,
+      "within_025m": 0.5767558911004347,
+      "within_05m": 0.8147085127181215,
+      "within_1m": 0.9127513986813918
+    },
+    "parts": {
+      "scale": 63.38701678430531,
+      "rotation": [
+        [
+          -0.3733782490809776,
+          -0.08575162876043774,
+          -0.9237073894248621
+        ],
+        [
+          0.740334707058419,
+          0.572467010661814,
+          -0.3524004018565501
+        ],
+        [
+          0.5590109163853522,
+          -0.8154312845782229,
+          -0.1502618231393925
+        ]
+      ],
+      "translation_local_m": [
+        1.318757035156754,
+        90.87006951249568,
+        99.05213858393218
+      ]
+    },
+    "training_median_m": 0.21460943820068396,
+    "incremental_seconds": 11.25572483399992,
+    "shared_target_prepare_seconds": 6.669997674180195e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8605,
+        "inlier_rmse": 0.38337341100538863,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7345,
+        "inlier_rmse": 0.29403933509356167,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2971,
+        "inlier_rmse": 0.18573902922884283,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "o3d_control",
+    "title": "Open3D rigid plane control",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "o3d_control",
+      "title": "Open3D rigid plane control",
+      "kind": "o3d"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.2198832412253153,
+      "p90_m": 0.8872158294787413,
+      "rmse_m": 15.509306073586831,
+      "within_025m": 0.5778373993885318,
+      "within_05m": 0.8143757409371686,
+      "within_1m": 0.9126058110272249
+    },
+    "parts": {
+      "scale": 63.3928985328881,
+      "rotation": [
+        [
+          -0.3733967206473878,
+          -0.0856263028341593,
+          -0.9237115487384011
+        ],
+        [
+          0.7404111820521821,
+          0.572392969959345,
+          -0.352359999763254
+        ],
+        [
+          0.5588972808145442,
+          -0.8154964280756316,
+          -0.1503309858082509
+        ]
+      ],
+      "translation_local_m": [
+        1.3274186877709273,
+        90.90445671608951,
+        99.05495480788733
+      ]
+    },
+    "training_median_m": 0.21384438397628214,
+    "incremental_seconds": 1.1049896250005986,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8558,
+        "inlier_rmse": 0.38530328220899746,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7296,
+        "inlier_rmse": 0.2946196984927346,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2916,
+        "inlier_rmse": 0.1854298525244574,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "o3d_control",
+    "title": "Open3D rigid plane control",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "o3d_control",
+      "title": "Open3D rigid plane control",
+      "kind": "o3d"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22034280316589655,
+      "p90_m": 0.8872469785917416,
+      "rmse_m": 15.50799213998381,
+      "within_025m": 0.5767766893367442,
+      "within_05m": 0.8140637673925251,
+      "within_1m": 0.9124810216093675
+    },
+    "parts": {
+      "scale": 63.39771180187683,
+      "rotation": [
+        [
+          -0.37347449194028337,
+          -0.08557982617468003,
+          -0.9236844143006149
+        ],
+        [
+          0.7404212015309619,
+          0.5723527856600406,
+          -0.35240421829295676
+        ],
+        [
+          0.5588320393404231,
+          -0.8155295102564276,
+          -0.15039404811191567
+        ]
+      ],
+      "translation_local_m": [
+        1.327247822796945,
+        90.88088411036436,
+        99.05735983170224
+      ]
+    },
+    "training_median_m": 0.21430312855958408,
+    "incremental_seconds": 1.1137827499997002,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8614,
+        "inlier_rmse": 0.38016225593190967,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7399,
+        "inlier_rmse": 0.2941974747902445,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2989,
+        "inlier_rmse": 0.18644609144701743,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "o3d_control",
+    "title": "Open3D rigid plane control",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "o3d_control",
+      "title": "Open3D rigid plane control",
+      "kind": "o3d"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22025484762993455,
+      "p90_m": 0.8857061815171833,
+      "rmse_m": 15.507094518535272,
+      "within_025m": 0.5766726981551964,
+      "within_05m": 0.8147085127181215,
+      "within_1m": 0.9127929951540109
+    },
+    "parts": {
+      "scale": 63.38701678430531,
+      "rotation": [
+        [
+          -0.3733747389733457,
+          -0.08575718112416325,
+          -0.9237082927971159
+        ],
+        [
+          0.7403329782453251,
+          0.5724693675926464,
+          -0.35240020500914554
+        ],
+        [
+          0.5590155504268509,
+          -0.8154290459958762,
+          -0.15025673138756912
+        ]
+      ],
+      "translation_local_m": [
+        1.3196223798414013,
+        90.86991069497311,
+        99.05221775519739
+      ]
+    },
+    "training_median_m": 0.21455791205278152,
+    "incremental_seconds": 1.16358104200026,
+    "shared_target_prepare_seconds": 7.079997885739431e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "fitness": 0.8605,
+        "inlier_rmse": 0.383374084203973,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.5,
+        "fitness": 0.7345,
+        "inlier_rmse": 0.2940398311060568,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      },
+      {
+        "gate_m": 0.25,
+        "fitness": 0.2969,
+        "inlier_rmse": 0.18568809928968275,
+        "iteration_cap": 200,
+        "actual_iterations": "not exposed by this Open3D API"
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "title": "Filter Gaussian fitting quality",
+    "seed": 17,
+    "status": "evaluated",
+    "config": {
+      "id": "H20",
+      "title": "Filter Gaussian fitting quality",
+      "source": "quality"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22057693743832746,
+      "p90_m": 0.8843098101634062,
+      "rmse_m": 15.509289774796784,
+      "within_025m": 0.5771718558266259,
+      "within_05m": 0.815062082735384,
+      "within_1m": 0.9129177845718683
+    },
+    "parts": {
+      "scale": 63.38928394035717,
+      "rotation": [
+        [
+          -0.3733927777749715,
+          -0.08582247508690481,
+          -0.9236949368029546
+        ],
+        [
+          0.7402799517309371,
+          0.5725117607442535,
+          -0.3524427285030925
+        ],
+        [
+          0.5590737219461808,
+          -0.8153924126330293,
+          -0.15023909893838408
+        ]
+      ],
+      "translation_local_m": [
+        1.3213881984878937,
+        90.88624899074598,
+        99.06352715991224
+      ]
+    },
+    "training_median_m": 0.21464737950832669,
+    "incremental_seconds": 0.15860862499994255,
+    "shared_target_prepare_seconds": 9.57999873207882e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 23,
+        "pairs": 7500,
+        "last_update": 4.996181236759962e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "title": "Filter Gaussian fitting quality",
+    "seed": 29,
+    "status": "evaluated",
+    "config": {
+      "id": "H20",
+      "title": "Filter Gaussian fitting quality",
+      "source": "quality"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22067940426940666,
+      "p90_m": 0.8850480627225811,
+      "rmse_m": 15.506359840565775,
+      "within_025m": 0.5756743828123375,
+      "within_05m": 0.8148956968449076,
+      "within_1m": 0.9129385828081779
+    },
+    "parts": {
+      "scale": 63.38417287360168,
+      "rotation": [
+        [
+          -0.3733467827309682,
+          -0.08578284997284022,
+          -0.923717209147359
+        ],
+        [
+          0.7403198061795189,
+          0.5724943446078684,
+          -0.35238730109122796
+        ],
+        [
+          0.5590516652356369,
+          -0.8154088103782857,
+          -0.1502321788255955
+        ]
+      ],
+      "translation_local_m": [
+        1.3277210297049495,
+        90.87314258813362,
+        99.05362625398263
+      ]
+    },
+    "training_median_m": 0.21452752701837718,
+    "incremental_seconds": 0.08319154099990556,
+    "shared_target_prepare_seconds": 9.57999873207882e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 12,
+        "pairs": 7500,
+        "last_update": 3.142472287111418e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "title": "Filter Gaussian fitting quality",
+    "seed": 43,
+    "status": "evaluated",
+    "config": {
+      "id": "H20",
+      "title": "Filter Gaussian fitting quality",
+      "source": "quality"
+    },
+    "fit_count": 10000,
+    "metrics": {
+      "n": 48081,
+      "median_m": 0.22116779895331373,
+      "p90_m": 0.8842297414458257,
+      "rmse_m": 15.507066476790806,
+      "within_025m": 0.5754040057403133,
+      "within_05m": 0.8148541003722884,
+      "within_1m": 0.9128553898629396
+    },
+    "parts": {
+      "scale": 63.385761558710996,
+      "rotation": [
+        [
+          -0.37336606893815677,
+          -0.08588862638499035,
+          -0.9236995845096527
+        ],
+        [
+          0.7402665454421498,
+          0.572520934555018,
+          -0.3524559847632038
+        ],
+        [
+          0.5591093097640706,
+          -0.8153790059561133,
+          -0.15017941397282245
+        ]
+      ],
+      "translation_local_m": [
+        1.3292684856354369,
+        90.8702152599626,
+        99.05899598735076
+      ]
+    },
+    "training_median_m": 0.21481108316756015,
+    "incremental_seconds": 0.10914041700016242,
+    "shared_target_prepare_seconds": 9.57999873207882e-07,
+    "trace": [
+      {
+        "gate_m": 1.0,
+        "trim": 0.75,
+        "iterations": 16,
+        "pairs": 7500,
+        "last_update": 2.767113825109889e-07,
+        "robust_scale_m": 0.25,
+        "stop_reason": "tolerance"
+      }
+    ]
+  }
+]

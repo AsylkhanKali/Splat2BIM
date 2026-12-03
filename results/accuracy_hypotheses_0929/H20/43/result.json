@@ -1,0 +1,60 @@
+{
+  "id": "H20",
+  "title": "Filter Gaussian fitting quality",
+  "seed": 43,
+  "status": "evaluated",
+  "config": {
+    "id": "H20",
+    "title": "Filter Gaussian fitting quality",
+    "source": "quality"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22116779895331373,
+    "p90_m": 0.8842297414458257,
+    "rmse_m": 15.507066476790806,
+    "within_025m": 0.5754040057403133,
+    "within_05m": 0.8148541003722884,
+    "within_1m": 0.9128553898629396
+  },
+  "parts": {
+    "scale": 63.385761558710996,
+    "rotation": [
+      [
+        -0.37336606893815677,
+        -0.08588862638499035,
+        -0.9236995845096527
+      ],
+      [
+        0.7402665454421498,
+        0.572520934555018,
+        -0.3524559847632038
+      ],
+      [
+        0.5591093097640706,
+        -0.8153790059561133,
+        -0.15017941397282245
+      ]
+    ],
+    "translation_local_m": [
+      1.3292684856354369,
+      90.8702152599626,
+      99.05899598735076
+    ]
+  },
+  "training_median_m": 0.21481108316756015,
+  "incremental_seconds": 0.10914041700016242,
+  "shared_target_prepare_seconds": 9.57999873207882e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 16,
+      "pairs": 7500,
+      "last_update": 2.767113825109889e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

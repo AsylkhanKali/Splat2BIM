@@ -1,0 +1,103 @@
+{
+  "start": "coarse",
+  "id": "vgicp_050",
+  "label": "Voxelized GICP \u00b7 0.5 m",
+  "seed": 43,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 1.1577849620768257,
+      "p90_m": 5.699709572491497,
+      "rmse_m": 13.057730889745224,
+      "within_025m": 0.09843805245315197,
+      "within_05m": 0.25523595599093196,
+      "within_1m": 0.4546286474906928
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22048656081507637,
+      "p90_m": 0.8850075272248557,
+      "rmse_m": 15.5083044377148,
+      "within_025m": 0.5773174434807928,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    }
+  },
+  "method_seconds": 1.448306207999849,
+  "polish_seconds": 8.961800499999299,
+  "trace": [
+    {
+      "gate_m": 5.0,
+      "iterations": 199,
+      "converged": false,
+      "inliers": 816
+    },
+    {
+      "gate_m": 2.0,
+      "iterations": 199,
+      "converged": false,
+      "inliers": 810
+    },
+    {
+      "gate_m": 1.0,
+      "iterations": 199,
+      "converged": false,
+      "inliers": 814
+    },
+    {
+      "gate_m": 0.5,
+      "iterations": 199,
+      "converged": false,
+      "inliers": 753
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.06266072052957683,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.07010657382566991,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 5.479971466939694e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 5.4799714674187893e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 5.479971467568801e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "worker_and_evaluation_seconds": 11.356095041999652
+}

@@ -1,0 +1,84 @@
+{
+  "start": "final",
+  "id": "fricp_point",
+  "label": "Fast Robust ICP \u00b7 point-to-point",
+  "seed": 17,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.21978218152131904,
+      "p90_m": 0.8873244388884094,
+      "rmse_m": 15.5089232437172,
+      "within_025m": 0.5776918117343649,
+      "within_05m": 0.8143965391734781,
+      "within_1m": 0.9126890039724631
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.2204166837172111,
+      "p90_m": 0.8836319358956096,
+      "rmse_m": 15.511933470032647,
+      "within_025m": 0.578066179987937,
+      "within_05m": 0.8152700650984797,
+      "within_1m": 0.9130841704623448
+    }
+  },
+  "method_seconds": 2.4766522499994608,
+  "polish_seconds": 0.15044754199971067,
+  "trace": [
+    {
+      "upstream_iteration_counter": 0.0,
+      "native_seconds": 2.451888084411621,
+      "normalization_scale_m": 927.3294806245168
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 11,
+      "pairs": 7500,
+      "last_update": 2.712257281630827e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 4.946653384550632e-08,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 9.055758277143384e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 1.6632932761858885e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 3.063061793067591e-10,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ],
+  "worker_and_evaluation_seconds": 3.5723980829998254
+}

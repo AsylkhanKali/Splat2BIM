@@ -1,0 +1,9 @@
+{
+  "train": 152324,
+  "test": 48081,
+  "LAS": 2499670,
+  "source_voxels": 63498,
+  "quality_train": 84686,
+  "quality_voxels": 41752,
+  "fine_target": 882803
+}

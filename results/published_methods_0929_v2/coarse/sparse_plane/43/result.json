@@ -1,0 +1,84 @@
+{
+  "start": "coarse",
+  "id": "sparse_plane",
+  "label": "Sparse ICP \u00b7 point-to-plane",
+  "seed": 43,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.48654563629680236,
+      "p90_m": 2.0092726615036907,
+      "rmse_m": 14.856596288749577,
+      "within_025m": 0.2520538258355691,
+      "within_05m": 0.5098687631288866,
+      "within_1m": 0.7375262577733408
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22047444982138903,
+      "p90_m": 0.8850319753662653,
+      "rmse_m": 15.508298794107834,
+      "within_025m": 0.5773382417171024,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    }
+  },
+  "method_seconds": 9.74568916699991,
+  "polish_seconds": 7.219351000000643,
+  "trace": [
+    {
+      "upstream_iteration_counter": 200.0,
+      "native_seconds": 9.720452070236206,
+      "normalization_scale_m": 927.3294806245168
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.603792138676997e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.603792137595626e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.603792138144208e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.603792138183854e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.6037921375221468e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "worker_and_evaluation_seconds": 17.84552604199962
+}

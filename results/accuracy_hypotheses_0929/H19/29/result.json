@@ -1,0 +1,72 @@
+{
+  "id": "H19",
+  "title": "Colored ICP, fixed scale",
+  "seed": 29,
+  "status": "evaluated",
+  "config": {
+    "id": "H19",
+    "title": "Colored ICP, fixed scale",
+    "kind": "colored"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22016934059977644,
+    "p90_m": 0.8872421540001487,
+    "rmse_m": 15.507055087067835,
+    "within_025m": 0.5763399263742435,
+    "within_05m": 0.8142509515193112,
+    "within_1m": 0.9125018198456771
+  },
+  "parts": {
+    "scale": 63.397711801876795,
+    "rotation": [
+      [
+        -0.37349541887686655,
+        -0.08556459694667345,
+        -0.9236773634919062
+      ],
+      [
+        0.7404352167603419,
+        0.5723264898896052,
+        -0.3524174779317017
+      ],
+      [
+        0.5587994826939646,
+        -0.815549562393349,
+        -0.15040628118841695
+      ]
+    ],
+    "translation_local_m": [
+      1.324636799336588,
+      90.87097082169629,
+      99.05817561823669
+    ]
+  },
+  "training_median_m": 0.2142862153493268,
+  "incremental_seconds": 11.465250041999752,
+  "shared_target_prepare_seconds": 6.669997674180195e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "fitness": 0.8614,
+      "inlier_rmse": 0.38016261065701396,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.5,
+      "fitness": 0.7398,
+      "inlier_rmse": 0.29416662428552076,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.25,
+      "fitness": 0.2978,
+      "inlier_rmse": 0.1865471091817289,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    }
+  ]
+}

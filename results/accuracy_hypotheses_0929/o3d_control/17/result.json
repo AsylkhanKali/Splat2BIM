@@ -1,0 +1,72 @@
+{
+  "id": "o3d_control",
+  "title": "Open3D rigid plane control",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "o3d_control",
+    "title": "Open3D rigid plane control",
+    "kind": "o3d"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.2198832412253153,
+    "p90_m": 0.8872158294787413,
+    "rmse_m": 15.509306073586831,
+    "within_025m": 0.5778373993885318,
+    "within_05m": 0.8143757409371686,
+    "within_1m": 0.9126058110272249
+  },
+  "parts": {
+    "scale": 63.3928985328881,
+    "rotation": [
+      [
+        -0.3733967206473878,
+        -0.0856263028341593,
+        -0.9237115487384011
+      ],
+      [
+        0.7404111820521821,
+        0.572392969959345,
+        -0.352359999763254
+      ],
+      [
+        0.5588972808145442,
+        -0.8154964280756316,
+        -0.1503309858082509
+      ]
+    ],
+    "translation_local_m": [
+      1.3274186877709273,
+      90.90445671608951,
+      99.05495480788733
+    ]
+  },
+  "training_median_m": 0.21384438397628214,
+  "incremental_seconds": 1.1049896250005986,
+  "shared_target_prepare_seconds": 7.079997885739431e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "fitness": 0.8558,
+      "inlier_rmse": 0.38530328220899746,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.5,
+      "fitness": 0.7296,
+      "inlier_rmse": 0.2946196984927346,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.25,
+      "fitness": 0.2916,
+      "inlier_rmse": 0.1854298525244574,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    }
+  ]
+}

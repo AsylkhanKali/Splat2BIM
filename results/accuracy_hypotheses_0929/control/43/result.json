@@ -1,0 +1,60 @@
+{
+  "id": "control",
+  "title": "Extra ordinary plane-ICP gate",
+  "seed": 43,
+  "status": "evaluated",
+  "config": {
+    "id": "control",
+    "title": "Extra ordinary plane-ICP gate",
+    "kind": "plane"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22047444982016434,
+    "p90_m": 0.8850319753670478,
+    "rmse_m": 15.50829879410779,
+    "within_025m": 0.5773382417171024,
+    "within_05m": 0.814874898608598,
+    "within_1m": 0.9128137933903205
+  },
+  "parts": {
+    "scale": 63.38701678430524,
+    "rotation": [
+      [
+        -0.3734517538489084,
+        -0.08568267771767457,
+        -0.9236840727685136
+      ],
+      [
+        0.7403364356622043,
+        0.5724498854497215,
+        -0.3524245886421717
+      ],
+      [
+        0.5589595240965222,
+        -0.8154505548393238,
+        -0.15034840549231085
+      ]
+    ],
+    "translation_local_m": [
+      1.3164317307634346,
+      90.89970909241131,
+      99.05935791912843
+    ]
+  },
+  "training_median_m": 0.21457788690515361,
+  "incremental_seconds": 1.632260832999691,
+  "shared_target_prepare_seconds": 8.329998308909126e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.6037921377884167e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ]
+}

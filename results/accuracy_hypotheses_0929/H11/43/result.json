@@ -1,0 +1,72 @@
+{
+  "id": "H11",
+  "title": "Generalized ICP, fixed scale",
+  "seed": 43,
+  "status": "evaluated",
+  "config": {
+    "id": "H11",
+    "title": "Generalized ICP, fixed scale",
+    "kind": "gicp"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22336036637221512,
+    "p90_m": 0.8877956160014431,
+    "rmse_m": 15.512199161462492,
+    "within_025m": 0.5696012978099457,
+    "within_05m": 0.8150204862627649,
+    "within_1m": 0.911981863937938
+  },
+  "parts": {
+    "scale": 63.38701678430531,
+    "rotation": [
+      [
+        -0.37329030985525713,
+        -0.0855745429464081,
+        -0.9237593529527224
+      ],
+      [
+        0.7404487607531868,
+        0.5724170950763929,
+        -0.3522418231320361
+      ],
+      [
+        0.5589185783880123,
+        -0.8154849274289748,
+        -0.15031419051082645
+      ]
+    ],
+    "translation_local_m": [
+      1.2331404520390858,
+      90.85357435013883,
+      99.04194096319021
+    ]
+  },
+  "training_median_m": 0.21690798606694983,
+  "incremental_seconds": 1.5027072920001956,
+  "shared_target_prepare_seconds": 9.169998520519584e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "fitness": 0.8597,
+      "inlier_rmse": 0.3824675993007902,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.5,
+      "fitness": 0.7344,
+      "inlier_rmse": 0.29423325344073387,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    },
+    {
+      "gate_m": 0.25,
+      "fitness": 0.2922,
+      "inlier_rmse": 0.18572219225198036,
+      "iteration_cap": 200,
+      "actual_iterations": "not exposed by this Open3D API"
+    }
+  ]
+}

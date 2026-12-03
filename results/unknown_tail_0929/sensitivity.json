@@ -1,0 +1,99 @@
+{
+  "dense_source_records": 1524580,
+  "in_footprint": 2117,
+  "dense_plane_candidates": 0,
+  "supported_companions": 1872,
+  "synthetic": [
+    {
+      "structure": "solar_roof",
+      "pool_id": 36587,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "solar_roof",
+      "pool_id": 18262,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": false
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 25137,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 19450,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 36558,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": false
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 29819,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 36639,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 37276,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 60814,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "curved_concrete_ramp",
+      "pool_id": 7952,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "east_viaduct_deck",
+      "pool_id": 4925,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "east_viaduct_deck",
+      "pool_id": 25161,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    },
+    {
+      "structure": "east_viaduct_deck",
+      "pool_id": 61084,
+      "injected_m": 1.5,
+      "unshifted_flag": false,
+      "shifted_flag": true
+    }
+  ]
+}

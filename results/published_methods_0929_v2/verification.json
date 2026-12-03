@@ -1,0 +1,11 @@
+{
+  "verified_poses": 120,
+  "evaluation_centers": 48081,
+  "original_LAS_returns": 2499670,
+  "all_distances_recomputed": true,
+  "all_metrics_recomputed": true,
+  "input_and_external_hashes_unchanged": true,
+  "global_matrices_checked": true,
+  "inherited_scale_checked_for_direct_methods": true,
+  "failed_runs": []
+}

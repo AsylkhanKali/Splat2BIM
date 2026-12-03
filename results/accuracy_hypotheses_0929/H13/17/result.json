@@ -1,0 +1,60 @@
+{
+  "id": "H13",
+  "title": "Downweight nonreciprocal pairs",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H13",
+    "title": "Downweight nonreciprocal pairs",
+    "correspondence": "reciprocal"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22040386977568205,
+    "p90_m": 0.8839678232513904,
+    "rmse_m": 15.51191789269059,
+    "within_025m": 0.578066179987937,
+    "within_05m": 0.8152908633347892,
+    "within_1m": 0.9130633722260353
+  },
+  "parts": {
+    "scale": 63.39274020164823,
+    "rotation": [
+      [
+        -0.37341554531300886,
+        -0.08559863606535115,
+        -0.9237065031828585
+      ],
+      [
+        0.7404048747262549,
+        0.5724022491393924,
+        -0.3523581795016428
+      ],
+      [
+        0.5588930595384145,
+        -0.815492819517104,
+        -0.15036625058808517
+      ]
+    ],
+    "translation_local_m": [
+      1.3050486868493798,
+      90.92036541949733,
+      99.06819601154768
+    ]
+  },
+  "training_median_m": 0.21438718325398307,
+  "incremental_seconds": 0.07471658399936132,
+  "shared_target_prepare_seconds": 9.159994078800082e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 6,
+      "pairs": 7500,
+      "last_update": 1.7775305143946228e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

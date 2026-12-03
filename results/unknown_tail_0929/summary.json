@@ -1,0 +1,73 @@
+{
+  "per_seed": [
+    {
+      "seed": 17,
+      "fit_points": 10000,
+      "tail_threshold_m": 1.4310324430458068,
+      "tail_points": 1000,
+      "unknown": 852,
+      "unknown_tail_unique_pool": 852,
+      "by_category": {
+        "empty LAS column": 138,
+        "coherent offset candidate": 0,
+        "different sampled height": 664,
+        "unresolved local geometry": 50
+      },
+      "empty_beyond_hull": 138,
+      "offset_in_review_regions": 0,
+      "height_counts": {
+        "above": 65,
+        "below": 599,
+        "within height band": 50,
+        "too few returns": 0
+      }
+    },
+    {
+      "seed": 29,
+      "fit_points": 10000,
+      "tail_threshold_m": 1.3081106079385318,
+      "tail_points": 1000,
+      "unknown": 835,
+      "unknown_tail_unique_pool": 835,
+      "by_category": {
+        "empty LAS column": 146,
+        "coherent offset candidate": 0,
+        "different sampled height": 615,
+        "unresolved local geometry": 74
+      },
+      "empty_beyond_hull": 146,
+      "offset_in_review_regions": 0,
+      "height_counts": {
+        "above": 57,
+        "below": 558,
+        "within height band": 72,
+        "too few returns": 2
+      }
+    },
+    {
+      "seed": 43,
+      "fit_points": 10000,
+      "tail_threshold_m": 1.3173851116254052,
+      "tail_points": 1000,
+      "unknown": 850,
+      "unknown_tail_unique_pool": 850,
+      "by_category": {
+        "empty LAS column": 136,
+        "coherent offset candidate": 0,
+        "different sampled height": 644,
+        "unresolved local geometry": 70
+      },
+      "empty_beyond_hull": 136,
+      "offset_in_review_regions": 0,
+      "height_counts": {
+        "above": 80,
+        "below": 564,
+        "within height band": 70,
+        "too few returns": 0
+      }
+    }
+  ],
+  "distinct_tail_voxels": 2160,
+  "records": 2537,
+  "examples": 12
+}

@@ -1,0 +1,84 @@
+{
+  "start": "coarse",
+  "id": "fricp_point",
+  "label": "Fast Robust ICP \u00b7 point-to-point",
+  "seed": 43,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.4889740235925215,
+      "p90_m": 2.0170276483711764,
+      "rmse_m": 14.862769204087304,
+      "within_025m": 0.25301054470580897,
+      "within_05m": 0.5071233959360246,
+      "within_1m": 0.7349680747072648
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.2204773919480362,
+      "p90_m": 0.8850334568788101,
+      "rmse_m": 15.50829894230805,
+      "within_025m": 0.5773382417171024,
+      "within_05m": 0.814874898608598,
+      "within_1m": 0.9128137933903205
+    }
+  },
+  "method_seconds": 2.965400915999453,
+  "polish_seconds": 7.22313695899993,
+  "trace": [
+    {
+      "upstream_iteration_counter": 0.0,
+      "native_seconds": 2.9406111240386963,
+      "normalization_scale_m": 927.3294806245168
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 4.257598493253937e-06,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 4.257598472555114e-06,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 4.257598498737455e-06,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 4.257598469939064e-06,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 4.2575984951534e-06,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "worker_and_evaluation_seconds": 11.022463500000413
+}

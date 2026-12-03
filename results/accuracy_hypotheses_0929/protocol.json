@@ -1,0 +1,184 @@
+{
+  "date": "0929",
+  "created_utc": "2026-11-16T09:03:12Z",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "configurations": [
+    {
+      "id": "baseline",
+      "title": "Archived PCA + ICP",
+      "kind": "archive"
+    },
+    {
+      "id": "control",
+      "title": "Extra ordinary plane-ICP gate",
+      "kind": "plane"
+    },
+    {
+      "id": "H01",
+      "title": "Full LAS correspondences",
+      "target": "full"
+    },
+    {
+      "id": "H02",
+      "title": "Real LAS representatives per voxel",
+      "target": "representatives"
+    },
+    {
+      "id": "H03a",
+      "title": "30,000 fitting voxels",
+      "count": 30000
+    },
+    {
+      "id": "H03b",
+      "title": "100,000 original fitting centers",
+      "source": "raw",
+      "count": 100000
+    },
+    {
+      "id": "H04",
+      "title": "Spatially balanced fitting sample",
+      "source": "balanced"
+    },
+    {
+      "id": "H05",
+      "title": "Multiscale surface normals",
+      "normal": "multiscale"
+    },
+    {
+      "id": "H06",
+      "title": "Weight by normal reliability",
+      "weighting": "planarity"
+    },
+    {
+      "id": "H07",
+      "title": "Balance surface directions",
+      "weighting": "directions"
+    },
+    {
+      "id": "H08",
+      "title": "Tight final distance gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ]
+    },
+    {
+      "id": "H09a",
+      "title": "Adaptive Huber kernel",
+      "robust": "adaptive"
+    },
+    {
+      "id": "H09b",
+      "title": "Adaptive Cauchy kernel",
+      "robust": "cauchy"
+    },
+    {
+      "id": "H10",
+      "title": "Trim changes between gates",
+      "gates": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "trims": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "id": "H11",
+      "title": "Generalized ICP, fixed scale",
+      "kind": "gicp"
+    },
+    {
+      "id": "H12",
+      "title": "Reject incompatible normals",
+      "correspondence": "normals"
+    },
+    {
+      "id": "H13",
+      "title": "Downweight nonreciprocal pairs",
+      "correspondence": "reciprocal"
+    },
+    {
+      "id": "H14",
+      "title": "Plane + 0.1 point residual",
+      "point_weight": 0.1
+    },
+    {
+      "id": "H15",
+      "title": "Minimize training median directly",
+      "kind": "median"
+    },
+    {
+      "id": "H16",
+      "title": "Fix scale during final ICP",
+      "rigid": true
+    },
+    {
+      "id": "H17",
+      "title": "Small restarts, training-selected",
+      "kind": "restarts"
+    },
+    {
+      "id": "H18",
+      "title": "Verified edge constraints",
+      "kind": "eligibility"
+    },
+    {
+      "id": "H19",
+      "title": "Colored ICP, fixed scale",
+      "kind": "colored"
+    },
+    {
+      "id": "o3d_control",
+      "title": "Open3D rigid plane control",
+      "kind": "o3d"
+    },
+    {
+      "id": "H20",
+      "title": "Filter Gaussian fitting quality",
+      "source": "quality"
+    }
+  ],
+  "inputs": {
+    "assets/0929/0929.ply": "1976c0f7301fde4b9fd55564a20297eb614339eaf061af109d038825ecbdd828",
+    "assets/0929/0929.las": "f29f15e7bfede278be3b4259ca2c309463edcb84f5863ad8120a4baabe7ded05",
+    "scripts/registration_ablation.py": "29a4a737a2f26fd13d4ecafc870c5189e7f478e947df361b0b7d9b23fdbde546",
+    "scripts/accuracy_hypotheses.py": "78e3d876103340544823a9bfd2dd47f68464d1e4266b257c76ef22cc114f8c5c",
+    "results/ablation/evaluation.npz": "3857850b4895fbf6348cc45fd8a6ff9eb2f4ef64d4ddecfa69ad731f4b4a98b0",
+    "results/ablation/iteration_budget_200/17/result.json": "6615ef48676aa84ef6b6a8c31b64cf2e2734ce524cf211f57eec590e8bfc0cbb",
+    "results/ablation/iteration_budget_200/29/result.json": "520053ddfcae67f196862be29512fa05eb19406022a83d7cb88b39a793ea791a",
+    "results/ablation/iteration_budget_200/43/result.json": "a80334797349d1ad946cb53ffcef9784b2af69dce816af84b323863c830e0aac"
+  },
+  "task": "Explore late geometric refinements; not an independent site-level validation",
+  "start": "Each seed uses its archived 200-update PCA + ICP transform; no new test-driven pose selection",
+  "fitting": "Original training-only data and fit-only bounds. Ordinary sample: 10000 of 63498 source voxel means.",
+  "evaluation": "Original 48081 withheld source centers to all 2499670 original LAS returns; no new cropping",
+  "selection": "Restart candidates ranked on 20000 original training centers by full-LAS median; no test observations",
+  "H01": "Full LAS centers; normals transferred from the same 0.6 m target to isolate reference sampling",
+  "H02": "Actual closest-to-mean point in each 0.6 m voxel; normals estimated with radius 3 m / 40 neighbors",
+  "H03": "30k voxel means and, separately, 100k original training centers; the latter also changes spatial density",
+  "H05": "Choose highest-planarity normal among radius 1, 3, 6 m; up to 40 neighbors, minimum 6",
+  "H12": "Reject normal angle >45 degrees only where both normal planarities are >=0.2",
+  "H13": "Weight nonreciprocal nearest pairs by 0.25; keep reciprocal pairs at weight 1",
+  "H15": "Bounded Powell optimization of TRAINING median only: rotation +/-0.002 rad, translation +/-0.25 m, log-scale +/-0.001; 1500 evaluations maximum",
+  "H17": "Unchanged pose plus 6 translations of +/-0.2 m and 4 rotations of 0.05 degrees; ordinary final ICP, select training median",
+  "H18": "Use existing sparse and dense edge eligibility audits; do not invent unsupported correspondences",
+  "H19": "Gaussian DC color versus 16-bit LAS RGB, without photometric calibration; Open3D rigid plane comparator included",
+  "H20": "Training-only filters: opacity >0.8, max Gaussian axis and axis ratio <= respective training P95; then ordinary source voxel size and sample cap",
+  "success": "Descriptive: mean median improves >=2 mm, every seed improves, mean P90 worsens <=2 mm. Target: every seed median <0.20 m.",
+  "timing": "Incremental refinement wall time only, excluding shared preparation and original PCA + ICP; not end-to-end benchmark",
+  "limitations": [
+    "One repeatedly explored capture. This is an exploratory screen of prespecified settings.",
+    "Seeds share the same scene and evaluation points; they are not independent datasets.",
+    "GICP and Colored ICP keep the previously estimated scale fixed; native Open3D control is included.",
+    "No thresholds, evaluation sampling, reconstruction centers, or production poses are changed."
+  ]
+}

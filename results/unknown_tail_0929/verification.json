@@ -1,0 +1,15 @@
+{
+  "unknown_tail_observations": 2537,
+  "distinct_fitting_voxels": 2160,
+  "all_3d_and_xy_distances_reproduced": true,
+  "heldout_denominator": 48081,
+  "checked_coverage_scales_m": [
+    1,
+    2,
+    4
+  ],
+  "original_fit_changed": false,
+  "illustrated_cases": 14,
+  "eligible_final_unknown_tail": 0,
+  "visual_review": "Codex interpretation, conditional on the images, projection and local samples"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "H01",
+  "title": "Full LAS correspondences",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H01",
+    "title": "Full LAS correspondences",
+    "target": "full"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22109841196832472,
+    "p90_m": 0.8824291152927383,
+    "rmse_m": 15.513203639745583,
+    "within_025m": 0.5772550487718642,
+    "within_05m": 0.815873213951457,
+    "within_1m": 0.913125766934964
+  },
+  "parts": {
+    "scale": 63.39586576881783,
+    "rotation": [
+      [
+        -0.3733859598237887,
+        -0.08561085347583547,
+        -0.923717330558203
+      ],
+      [
+        0.7404048352774407,
+        0.5724141126804854,
+        -0.3523389894717126
+      ],
+      [
+        0.5589128777405991,
+        -0.8154832097421703,
+        -0.15034470301415898
+      ]
+    ],
+    "translation_local_m": [
+      1.3065374757029515,
+      90.92101219690582,
+      99.07564850622448
+    ]
+  },
+  "training_median_m": 0.21498827813020288,
+  "incremental_seconds": 0.10418554199986829,
+  "shared_target_prepare_seconds": 1.068537500000275,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 10,
+      "pairs": 7500,
+      "last_update": 2.167837664305869e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

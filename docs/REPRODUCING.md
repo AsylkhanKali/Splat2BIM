@@ -134,3 +134,99 @@ do not apply it blindly to another lens or image geometry.
 The query pose is not supplied to estimation. Reference poses are supplied.
 The underlying LAS/COLMAP reconstruction may contain query photographs, so the
 camera study remains an internal-consistency test.
+
+## Full-set sampling study
+
+The [sampling report](../results/sampling_study_0929/inspection.html) compares the
+original record stride with complete-record spatial splitting, random fitting
+samples, spatial fitting samples and a 40,000-point budget. All protocols use the
+same evaluation-tile rule. Opacity logit > 0 corresponds to alpha > 0.5. Eligible
+and opacity-excluded evaluation centers are reported separately.
+
+```sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONPATH=scripts python - <<'PY'
+import run_sampling_study as study
+study.OUT = study.ROOT / 'results/sampling_study_0929_new'
+study.run()
+study.report()
+PY
+```
+
+The existing sampling runner uses a module-level output path. This invocation
+sets a fresh destination in memory before running it.
+
+This requires the original 0929 PLY/LAS and the original ablation evaluation and
+200-cap outputs. Run the original ablation first or restore its authorized local
+artifacts. The original 48,081-center subset is checked against the complete
+evaluation cohort. The output includes per-stage timing, local/global matrices,
+center-to-return metrics, a cell-balanced diagnostic and surface-supported
+point-to-plane distances. The complete protocol and record accounting are
+included with the published results.
+
+## Native registration methods (Fast Robust ICP, Sparse ICP, small_gicp)
+
+The published-method comparisons load a small C++ adapter from `.deps/` (override with `SPLAT2BIM_DEPS`). Build it once on macOS with Homebrew `eigen` and `libomp`:
+
+```bash
+mkdir -p .deps/inc
+git clone https://github.com/yaoyx689/Fast-Robust-ICP.git .deps/Fast-Robust-ICP
+git -C .deps/Fast-Robust-ICP checkout d6fdc925606749e4f4fa0290e92df2b6cb9e3f6a
+ln -sfn /opt/homebrew/include/eigen3 .deps/inc/eigen
+(
+cd .deps
+clang++ -std=c++17 -O3 -shared -fPIC -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -Iinc -I/opt/homebrew/include/eigen3 \
+  -IFast-Robust-ICP -IFast-Robust-ICP/include ../scripts/published_icp_bridge.cpp \
+  -L/opt/homebrew/opt/libomp/lib -lomp -Wl,-rpath,/opt/homebrew/opt/libomp/lib -o libpublished_icp.dylib
+)
+pip install small_gicp==1.0.1
+```
+
+The native source is obtained from the pinned upstream authors' repository.
+Compiled libraries and downloaded dependencies stay in the ignored `.deps/`
+directory. These instructions use Homebrew paths on Apple Silicon. Other systems
+require their own compiler, Eigen and OpenMP paths.
+
+```sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 \
+  python scripts/published_registration_methods.py --out results/published_methods_0929_new
+```
+
+This runner requires the original ablation evaluation set, frozen semantic caches
+used by its shared loader, and the archived 200-cap matrices for all three seeds.
+It evaluates ten settings at two insertion points. Native FRICP/Sparse ICP and
+small_gicp run in separate worker processes because their OpenMP runtimes can
+conflict in one process. Every worker has a 180-second timeout. Failed runs are
+retained in the result records.
+
+The checked-in `published_methods_0929_v2` artifacts preserve the original run's
+hashes, matrices and verification record. Its runner originally resolved native
+dependencies under a temporary directory. The current runner supports `.deps/`
+and `SPLAT2BIM_DEPS`; this path-only edit changes the runner's file hash. The
+historical reporter checks exact original script bytes and dependency paths, so
+it will stop on that provenance mismatch. Generate new runs in a new output
+directory to record the current code and dependency hashes, then verify/report
+that new directory:
+
+```sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 \
+  python scripts/report_published_methods.py --out results/published_methods_0929_new
+```
+
+The shared `registration_ablation.py` also contains explanatory English comments.
+Its parsed Python syntax tree matches the pre-comment version. Historical byte
+hashes remain recorded with their experiments.
+
+## Geometric hypothesis screen
+
+```sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 \
+  python scripts/accuracy_hypotheses.py --out results/accuracy_hypotheses_0929_new
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 \
+  python scripts/verify_accuracy_hypotheses.py --out results/accuracy_hypotheses_0929_new
+```
+
+This uses the same original evaluation cohort and baseline matrices. The two
+small edge-eligibility records included under `structural_sampling_0929` document
+why the existing edge evidence was insufficient for that arm. Detailed point
+arrays, raw scan data, photographs and reconstruction exports require authorized
+local inputs.

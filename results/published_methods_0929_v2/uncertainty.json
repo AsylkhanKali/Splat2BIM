@@ -1,0 +1,25 @@
+{
+  "selected": {
+    "start": "final",
+    "id": "fricp_plane",
+    "method": "Fast Robust ICP \u00b7 point-to-plane",
+    "stage": "direct",
+    "median_cm": 22.013780095011604,
+    "p90_cm": 88.71915653181229,
+    "delta_median_mm": -0.3572983260833329,
+    "delta_p90_mm": 2.599965391434996,
+    "improved_seeds": 2,
+    "all_below_20cm": false,
+    "material_screen_pass": false,
+    "mean_method_seconds": 1.4164544443331881,
+    "mean_polish_seconds": 3.175726750000043
+  },
+  "paired_spatial_interval_mm": [
+    -1.0670363401467076,
+    0.41988653076508564
+  ],
+  "occupied_blocks": 53,
+  "replicates": 500,
+  "block_width_native": 1.6,
+  "caveat": "Exploratory, selected after comparing many arms; not adjusted for multiple comparisons or independent-site uncertainty."
+}

@@ -1,0 +1,12 @@
+{
+  "reason": "Only two in-footprint tail records had a supported source plane on the original stride-10 training cloud.",
+  "source": "All original positive-opacity finite Gaussian centers inside the same training bounds, excluding all held tiles. Revoxelize at the original 0.2 m for each frozen pose.",
+  "screen": "Same 64 neighbors, radius, plane tests and LAS as the primary screen.",
+  "companion": "For a query above/below the local LAS height band, require >=3 source voxels and 3 distinct closest LAS points on the other layer, spanning >=2 half-metre XY cells. Both members must be inside the 2 m cylinder and >0.75 m away vertically in the same direction. Their 3D separation is at most 0.35 m.",
+  "positives": "Seed 17 only. Use up to eight separated examples per previously reviewed structure, with original distance <=0.35 m. Apply a 1.5 m artificial normal translation to the local source patch and its center; query full LAS again. Report detection rate along with unshifted controls. This is a sensitivity diagnostic on these patches.",
+  "hashes": {
+    "scripts/dense_unknown_tail.py": "a2ef85d7b09c0202bb2b4e4721bec69352efd3147c827995426194c2d4ec4d63",
+    "results/unknown_tail_0929/unknown_points.csv": "d0419d32a57be3940d9431fec2b23df99588e073ef8069d4a15e486cc353a277",
+    "results/unknown_tail_0929/protocol.json": "d843d02beba63ae053ada536239417d00be60096e52955733d0375e492152d39"
+  }
+}

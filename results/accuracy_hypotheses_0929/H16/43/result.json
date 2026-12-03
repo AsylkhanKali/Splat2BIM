@@ -1,0 +1,60 @@
+{
+  "id": "H16",
+  "title": "Fix scale during final ICP",
+  "seed": 43,
+  "status": "evaluated",
+  "config": {
+    "id": "H16",
+    "title": "Fix scale during final ICP",
+    "rigid": true
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22047720977527546,
+    "p90_m": 0.885033775913849,
+    "rmse_m": 15.508299050259312,
+    "within_025m": 0.5773382417171024,
+    "within_05m": 0.814874898608598,
+    "within_1m": 0.9128137933903205
+  },
+  "parts": {
+    "scale": 63.38701678430531,
+    "rotation": [
+      [
+        -0.37345176235543315,
+        -0.08568267586573618,
+        -0.9236840695010642
+      ],
+      [
+        0.7403364336365397,
+        0.5724498843765725,
+        -0.3524245946405905
+      ],
+      [
+        0.5589595210961107,
+        -0.8154505557872705,
+        -0.1503484115057242
+      ]
+    ],
+    "translation_local_m": [
+      1.316431581760406,
+      90.89971383902756,
+      99.059357215082
+    ]
+  },
+  "training_median_m": 0.21457826353638826,
+  "incremental_seconds": 0.017506291000245255,
+  "shared_target_prepare_seconds": 8.329998308909126e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 2,
+      "pairs": 7500,
+      "last_update": 6.853134081092144e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

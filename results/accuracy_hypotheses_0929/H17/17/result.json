@@ -1,0 +1,113 @@
+{
+  "id": "H17",
+  "title": "Small restarts, training-selected",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H17",
+    "title": "Small restarts, training-selected",
+    "kind": "restarts"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.2204526016042863,
+    "p90_m": 0.8837297676496632,
+    "rmse_m": 15.5119621581795,
+    "within_025m": 0.5780245835153179,
+    "within_05m": 0.8152908633347892,
+    "within_1m": 0.9130841704623448
+  },
+  "parts": {
+    "scale": 63.39320571503537,
+    "rotation": [
+      [
+        -0.3734140289524609,
+        -0.08560230032692599,
+        -0.9237067766126846
+      ],
+      [
+        0.740403201454294,
+        0.5724041368630487,
+        -0.35235862892548914
+      ],
+      [
+        0.5588962893576481,
+        -0.8154911098723564,
+        -0.15036351772118947
+      ]
+    ],
+    "translation_local_m": [
+      1.3060290212113825,
+      90.91941266848103,
+      99.0690505871134
+    ]
+  },
+  "training_median_m": 0.21448556077344902,
+  "incremental_seconds": 7.879090874999747,
+  "shared_target_prepare_seconds": 7.91999809734989e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 11,
+      "pairs": 7500,
+      "last_update": 2.810293181431196e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "selected_restart": 5,
+      "training_candidates": [
+        {
+          "index": -1,
+          "median_m": 0.21457378042713848
+        },
+        {
+          "index": 0,
+          "median_m": 0.21457377940031525
+        },
+        {
+          "index": 1,
+          "median_m": 0.2145887328318507
+        },
+        {
+          "index": 2,
+          "median_m": 0.21459160577048714
+        },
+        {
+          "index": 3,
+          "median_m": 0.2145102106337148
+        },
+        {
+          "index": 4,
+          "median_m": 0.21459899727317688
+        },
+        {
+          "index": 5,
+          "median_m": 0.21448556077344902
+        },
+        {
+          "index": 6,
+          "median_m": 0.21459160584764575
+        },
+        {
+          "index": 7,
+          "median_m": 0.21460025144400097
+        },
+        {
+          "index": 8,
+          "median_m": 0.21458156707201392
+        },
+        {
+          "index": 9,
+          "median_m": 0.21460565767615122
+        },
+        {
+          "index": 10,
+          "median_m": 0.2145887328318509
+        }
+      ]
+    }
+  ]
+}

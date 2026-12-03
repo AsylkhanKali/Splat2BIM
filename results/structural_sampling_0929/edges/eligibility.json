@@ -1,0 +1,8 @@
+{
+  "eligible": false,
+  "paired_fit_lines": 1,
+  "evaluation_lines": [
+    "utility_side"
+  ],
+  "max_fit_angle_deg": 0.0
+}

@@ -1,0 +1,82 @@
+{
+  "id": "H08",
+  "title": "Tight final distance gates",
+  "seed": 43,
+  "status": "evaluated",
+  "config": {
+    "id": "H08",
+    "title": "Tight final distance gates",
+    "gates": [
+      1.0,
+      0.5,
+      0.25
+    ]
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22007771880767715,
+    "p90_m": 0.8863944565585008,
+    "rmse_m": 15.50766551506509,
+    "within_025m": 0.5769846716998398,
+    "within_05m": 0.8148956968449076,
+    "within_1m": 0.9127513986813918
+  },
+  "parts": {
+    "scale": 63.38946678995766,
+    "rotation": [
+      [
+        -0.3733847460849922,
+        -0.08572120519807365,
+        -0.9237075870481639
+      ],
+      [
+        0.7403467417296151,
+        0.5724574461911707,
+        -0.35239065582198
+      ],
+      [
+        0.5589906380266582,
+        -0.8154411979288984,
+        -0.1502834632250305
+      ]
+    ],
+    "translation_local_m": [
+      1.3172123813828025,
+      90.86948684982302,
+      99.0536399190141
+    ]
+  },
+  "training_median_m": 0.21462013864945823,
+  "incremental_seconds": 2.8045257090007,
+  "shared_target_prepare_seconds": 6.250002115848474e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 2.6037921377884167e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 0.5,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7331,
+      "last_update": 3.228980969064903e-05,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 0.25,
+      "trim": 0.75,
+      "iterations": 16,
+      "pairs": 2975,
+      "last_update": 1.6698428646138207e-10,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

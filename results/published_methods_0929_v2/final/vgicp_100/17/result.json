@@ -1,0 +1,97 @@
+{
+  "start": "final",
+  "id": "vgicp_100",
+  "label": "Voxelized GICP \u00b7 1.0 m",
+  "seed": 17,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.22195464659825065,
+      "p90_m": 0.8855198797223908,
+      "rmse_m": 15.51202705540723,
+      "within_025m": 0.5726794367837608,
+      "within_05m": 0.815394854516337,
+      "within_1m": 0.9123354339552006
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22043451742588682,
+      "p90_m": 0.8838264738625606,
+      "rmse_m": 15.51195187263651,
+      "within_025m": 0.578066179987937,
+      "within_05m": 0.8153116615710988,
+      "within_1m": 0.9130425739897257
+    }
+  },
+  "method_seconds": 1.4533931659998416,
+  "polish_seconds": 9.14706337500047,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "iterations": 199,
+      "converged": false,
+      "inliers": 7183
+    },
+    {
+      "gate_m": 0.5,
+      "iterations": 6,
+      "converged": true,
+      "inliers": 4196
+    },
+    {
+      "gate_m": 0.25,
+      "iterations": 7,
+      "converged": true,
+      "inliers": 910
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270152810529961,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270152809524026,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270152810075032,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270152809557038,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.00011270152809498547,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    }
+  ],
+  "worker_and_evaluation_seconds": 11.53397195800062
+}

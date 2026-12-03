@@ -1,0 +1,60 @@
+{
+  "id": "H12",
+  "title": "Reject incompatible normals",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H12",
+    "title": "Reject incompatible normals",
+    "correspondence": "normals"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.22087731949174694,
+    "p90_m": 0.8845824447010094,
+    "rmse_m": 15.5133440387313,
+    "within_025m": 0.5783573552962709,
+    "within_05m": 0.8154156527526466,
+    "within_1m": 0.9130217757534161
+  },
+  "parts": {
+    "scale": 63.396107092407256,
+    "rotation": [
+      [
+        -0.3734141943547948,
+        -0.08561580825092864,
+        -0.9237054578337547
+      ],
+      [
+        0.7403931133702337,
+        0.5724136113778588,
+        -0.35236443518499366
+      ],
+      [
+        0.5589095428853547,
+        -0.8154830414465647,
+        -0.15035801270577828
+      ]
+    ],
+    "translation_local_m": [
+      1.3096914081044058,
+      90.92853838669949,
+      99.07322625685852
+    ]
+  },
+  "training_median_m": 0.21434617401106668,
+  "incremental_seconds": 0.10044254199965508,
+  "shared_target_prepare_seconds": 7.91999809734989e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 12,
+      "pairs": 7238,
+      "last_update": 1.792350566300692e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

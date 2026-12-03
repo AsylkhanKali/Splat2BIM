@@ -1,0 +1,87 @@
+{
+  "id": "H10",
+  "title": "Trim changes between gates",
+  "seed": 17,
+  "status": "evaluated",
+  "config": {
+    "id": "H10",
+    "title": "Trim changes between gates",
+    "gates": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "trims": [
+      0.9,
+      0.8,
+      0.7
+    ]
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.2197222439360991,
+    "p90_m": 0.8871237936306161,
+    "rmse_m": 15.508534620429005,
+    "within_025m": 0.5776502152617458,
+    "within_05m": 0.8144173374097876,
+    "within_1m": 0.9123978286641293
+  },
+  "parts": {
+    "scale": 63.390265111769935,
+    "rotation": [
+      [
+        -0.37341250006787335,
+        -0.08562795631624537,
+        -0.9237050167072439
+      ],
+      [
+        0.7404117538197437,
+        0.5723827217997661,
+        -0.3523754454989908
+      ],
+      [
+        0.5588859808571478,
+        -0.8155034474986821,
+        -0.15033491783080366
+      ]
+    ],
+    "translation_local_m": [
+      1.3208606973243204,
+      90.90060136782007,
+      99.049958300631
+    ]
+  },
+  "training_median_m": 0.2137426493820765,
+  "incremental_seconds": 0.2994570000000749,
+  "shared_target_prepare_seconds": 7.080006980686449e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.9,
+      "iterations": 15,
+      "pairs": 8552,
+      "last_update": 4.697602938757412e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 0.5,
+      "trim": 0.8,
+      "iterations": 14,
+      "pairs": 7287,
+      "last_update": 1.9752461580738238e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 0.25,
+      "trim": 0.7,
+      "iterations": 16,
+      "pairs": 2915,
+      "last_update": 1.0681209098616643e-10,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}

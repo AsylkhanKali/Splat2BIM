@@ -1,0 +1,78 @@
+{
+  "start": "coarse",
+  "id": "production_control",
+  "label": "Common Sim(3) refinement only",
+  "seed": 17,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 1.2509919243235423,
+      "p90_m": 6.005124013811989,
+      "rmse_m": 13.326760936563453,
+      "within_025m": 0.09352966868409558,
+      "within_05m": 0.23940849815935608,
+      "within_1m": 0.43520309477756286
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22037563455428716,
+      "p90_m": 0.883657252986398,
+      "rmse_m": 15.511913223490186,
+      "within_025m": 0.5779413905700796,
+      "within_05m": 0.8152908633347892,
+      "within_1m": 0.9130633722260353
+    }
+  },
+  "method_seconds": 0.007355957999607199,
+  "polish_seconds": 7.397380874999726,
+  "trace": [],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.10609167836192004,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 200,
+      "pairs": 7500,
+      "last_update": 0.06198507732302354,
+      "robust_scale_m": 0.25,
+      "stop_reason": "iteration_limit"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 115,
+      "pairs": 7500,
+      "last_update": 3.663454939336824e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 5.981508636206512e-08,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 9.755256144825487e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ],
+  "worker_and_evaluation_seconds": 8.423358041999563
+}

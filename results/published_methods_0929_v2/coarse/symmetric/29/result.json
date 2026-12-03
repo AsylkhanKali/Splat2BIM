@@ -1,0 +1,103 @@
+{
+  "start": "coarse",
+  "id": "symmetric",
+  "label": "Symmetric ICP",
+  "seed": 29,
+  "status": "evaluated",
+  "metrics": {
+    "direct": {
+      "n": 48081,
+      "median_m": 0.4707438214715638,
+      "p90_m": 1.9843244054955242,
+      "rmse_m": 14.907540984672494,
+      "within_025m": 0.2612258480480855,
+      "within_05m": 0.5207254424824775,
+      "within_1m": 0.7468646658763337
+    },
+    "polished": {
+      "n": 48081,
+      "median_m": 0.22063525367086284,
+      "p90_m": 0.885085518469166,
+      "rmse_m": 15.512699950899421,
+      "within_025m": 0.5779205923337701,
+      "within_05m": 0.8156028368794326,
+      "within_1m": 0.91283459162663
+    }
+  },
+  "method_seconds": 1.9770035829997141,
+  "polish_seconds": 0.6319476250000662,
+  "trace": [
+    {
+      "gate_m": 5.0,
+      "fitness": 0.9678,
+      "inlier_rmse": 1.1594154545920698,
+      "actual_iterations": "not exposed by Open3D API"
+    },
+    {
+      "gate_m": 2.0,
+      "fitness": 0.8838,
+      "inlier_rmse": 0.7964297259916054,
+      "actual_iterations": "not exposed by Open3D API"
+    },
+    {
+      "gate_m": 1.0,
+      "fitness": 0.6937,
+      "inlier_rmse": 0.4977047215373064,
+      "actual_iterations": "not exposed by Open3D API"
+    },
+    {
+      "gate_m": 0.5,
+      "fitness": 0.4592,
+      "inlier_rmse": 0.32275901855789246,
+      "actual_iterations": "not exposed by Open3D API"
+    }
+  ],
+  "polish_trace": [
+    {
+      "gate_m": 18.0,
+      "trim": 0.75,
+      "iterations": 68,
+      "pairs": 7500,
+      "last_update": 8.015591859714032e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 9.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 1.3233551606917334e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 4.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 2.2065639947286676e-08,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 2.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 3.7088441569769664e-09,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    },
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 1,
+      "pairs": 7500,
+      "last_update": 6.279079997083979e-10,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ],
+  "worker_and_evaluation_seconds": 3.4912687500000175
+}

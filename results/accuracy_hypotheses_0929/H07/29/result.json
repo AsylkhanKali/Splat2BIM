@@ -1,0 +1,60 @@
+{
+  "id": "H07",
+  "title": "Balance surface directions",
+  "seed": 29,
+  "status": "evaluated",
+  "config": {
+    "id": "H07",
+    "title": "Balance surface directions",
+    "weighting": "directions"
+  },
+  "fit_count": 10000,
+  "metrics": {
+    "n": 48081,
+    "median_m": 0.2214665608825457,
+    "p90_m": 0.8835179616706464,
+    "rmse_m": 15.513853747273476,
+    "within_025m": 0.5752376198498367,
+    "within_05m": 0.8154364509889561,
+    "within_1m": 0.913125766934964
+  },
+  "parts": {
+    "scale": 63.40229414368221,
+    "rotation": [
+      [
+        -0.37348365742752954,
+        -0.08571664660022572,
+        -0.9236680216020148
+      ],
+      [
+        0.7403322328294174,
+        0.5724252954055834,
+        -0.35247335532444674
+      ],
+      [
+        0.5589437741565328,
+        -0.8154642467180457,
+        -0.15033269656390952
+      ]
+    ],
+    "translation_local_m": [
+      1.3035305929619627,
+      90.90171289435004,
+      99.09033903594936
+    ]
+  },
+  "training_median_m": 0.2156359712215412,
+  "incremental_seconds": 0.17186820799997804,
+  "shared_target_prepare_seconds": 7.079997885739431e-07,
+  "trace": [
+    {
+      "gate_m": 1.0,
+      "trim": 0.75,
+      "iterations": 16,
+      "pairs": 7500,
+      "last_update": 2.636401258831598e-07,
+      "robust_scale_m": 0.25,
+      "stop_reason": "tolerance"
+    }
+  ]
+}
